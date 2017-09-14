@@ -14,3 +14,13 @@ Although this script package is compatible with both Gothic 1 and Gothic2, there
 
  - [[Installation for Gothic 1|Installation-Steps-for-Gothic-1]]
  - [[Installation for Gothic 2|Installation-Steps-for-Gothic-2]]
+
+## Usage (Important!)
+
+By using these scripts, you agree to the terms of the **[MIT License](http://opensource.org/licenses/MIT)**.
+Please respect my efforts and accredit my work in your project accordingly, i.e.
+> This modification utilizes Gothic Free Aim, (C) Copyright 2016-2017  mud-freak (@szapp).  
+> < http://github.com/szapp/GothicFreeAim >  
+> Released under the MIT License.
+
+If you omit this, you are stating this was your own work which is effectively violating the license.
