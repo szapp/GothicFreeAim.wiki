@@ -1,6 +1,7 @@
-# ![Gothic Free Aim](https://i.imgur.com/cj6Dr5r.png)
+![Gothic Free Aim](https://i.imgur.com/cj6Dr5r.png)
 
-**Script package for the video games Gothic and Gothic II that enables free aiming for ranged weapons and spells.**
+**Script package for the video games Gothic and Gothic II  
+that enables free aiming for ranged weapons and spells.**
 
 
 ## Wiki Contents:
