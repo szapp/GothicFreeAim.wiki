@@ -10,4 +10,4 @@ Features are color coded (see legend).
 
 This is a vector graphic: Open it in your web browser and zoom in to read everything.
 
-![Project architecture](https://rawgit.com/szapp/GothicFreeAim/master/architecture.svg)
+[![Project architecture](https://rawgit.com/szapp/GothicFreeAim/master/architecture.svg)](https://rawgit.com/szapp/GothicFreeAim/master/architecture.svg)
