@@ -9,5 +9,6 @@
  &nbsp; &nbsp; [[Re-usable Projectiles|Reusable-Projectiles]]  
  &nbsp; &nbsp; [[Custom Collisions|Custom-Collisions]]  
  &nbsp; &nbsp; [[Critical Hits|Critical-Hits]]  
+ &nbsp; &nbsp; [[Additional Settings|Additional-Settings]]  
 [[Project Architecture|Project-Architecture]]  
 [[Debugging & Console Commands|Debugging-and-Console-Commands]]
