@@ -1,4 +1,4 @@
-[[Table of Contents|Gothic-Free-Aim-Wiki]]  
+[[Table of Contents|Home]]  
 [[Installation & Requirements|Installation-and-Requirements]]  
  &nbsp; [[Gothic 1|Installation-Steps-for-Gothic-1]]  
  &nbsp; [[Gothic 2|Installation-Steps-for-Gothic-2]]  
