@@ -10,10 +10,9 @@ Please respect my efforts and accredit my work in your project accordingly, i.e.
 
 If you omit this, you are stating this was your own work which is effectively violating the license.
 
-
-----
-
 <br/>
+
+## Installation Steps for Gothic 1
 
 1. Make sure [Ikarus](http://forum.worldofplayers.de/forum/threads/1299679) and [LeGo](https://app.assembla.com/spaces/lego2/subversion/source/HEAD/dev) are installed and parsed in `_work\data\Scripts\Content\Gothic.src`.
 2. Copy all files from this repository into your Gothic installation. Mind the relative paths. Do not forget the
