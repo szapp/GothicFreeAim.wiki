@@ -1,6 +1,6 @@
 <div align="center">
 
-![Gothic Free Aim](https://i.imgur.com/cj6Dr5r.png)  
+[[media/GFA_TITLE_LARGE_FA_trans.png]]  
 **Script package for the video games Gothic and Gothic II  
 that enables free aiming for ranged weapons and spells.**  
 &nbsp;</div>
