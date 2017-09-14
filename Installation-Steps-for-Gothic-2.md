@@ -1,6 +1,19 @@
 Check the [[installation requirements|Installation-and-Requirements]] first.
 
+## Usage (Important!)
+
+By using these scripts, you agree to the terms of the **[MIT License](http://opensource.org/licenses/MIT)**.
+Please respect my efforts and accredit my work in your project accordingly, i.e.
+> This modification utilizes Gothic Free Aim, (C) Copyright 2016-2017  mud-freak (@szapp).  
+> < http://github.com/szapp/GothicFreeAim >  
+> Released under the MIT License.
+
+If you omit this, you are stating this was your own work which is effectively violating the license.
+
+
 ----
+
+<br/>
 
 1. Make sure [Ikarus](http://forum.worldofplayers.de/forum/threads/1299679) and [LeGo](http://lego.worldofplayers.de) are installed and parsed in `_work\data\Scripts\Content\Gothic.src`.
 2. Copy all files from this repository into your Gothic installation. Mind the relative paths. Do not forget the
