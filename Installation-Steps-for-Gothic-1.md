@@ -1,6 +1,19 @@
 Check the [[installation requirements|Installation-and-Requirements]] first.
 
+## Usage (Important!)
+
+By using these scripts, you agree to the terms of the **[MIT License](http://opensource.org/licenses/MIT)**.
+Please respect my efforts and accredit my work in your project accordingly, i.e.
+> This modification utilizes Gothic Free Aim, (C) Copyright 2016-2017  mud-freak (@szapp).  
+> < http://github.com/szapp/GothicFreeAim >  
+> Released under the MIT License.
+
+If you omit this, you are stating this was your own work which is effectively violating the license.
+
+
 ----
+
+<br/>
 
 1. Make sure [Ikarus](http://forum.worldofplayers.de/forum/threads/1299679) and [LeGo](https://app.assembla.com/spaces/lego2/subversion/source/HEAD/dev) are installed and parsed in `_work\data\Scripts\Content\Gothic.src`.
 2. Copy all files from this repository into your Gothic installation. Mind the relative paths. Do not forget the
@@ -67,7 +80,7 @@ Check the [[installation requirements|Installation-and-Requirements]] first.
     ```
     GFA_Init(GFA_ALL & ~GFA_CRITICALHIT);
     ```
-    Read on [here](configuration) to find out more about the different features.
+    Read on [here](Features-and-Requirements) to find out more about the different features.
  8. In `_work\data\Anims\Humans.mds` add the lines as indicated in `_work\data\Anims\Humans.mds.additions`.  
     Do the same analogous for `_work\data\Anims\MDS_Overlay\Humans_BowT2.mds.additions` and
     `_work\data\Anims\MDS_Overlay\Humans_CBowT2.mds.additions`.
@@ -78,4 +91,4 @@ Check the [[installation requirements|Installation-and-Requirements]] first.
 
     You might have to start the game twice for the animations to fully work.
 
-After parsing the scripts, GFA should be fully implemented. Read on [here](configuration) to find out how to adjust GFA to your preferences.
+After parsing the scripts, GFA should be fully implemented. Read on [here](Features-and-Requirements) to find out how to adjust GFA to your preferences.
