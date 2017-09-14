@@ -1,6 +1,9 @@
-# Gothic Free Aim Wiki
+# ![Gothic Free Aim](https://i.imgur.com/3ayKnNU.png)
 
-## Contents:
+**Script package for the video games Gothic and Gothic II that enables free aiming for ranged weapons and spells.**
+
+
+## Wiki Contents:
 
 > [[Installation & Requirements|Installation-and-Requirements]]  
  &nbsp; &nbsp; [[Gothic 1|Installation-Steps-for-Gothic-1]]  
