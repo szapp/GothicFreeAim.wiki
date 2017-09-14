@@ -1,9 +1,16 @@
-# Contents:
+# Gothic Free Aim Wiki
 
- - [[Installation and Requirements|Installation-and-Requirements]]
-    -  [[Gothic 1|Installation-Steps-for-Gothic-1]]
-    -  [[Gothic 2|Installation-Steps-for-Gothic-2]]
- - [[Features & Configuration|Features-and-Configuration]]
-    - ...
- - [[Project Architecture|Project-Architecture]]  
- - [[Debugging|Debugging]]
+## Contents:
+
+> [[Installation & Requirements|Installation-and-Requirements]]  
+ &nbsp; &nbsp; [[Gothic 1|Installation-Steps-for-Gothic-1]]  
+ &nbsp; &nbsp; [[Gothic 2|Installation-Steps-for-Gothic-2]]  
+[[Features & Configuration|Features-and-Configuration]]  
+ &nbsp; &nbsp; [[Free Aiming|Free-Aiming]]  
+ &nbsp; &nbsp; &nbsp; &nbsp; [[For Ranged Combat|Free-Aiming-For-Ranged-Combat]]  
+ &nbsp; &nbsp; &nbsp; &nbsp; [[For Spells|Free-Aiming-For-Spells]]  
+ &nbsp; &nbsp; [[Re-usable Projectiles|Reusable-Projectiles]]  
+ &nbsp; &nbsp; [[Custom Collisions|Custom-Collisions]]  
+ &nbsp; &nbsp; [[Critical Hits|Critical-Hits]]  
+[[Project Architecture|Project-Architecture]]  
+[[Debugging|Debugging]]
