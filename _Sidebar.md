@@ -6,7 +6,7 @@
  &nbsp; &nbsp; [[Free Aiming|Free-Aiming]]  
  &nbsp; &nbsp; &nbsp; &nbsp; [[For Ranged Combat|Free-Aiming-For-Ranged-Combat]]  
  &nbsp; &nbsp; &nbsp; &nbsp; [[For Spells|Free-Aiming-For-Spells]]  
- &nbsp; &nbsp; [[Re-use Projectiles|Re-use-Projectiles]]  
+ &nbsp; &nbsp; [[Re-usable Projectiles|Reusable-Projectiles]]  
  &nbsp; &nbsp; [[Custom Collisions|Custom-Collisions]]  
  &nbsp; &nbsp; [[Critical Hits|Critical-Hits]]  
 [[Project Architecture|Project-Architecture]]  
