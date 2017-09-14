@@ -13,4 +13,4 @@
  &nbsp; &nbsp; [[Custom Collisions|Custom-Collisions]]  
  &nbsp; &nbsp; [[Critical Hits|Critical-Hits]]  
 [[Project Architecture|Project-Architecture]]  
-[[Debugging|Debugging]]
+[[Debugging|Debugging-and-Console-Commands]]
