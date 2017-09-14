@@ -10,8 +10,7 @@ Please respect my efforts and accredit my work in your project accordingly, i.e.
 
 If you omit this, you are stating this was your own work which is effectively violating the license.
 
-
-----
+<br/>
 
 ## Installation Steps for Gothic 2
 
@@ -78,7 +77,7 @@ If you omit this, you are stating this was your own work which is effectively vi
     ```
     GFA_Init(GFA_ALL & ~GFA_CRITICALHIT);
     ```
-    Read on [here](Features-and-Requirements#initialization-by-features) to find out more about the different
+    Read on [here](Features-and-Configuration#initialization-by-features) to find out more about the different
     features.
  8. In `_work\data\Anims\Humans.mds` add the lines as indicated in `_work\data\Anims\Humans.mds.additions`.  
     Do the same analogous for `_work\data\Anims\MDS_Overlay\Humans_BowT2.mds.additions` and
