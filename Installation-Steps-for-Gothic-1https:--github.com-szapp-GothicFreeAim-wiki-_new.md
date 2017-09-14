@@ -1,0 +1,77 @@
+1. Make sure [Ikarus](http://forum.worldofplayers.de/forum/threads/1299679) and [LeGo](https://app.assembla.com/spaces/lego2/subversion/source/HEAD/dev) are installed and parsed in `_work\data\Scripts\Content\Gothic.src`.
+2. Copy all files from this repository into your Gothic installation. Mind the relative paths. Do not forget the
+   binary files (textures) that come with the [release](http://github.com/szapp/GothicFreeAim/releases/latest).
+3. Have the files parsed:  
+    - In `_work\data\Scripts\Content\Gothic.src`, somewhere **after** Ikarus, LeGo and `ANIMS\FOCUS.D`, add
+      ```
+      FREEAIM\freeAim_G1.src
+      ````
+    - In `_work\data\Scripts\System\Camera.src`, at the end, add
+      ```
+      camera\caminstfreeaim.d
+      ```
+    - In `_work\data\Scripts\System\PFX.src`, at the end, add
+       ```
+       Pfx\PfxInstFreeAim_G1.d
+       ```
+    - In `_work\data\Scripts\System\SFX.src`, at the end, add
+       ```
+       sfx\sfxinstfreeaim.d
+       ```
+    - In `_work\data\Scripts\System\VisualFX.src`, at the end, add
+       ```
+       visualfx\visualfxfreeaim.d
+       ```
+    - In `_work\data\Scripts\System\Menu.src`, between `_intern\menu.d` and `menu\menu_main.d`, add
+       ```
+       menu\menu_opt_game_freeaim.d
+       ```
+ 4. Add a new menu entry to the options game menu. With this users can enable and disable free aiming from the options
+    menu. Keep in mind, that there are still players preferring keyboard controls over mouse. Free aiming will always
+    be possible to disable in the `Gothic.ini` file.
+
+    - In `_work\data\Scripts\System\Menu\Menu_Opt_Game.d` find `items[XX] = "MENUITEM_GAME_BACK";` in the instance `MENU_OPT_GAME` and change it to
+      ```
+      items[XX]       = "MENUITEM_OPT_GFA";
+      items[XX+1]     = "MENUITEM_OPT_GFA_CHOICE";
+
+      items[XX+2]     = "MENUITEM_GAME_BACK";
+      ```
+      By default, `XX` is 14.
+
+    - In the same file find `posy = MENU_BACK_Y;` in the instance `MENUITEM_GAME_BACK` and change it to
+      ```
+      posy = MENU_BACK_Y+300;
+      ```
+
+    - In `_work\data\Scripts\System\Menu\Menu_Opt_Game_FreeAim.d` set the constant `MENU_ID_GFA` to the next
+      available slot in the menu, typically `(XX-1)/2`. For example:
+      ```
+      const int  MENU_ID_GFA      = 7; // Next available Y-spot in the menu
+      ```
+
+    - In the same file you might have to adjust the menu labels. By default they are in German.
+
+ 7. In `_work\data\Scripts\Content\Story\Startup.d` find the function `INIT_Global()`. If you do not have that
+    function yet, create it and call it from all `INIT_*()` functions in that file (not the `INIT_SUB_*()`
+    functions!). Inside, either somewhere *after* Ikarus and LeGo or *instead* of them, initialize Gothic Free Aim
+    with
+    ```
+    GFA_Init(GFA_ALL);
+    ```
+    `GFA_ALL` will enable all features that come with this script package. You can disable features like so
+    ```
+    GFA_Init(GFA_ALL & ~GFA_CRITICALHIT);
+    ```
+    Read on [here](configuration) to find out more about the different features.
+ 8. In `_work\data\Anims\Humans.mds` add the lines as indicated in `_work\data\Anims\Humans.mds.additions`.  
+    Do the same analogous for `_work\data\Anims\MDS_Overlay\Humans_BowT2.mds.additions` and
+    `_work\data\Anims\MDS_Overlay\Humans_CBowT2.mds.additions`.
+ 9. Backup and delete the following files
+    - `_work\data\Anims\_compiled\HUMANS.MDH`
+    - `_work\data\Anims\_compiled\HUMANS_BOWT2.MDH`
+    - `_work\data\Anims\_compiled\HUMANS_CBOWT2.MDH`
+
+    You might have to start the game twice for the animations to fully work.
+
+After parsing the scripts, GFA should be fully implemented. Read on [here](configuration) to find out how to adjust GFA to your preferences.
