@@ -1,4 +1,4 @@
-## Contents:
+# Contents:
 
  - [[Installation and Requirements|Installation-and-Requirements]]
     -  [[Gothic 1|Installation-Steps-for-Gothic-1]]
