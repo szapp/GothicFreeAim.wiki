@@ -1,0 +1,44 @@
+## Initialization by Features
+
+Gothic Free Aim comes various features (besides free aiming itself). These features can be used completely independently, even without using free aiming itself.
+To use GFA with a selected set of features only, GFA can be initialized with different flags.
+
+Flag                    | Feature
+:---------------------- | ---------------------------------
+`GFA_RANGED`            | Free aiming for ranged combat
+`GFA_SPELLS`            | Free aiming for spells
+`GFA_REUSE_PROJECTILES` | Shot projectiles are collectable
+`GFA_CUSTOM_COLLISIONS` | Manipulate collision behaviors
+`GFA_CRITICALHITS`      | Critical hits for ranged combat
+|                       |                                  |
+`GFA_ALL`               | Use all features
+
+These flags can be combined to initialize GFA selectively:
+```
+GFA_Init(GFA_ALL);                                   // Initialize all features
+GFA_Init(GFA_ALL & ~GFA_CRITICALHITS & ~GFA_SPELLS); // Initialize all but critical hits and free aiming for spells
+GFA_INIT(GFA_REUSE_PROJECTILES | GFA_RANGED);        // Initialize re-using of projectiles and free aiming for ranged combat only
+```
+
+## Configuration
+
+The configuration is mostly implemented by calling outsourced functions. This is to separate the internal mechanisms of this script package cleanly from the customization. These outsourced configuration functions can be freely adjusted. The only restrictions are the function signature and the type of return value. What happens inside the functions is fully up to you.  
+Other settings are offered as constants that can simply be changed.
+
+The configuration is grouped by features.
+- [[Free aiming|Free-Aiming]]
+    - [[Free aiming for ranged combat|Ranged-Combat]]
+        - [[Draw force|Ranged-Combat#draw-force]]
+        - [[Recoil|Ranged-Combat#recoil]]
+        - [[Initial damage|Ranged-Combat#initial-damage]]
+        - [[Hit chance by scattering|Ranged-Combat#scattering]]
+    - [[Free aiming for spells|Spells]]
+    - [[Reticle adjustments|Free-Aiming#reticle]]
+    - [[Various settings|various-settings]]
+- [[Re-usable projectiles|Reusable-Projectiles]]
+- [[Custom collisions|Custom-Collisions]]
+    - [[Collision with NPCs|Custom-Collisions#npcs]]
+    - [[Collision with World|Custom-Collisions#world]]
+    - [[Damage behaviors|Custom-Collisions#damage-behaviors]]
+- [[Critical hits|Critical-Hits]]
+- [[Additional settings|Additional-Settings]]
