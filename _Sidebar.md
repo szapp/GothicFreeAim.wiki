@@ -11,4 +11,5 @@
  &nbsp; &nbsp; [[Critical Hits|Critical-Hits]]  
  &nbsp; &nbsp; [[Additional Settings|Additional-Settings]]  
 [[Project Architecture|Project-Architecture]]  
-[[Debugging & Console Commands|Debugging-and-Console-Commands]]
+[[Debugging & Console Commands|Debugging-and-Console-Commands]]  
+[[Tutorials|Tutorials]]
