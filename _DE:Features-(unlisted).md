@@ -40,7 +40,7 @@ Diese Sub-Features sind vielseitig [[anpassbar|Ranged-Combat#wiki-wrapper]]. Die
 
 ### Zauber
 
-Freies Zielen für Zauber erlaubt zaubern in jegliche Richtungen, in die das Fadenkreuz zeigt. Zauber fliegen dabei genau auf das Fadenkreuz zu und sind nicht von Schwerkraft oder Streuung betroffen (so wie das für [[freies Zielen für Fernkampf|#fernkampf]] der Fall ist).
+Freies Zielen für Zauber erlaubt zaubern in jegliche Richtungen, in die das Fadenkreuz zeigt. Zauber fliegen dabei genau auf das Fadenkreuz zu und sind nicht von Schwerkraft oder Streuung betroffen (so wie das für [freies Zielen für Fernkampf](#fernkampf) der Fall ist).
 
 Nicht alle Zauber erlauben freies Zielen und somit die Anzeige eines Fadenkreuzes und das Bewegen während dem Zaubern. Nur Zauber, die auf einen Fokus wirken, aber keinen erfordern, unterstützen freies Zielen. Schlaf, z.B., erfordert zum Zaubern einen festen Fokus und ist deshalb nicht unterstützt. Genauso wenig werden Beschörungs-, Teleport-, Heil-, Licht- und Flächenzauber unterstützt. Diese bleiben in der Mechanik grösstenteils unverändert. Zauber, wie Feuerball, Untote vernichten oder Eisblock und die grosse Anzahl der verbleibenden Zauber erlauben freies Zielen.
 
