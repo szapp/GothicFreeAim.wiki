@@ -9,19 +9,19 @@ that enables free aiming for ranged weapons and spells.**
 <table width="100%">
 <td align="left">
 
-[[Features|Features]]  
-[[Installation & Requirements|Installation-and-Requirements]]  
- &nbsp; &nbsp; [[Gothic 1|Installation-Steps-for-Gothic-1]]  
- &nbsp; &nbsp; [[Gothic 2|Installation-Steps-for-Gothic-2]]  
-[[Features & Configuration|Features-and-Configuration]]  
- &nbsp; &nbsp; [[Free Aiming|Free-Aiming]]  
- &nbsp; &nbsp; &nbsp; &nbsp; [[Ranged Combat|Free-Aiming-For-Ranged-Combat]]  
- &nbsp; &nbsp; &nbsp; &nbsp; [[Spells|Free-Aiming-For-Spells]]  
- &nbsp; &nbsp; [[Re-usable Projectiles|Reusable-Projectiles]]  
- &nbsp; &nbsp; [[Custom Collisions|Custom-Collisions]]  
- &nbsp; &nbsp; [[Critical Hits|Critical-Hits]]  
- &nbsp; &nbsp; [[Additional Settings|Additional-Settings]]  
-[[Project Architecture|Project-Architecture]]  
-[[Debugging & Console Commands|Debugging-and-Console-Commands]]  
+[[Features|Features#wiki-wrapper]]  
+[[Installation & Requirements|Installation-and-Requirements#wiki-wrapper]]  
+ &nbsp; &nbsp; [[Gothic 1|Installation-Steps-for-Gothic-1#wiki-wrapper]]  
+ &nbsp; &nbsp; [[Gothic 2|Installation-Steps-for-Gothic-2#wiki-wrapper]]  
+[[Features & Configuration|Features-and-Configuration#wiki-wrapper]]  
+ &nbsp; &nbsp; [[Free Aiming|Free-Aiming#wiki-wrapper]]  
+ &nbsp; &nbsp; &nbsp; &nbsp; [[Ranged Combat|Free-Aiming-For-Ranged-Combat#wiki-wrapper]]  
+ &nbsp; &nbsp; &nbsp; &nbsp; [[Spells|Free-Aiming-For-Spells#wiki-wrapper]]  
+ &nbsp; &nbsp; [[Re-usable Projectiles|Reusable-Projectiles#wiki-wrapper]]  
+ &nbsp; &nbsp; [[Custom Collisions|Custom-Collisions#wiki-wrapper]]  
+ &nbsp; &nbsp; [[Critical Hits|Critical-Hits#wiki-wrapper]]  
+ &nbsp; &nbsp; [[Additional Settings|Additional-Settings#wiki-wrapper]]  
+[[Project Architecture|Project-Architecture#wiki-wrapper]]  
+[[Debugging & Console Commands|Debugging-and-Console-Commands#wiki-wrapper]]  
 [Download](../releases)  
-[[Tutorials|Tutorials]]</td></table></div>
+[[Tutorials|Tutorials#wiki-wrapper]]</td></table></div>
