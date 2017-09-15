@@ -12,8 +12,8 @@
 
 Although this script package is compatible with both Gothic 1 and Gothic2, there are subtle differences in the installation processes. Follow the respective links.
 
- - [[Installation for Gothic 1|Installation-Steps-for-Gothic-1]]
- - [[Installation for Gothic 2|Installation-Steps-for-Gothic-2]]
+ - [[Installation for Gothic 1|Installation-Steps-for-Gothic-1#wiki-wrapper]]
+ - [[Installation for Gothic 2|Installation-Steps-for-Gothic-2#wiki-wrapper]]
 
 ## Usage (Important!)
 
