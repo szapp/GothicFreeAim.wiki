@@ -51,7 +51,7 @@ Damit so ein Test gut von statten gehen kann, ist es wichtig zu wissen, was sich
 
 Zu den einzelnen Features gibt es hier weiter unten genauere Informationen worauf dort jeweils beim Testen geachtet werden kann/sollte.
 
-Nicht wundern, wenn hier manchmal von Skriptpaket und dann wieder von Erweiterungsmodifikationen die Rede ist. Diese Informationsseite geht an alle Beta-Tester, von den einige das Skriptpaket und andere die Erweiterungsmods verwenden. Auch Gothic 1 und Gothic 2 ist beides vertreten. Beachte einfach die für dich relevanten Informationen.
+Nicht wundern, wenn hier manchmal von Skriptpaket und dann wieder von Erweiterungsmodifikationen die Rede ist. Diese Informationsseite geht an alle Beta-Tester, von denen einige das Skriptpaket und andere die Erweiterungsmods verwenden. Auch Gothic 1 und Gothic 2 ist beides vertreten. Beachte einfach die für dich relevanten Informationen.
 
 # Vorgehensweise
 
@@ -64,9 +64,11 @@ Nachfolgend findest du zu den beiden Typen einige Anhaltspunkte, worauf geachtet
 
 Zuvor noch einige generelle Hilfestellungen. Das Skriptpaket (und auch die Erweiterungsmods) kommen mit Konsolenbefehlen, die einige Informationen zum Debuggen liefern können. Standardmässig sind alle Debugging-Informationen, die an den zSpy geschickt werden können ausgeschaltet. Diese lassen sich per Konsolenbefehl aber aktivieren. Dazu hier eine [[Referenz mit allen Befehlen und Debugging-Ausgaben auf dem zSpy|Debugging-and-Console-Commands#wiki-wrapper]].
 
-# Typ 1: Gezielte Stresstests
+Bedenke, dass (hoffentlich) jeder Tester diese Seite liest, und du nicht alles testen musst/sollst. Nimm dir lieber einige Sachen heraus, die dich interessieren und prüfe sie ins Detail - oder - wenn du den Spass verlierst konzentriere dich auf ein anderes Feature. Dabei wäre es dann für mich hilfreich, abschliessend von dir zu wissen, was du inwiefern getestet hast, damit ich am Ende der Beta-Phase noch mögliche Lücken selbst schliessen kann.
 
-Für gezielte, eher technische Test, kannst du dir entweder die Erweiterungsmod nehmen und per Marvin-Mode und Debugging-Ausgaben testen, oder du installierst dir das Skriptpaket und manipulierst hier sogar die [[Konfiguration|Features-and-Configuration#wiki-wrapper]] um noch gezielter zu testen.
+## Typ 1: Gezielte Stresstests
+
+Für gezielte, eher technische Tests, kannst du dir entweder die Erweiterungsmod nehmen und per Marvin-Mode und Debugging-Ausgaben testen, oder du installierst dir das Skriptpaket und manipulierst hier sogar die [[Konfiguration|Features-and-Configuration#wiki-wrapper]] um noch gezielter zu testen.
 
 Sich der Konfiguration anzunehmen wäre ein extremer Bonus für den ich natürlich sehr dankbar wäre, allerdings möchte ich das von keinem erwarten. Falls du allerdings darauf Lust hast, dich etwas mit der Konfiguration auseinander zu setzen, wäre ich gespannt was du von der Dokumentation und der Benutzerfreundlichkeit sagst. Um sich einen Überblick zu verschaffen, sollte das Wiki [[hier|Features-and-Configuration#wiki-wrapper]] etwas weiter helfen, sowie auch das [[Diagramm zur Projektarchitektur|Project-Architecture#wiki-wrapper]], die alle Funktionen in Verbindung setzt.
 
@@ -74,11 +76,11 @@ Bei den gezielten technischen Tests geht es vor allem auch um Ausnahmesituatione
 
 [Hier](#featuretests) findest du zu jedem Feature einige Stichpunkte, was Untersuchung bedarf.
 
-# Typ 2: Story-fokussierte Tests
+## Typ 2: Story-fokussierte Tests
 
 Ziel des Testens ist es hier nichts explizit zu testen, sondern die Erweiterungsmod "normal" durch- oder anzuspielen und dabei auf das generelle Spielgefühl, Balancing und Ungereimtheiten zu achten.
 
-Hier bietet sich am besten an, die verpackte Erweiterungsmod zu installieren und einfach Gothic 1 oder Gothic 2 damit durchzuspielen (komplett durchspielen sollte nicht notwendig sein). Dabei ist interessant, dass man nicht zwingend mit einem neuen Spiel anfangen muss. Spielstände von den originalen Gothic-Teilen sind mit der Erweiterungsmod kompatibel, sodass man von einem beliebigen Spielstand starten kann (im World of Gothic Forum sollten einige Speicherstände zu Verfügung stehen).
+Hier bietet sich am besten an, die verpackte Erweiterungsmod zu installieren und einfach Gothic 1 oder Gothic 2 damit zu spielen (komplett durchspielen sollte nicht notwendig sein). Dabei ist interessant, dass man nicht zwingend mit einem neuen Spiel anfangen muss. Spielstände von den originalen Gothic-Teilen sind mit der Erweiterungsmod kompatibel, sodass man von einem beliebigen Spielstand starten kann (im World of Gothic Forum sollten einige Speicherstände zu Verfügung stehen).
 
 > Nebenbemerkung: Speicherstände sind nur in einer Richtung kompatibel, da in der Erweiterungsmod einmalig die Anzahl der Pfeile und Bolzen reduziert werden, was natürlich nur in eine Richtung funktioniert. Ebenso wenig ist die Gothic 2 Erweiterungsmod mit einer älteren Version der Mod kompatibel!
 
@@ -86,7 +88,7 @@ Auf die [Featuretests](#featuretests) unten musst du also nicht gezielt eingehen
 Hier sind die Fragen etwas anders gestellt:
 - **Spielgefühl**
     - Kann man das Spiel normal spielen, oder fallen dir Nachteile auf?
-    - Treten Ungereimtheiten im Storylauf auf?
+    - Treten Ungereimtheiten im Storyverlauf auf?
     - Stehen die Features irgendwie im Konflikt mit Quests?
 - **Feies Zielen generell**
     - Wie ist die Maussteuerung?
@@ -101,6 +103,10 @@ Hier sind die Fragen etwas anders gestellt:
 - **Balancing zwischen Bogen und Armbrust**
     - Bogen haben ja die Spannkraft und Armbrüste dafür einen Rückstoss und benötigen ruhiges Zielen (siehe [[hier|_DE:Features-(unlisted)#fernkampf]]). Ist nun plötzlich eines der
       beiden overpowered, oder sehr benachteiligt?
+- **Bewegen während dem Zielen**
+    - Sehen die Animationen realistisch aus?
+    - Ist die Schnelligkeit der Bewegungen in Ordnung?
+    - Fördert oder hemmt es das Spielgefühl, dass man in der Gothic 2 Steuerung bei Zaubern anders läuft?
 - **Wiederaufsammeln von Projektilen**
     - Gibt es im Laufe der Story eine Pfeil/Bolzen-Knappheit, oder im Gegenteil, immer noch zu viele?
     - Sieht es unnatürlich aus, wie die Pfeile auf dem Boden liegenbleiben?
@@ -142,8 +148,6 @@ Ich möchte das ganze möglichst offen gestalten. Ich freue mich also auch immer
 # Featuretests
 
 Hier einige Informationen zu jedem Feature, welche man unter die Lupe nehmen kann. Dabei handelt es sich nur um Ansätze. Nimm diese Informationen also nur als unvollständige Referenz auf. Ich würde mich freuen, wenn die Features darüber hinaus noch in Wegen getestet werden, die ich noch nicht bedacht habe.
-
-Bedenke, dass (hoffentlich) jeder Tester diese Seite liest, und du nicht alles testen musst/sollst. Nimm dir lieber einige Sachen heraus, die dich interessieren und prüfe sie ins Detail - oder - wenn du den Spass verlierst konzentriere dich auf ein anderes Feature. Dabei wäre es dann für mich hilfreich, abschliessend von dir zu wissen, was du inwiefern getestet hast, damit ich am Ende der Beta-Phase noch mögliche Lücken selbst schliessen kann.
 
 - [Freies Zielen testen](#freies-zielen-testen)
     - Fernkampf
