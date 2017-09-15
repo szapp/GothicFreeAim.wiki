@@ -100,13 +100,16 @@ Hier sind einige Informationen zu jedem Feature, welche man unter die Lupe nehme
 - Freies Zielen testen
     - Wie ist die Maussteuerung?
     - Balancing zwischen freiem Zielen an/aus: Bringt eins wahnsinnig mehr Vorteile dem anderen gegenüber?
-    - Balancing zwischen Gothic 1 und Gothic 2 Steuerung: Fühlen sie sich ähnlich an, oder funktioniert das eine
-      schlechter als das andere?
-    - Balancing zwischen Bogen und Armbrust: [[Hier|_DE:Features-(unlisted)#fernkampf]]) sind die Unterschiede
+    - Balancing zwischen Gothic 1 Steuerung und Gothic 2 Steuerung: Fühlen sie sich ähnlich an, oder funktioniert das
+      eine schlechter als das andere?
+    - Balancing zwischen Bogen und Armbrust: [[Hier|_DE:Features-(unlisted)#fernkampf]] sind die Unterschiede
       erklärt. Ist nun plötzlich eines der beiden overpowered, oder sehr benachteiligt?
-    - Bewegen während des Zielens:
-        - Sehen die Animationen realistisch aus?
+    - Bewegen während des Zielens:  
+      *Die Animationen nenne ich "erste Iteration" und gehe davon aus, dass es davon noch weitere Iterationen geben wird, bis es nichts mehr zu verbessern gibt. Bitte also nichts zurückhalten, wenn sie irgendwo schöner sein könnten.*
+        - Sehen die Animationen realistisch aus? Wenn nein, kannst du fest machen, woran das genau liegt (was soll ich genau verbessern)?
         - Ist die Schnelligkeit der Bewegungen in Ordnung?
+        - Sehen die Animationen für alle Zauber gut aus (während dem Aufladen verändert sich bei manchen Zaubern die Pose des Spielers)?
+        - Vor allem Meinungen zu den Animationen der Armbrust Stufe 2 interessieren mich.
     - Ist die Schwerkraft in der Flugbahn von Projektilen realistisch?
     - Kommt es immer noch vor, dass man NPCs im Fernkampf bewusstlos schiessen kann (anstatt dass sie direkt sterben)?
     - Ist es (auf Entfernung) viel zu schwer/leicht Gegner zu treffen?
@@ -114,7 +117,7 @@ Hier sind einige Informationen zu jedem Feature, welche man unter die Lupe nehme
 - Wieder aufsammeln von Projektilen testen
     - Kann man Pfeile immer aufsammeln (egal ob nach Weltenwechsel, Speichern/Laden, Neustarten, etc.)?
 - Kollisionen testen  
-  *Diese Tests sind gerade für Gothic 1 wichtig, da dort das Kollisionensverhalten neu implementiert sind.*
+  *Diese Tests sind gerade für Gothic 1 wichtig, da dort das Kollisionensverhalten neu implementiert ist.*
     - Sieht es unnatürlich aus, wie die Pfeile auf dem Boden liegen-/im Holz stecken bleiben?
     - *Gothic 1:* Wirken die Kollisionssounds realisitisch (neu implementiert, existierten vorher nicht).
 - Kritische Treffer testen
@@ -149,4 +152,4 @@ Es versteht sich von allein, dass ein Bug Report möglichst viele Informationen 
 
 Auch ist es nicht schlimm, wenn du dir nicht sicher bist, ob etwas ein Bug sein könnte, oder falls du denkst mir könnte das schon bekannt sein. Lieber einige falsch-positive als einen falsch-negativ, der dann die Beta-Phase überlebt. Lass mich einfach all deine Gedanken zu Gothic Free Aim oder den Erweiterungsmods wissen.
 
-Ich möchte das ganze möglichst offen gestalten. Ich freue mich also auch immer, wenn du mir zwischen durch jegliche Rückmeldungen geben willst (ob positiv oder negativ). Das ist aber nicht notwendig.
+Ich möchte das ganze möglichst offen gestalten. Ich freue mich also auch immer, wenn du mir zwischendurch jegliche Rückmeldungen geben willst (ob positiv oder negativ). Das ist aber nicht notwendig.
