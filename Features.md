@@ -1,5 +1,5 @@
 Gothic Free Aim offers more than just free aiming and comes with a number of associated sub-features. They are listed here and are explained in how exactly they change the game mechanics.  
-It is not elaborated upon the vast configuration options of each feature. You can read more about it [[here|Features-and-Configuration]].
+It is not elaborated upon the vast configuration options of each feature. You can read more about it [[here|Features-and-Configuration#wiki-wrapper]].
 
 ## List of Features
 - [Free aiming](#free-aiming)
@@ -9,7 +9,7 @@ It is not elaborated upon the vast configuration options of each feature. You ca
 - [Custom collisions](#custom-collisions)
 - [Critical hits](#critical-hits)
 
-The features are highly configurable and can be individually enabled or disabled. You can find more in-depth information [[here|Features-and-Configuration]].
+The features are highly configurable and can be individually enabled or disabled. You can find more in-depth information [[here|Features-and-Configuration#wiki-wrapper]].
 
 ----
 
@@ -35,7 +35,7 @@ Free aiming for ranged weapons includes the most sub-features. Here is an unsort
   hit chance is implemented by scattering the shots. This accuracy is scaled with the weapon hit chance in Gothic 2
   and with dexterity in Gothic 1, where a value 100 corresponds to 100% accuracy, which is 0% scattering of shots.
 
-These sub-features are highly [[customizable|Ranged-Combat]]. The above details show the example configuration that is set by default.
+These sub-features are highly [[customizable|Ranged-Combat#wiki-wrapper]]. The above details show the example configuration that is set by default.
 
 ### Spells
 
@@ -49,7 +49,7 @@ There are no further customization options for free aiming with spells, aside fr
 
 By default, arrows and bolts vanish upon hitting a surface in both Gothic 1 and Gothic 2. Here, however, whether they get stuck in wooden surfaces or bounce off of stone, they remain in the world and can be collected and reused. Additionally, the can be retrieved from the inventories of shot NPCs.
 
-The details of this feature are [[customizable|Re-usable-Projectiles]], e.g. when is a projectile collectable, is it replaced by a "used" projectile.
+The details of this feature are [[customizable|Re-usable-Projectiles#wiki-wrapper]], e.g. when is a projectile collectable, is it replaced by a "used" projectile.
 
 > Note, that this feature requires re-balancing the amount of projectiles present in the world. By default, there would be too many, as a large number can be re-used.
 
@@ -57,7 +57,7 @@ The details of this feature are [[customizable|Re-usable-Projectiles]], e.g. whe
 
 By default, arrows and bolts always vanish on impact in Gothic 1. In Gothic 2, they additionally bounce off of certain surfaces or may get stuck in wooden surfaces. The feature here in itself essentially only implements this behavior for Gothic 1.
 
-The real power of the feature (for both Gothic 1 and Gothic 2), however, lies in its [[customization|Custom-Collisions]]. It is possible to design collision behavior rules by surface material and texture and to alter hit registration on NPCs.
+The real power of the feature (for both Gothic 1 and Gothic 2), however, lies in its [[customization|Custom-Collisions#wiki-wrapper]]. It is possible to design collision behavior rules by surface material and texture and to alter hit registration on NPCs.
 
 ## Critical Hits
 
@@ -65,4 +65,4 @@ By default critical hits in ranged combat are scaled with the weapon talent in G
 
 With the ability of free aiming, it is possible to detect critical hits by hitting body parts. In its default configuration, this feature gives a damage multiplier for head shots.
 
-These critical hit zones (or weak spots) can be individually [[configured|Critical-Hits]] for all NPCs.
+These critical hit zones (or weak spots) can be individually [[configured|Critical-Hits#wiki-wrapper]] for all NPCs.
