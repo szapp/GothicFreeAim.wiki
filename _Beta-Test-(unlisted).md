@@ -8,10 +8,12 @@ Vielen Dank, dass du am Beta-Test von Gothic Free Aim teilnimmst! Hier findest d
 
 # Inhalt
 
-- [Eckdata](#eckdaten)
+- [Eckdaten](#eckdaten)
 - [Informationen zu GFA](#informationen-zu-gfa)
 - [Vorgehensweise](#vorgehensweise)
 - [Installation](#installation)
+- [Bug Reports](#bug-reports)
+- [Featuretests](#featuretests)
 
 ---
 
@@ -19,7 +21,7 @@ Vielen Dank, dass du am Beta-Test von Gothic Free Aim teilnimmst! Hier findest d
 
 <table width="100%">
  <tr><td>Startdatum</td><td>15. September 2017</td></tr>
- <tr><td>Enddatum</td><td>Offen (Dauer ca. drei Wochen)</td></tr>
+ <tr><td>Enddatum</td><td>Offen (Angesetzte dauer ca. drei Wochen)</td></tr>
  <tr><td valign="top">Plattform</td>
   <td>
    &bull; Gothic 1<br/>
@@ -49,6 +51,8 @@ Damit so ein Test gut von statten gehen kann, ist es wichtig zu wissen, was sich
 
 Zu den einzelnen Features gibt es hier weiter unten genauere Informationen worauf dort jeweils beim Testen geachtet werden kann/sollte.
 
+Nicht wundern, wenn hier manchmal von Skriptpaket und dann wieder von Erweiterungsmodifikationen die Rede ist. Diese Informationsseite geht an alle Beta-Tester, von den einige das Skriptpaket und andere die Erweiterungsmods verwenden. Auch Gothic 1 und Gothic 2 ist beides vertreten. Beachte einfach die für dich relevanten Informationen.
+
 # Vorgehensweise
 
 Bei den Testern denke ich an zwei Typen:
@@ -64,11 +68,11 @@ Zuvor noch einige generelle Hilfestellungen. Das Skriptpaket (und auch die Erwei
 
 Für gezielte, eher technische Test, kannst du dir entweder die Erweiterungsmod nehmen und per Marvin-Mode und Debugging-Ausgaben testen, oder du installierst dir das Skriptpaket und manipulierst hier sogar die [[Konfiguration|Features-and-Configuration#wiki-wrapper]] um noch gezielter zu testen.
 
-Sich der Konfiguration anzunehmen wäre ein extremer Bonus für den ich natürlich sehr dankbar wäre, allerdings möchte ich das von keinem erwarten. Falls du allerdings darauf Lust hast, dich etwas mit der Konfiguration auseinander zu setzen, wäre ich gespannt was du von der Dokumentation und der Benutzerfreundlichkeit sagst. Um sich einen Überblick zu verschaffen, sollte das Wiki hier etwas weiter helfen, sowie auch das [[Diagramm zur Projektarchitektur|Project-Architecture#wiki-wrapper]], die alle Funktionen in Verbindung setzt.
+Sich der Konfiguration anzunehmen wäre ein extremer Bonus für den ich natürlich sehr dankbar wäre, allerdings möchte ich das von keinem erwarten. Falls du allerdings darauf Lust hast, dich etwas mit der Konfiguration auseinander zu setzen, wäre ich gespannt was du von der Dokumentation und der Benutzerfreundlichkeit sagst. Um sich einen Überblick zu verschaffen, sollte das Wiki [[hier|Features-and-Configuration#wiki-wrapper]] etwas weiter helfen, sowie auch das [[Diagramm zur Projektarchitektur|Project-Architecture#wiki-wrapper]], die alle Funktionen in Verbindung setzt.
 
+Bei den gezielten technischen Tests geht es vor allem auch um Ausnahmesituationen. Z.B. Weltenwechsel, Spielladen, Fallen, Schwimmen. Diese habe schon ausgiebig abgeklappert, aber vielleicht habe etwas übersehen. Vor allem sind Ideen und Tests, die darüber hinaus gehen wichtig.
 
-
-...
+[Hier](#featuretests) findest du zu jedem Feature einige Stichpunkte, was Untersuchung bedarf.
 
 # Typ 2: Story-fokussierte Tests
 
@@ -78,9 +82,26 @@ Hier bietet sich am besten an, die verpackte Erweiterungsmod zu installieren und
 
 > Nebenbemerkung: Speicherstände sind nur in einer Richtung kompatibel, da in der Erweiterungsmod einmalig die Anzahl der Pfeile und Bolzen reduziert werden, was natürlich nur in eine Richtung funktioniert. Ebenso wenig ist die Gothic 2 Erweiterungsmod mit einer älteren Version der Mod kompatibel!
 
-# Features
-
-Hier einige Informationen zu jedem Feature, welche man unter die Lupe nehmen kann. Dabei handelt es sich nur um Ansätze. Nimm diese Informationen also nur als unvollständige Referenz auf. Ich würde mich freuen, wenn die Features darüber hinaus noch in Wegen getestet werden, die ich noch nicht bedacht habe.
+Auf die [Featuretests](#featuretests) unten musst du also nicht gezielt eingehen. Es sei denn du möchtest das.  
+Wichtiger ist es hier, zu testen...
+- **...wie sich das Spielgefühl macht**
+    - Kann man das Spiel normal spielen, oder fallen dir Nachteile auf?
+    - Treten Ungereimtheiten im Storylauf auf?
+    - Stehen die Features irgendwie im Konflikt mit Quests?
+- **...wie sich das Balancing zwischen freiem Zielen an/aus anfühlt**
+    - Bringt eins wahnsinnig mehr Vorteile dem anderen gegenüber?
+- **...wie sich das Balancing zwischen Gothic 1 und Gothic 2 Steuerung anfühlt**
+    - Fühlen sie sich ähnlich an, oder funktioniert das eine schlechter als das andere?
+- **...wie sich das Balancing zwischen Bogen und Armbrust anfühlt**
+    - Bogen haben ja die Spannkraft und Armbrüste dafür einen Rückstoss und benötigen ruhiges Zielen (siehe [[hier|_DE:Features-(unlisted)#fernkampf]]). Ist nun plötzlich eines der
+      beiden overpowered, oder sehr benachteiligt?
+- **...wie sich das Zielen generell anfühlt**
+    - Wie ist die Maussteuerung?
+    - Ist die Schwerkraft in der Flugbahn von Projektilen realistisch?  
+    - Ist es beispielsweise, viel zu schwer/leicht Gegner zu treffen?
+    - Ist die Streuung realistisch und spiegelt sie die Trefferwahrscheinlichkeit wieder?
+    - Sind Kopfschüsse zu einfach/schwer?
+- ...aber trotzdem die Augen nach Bugs offen zu halten.
 
 # Installation
 
@@ -101,4 +122,33 @@ Wenn du dich hier genug informiert hast, kann es nun los gehen.
 
 # Bug Reports
 
-Auf welchem Weg du Bugs reportest, ist nicht wichtig. Du kannst sie mir PN über WoG schicken oder hier im Issuetracker von GitHub ein [Ticket öffnen](../issues/new?labels=bug,beta-test).
+Auf welchem Weg du Bugs reportest, ist nicht wichtig. Du kannst sie mir [PN über WoG](http://forum.worldofplayers.de/forum/private.php?do=newpm&u=25960) schicken oder hier im Issuetracker von GitHub ein [Ticket öffnen](../issues/new?title=Kurze+Bug-Beschreibung&body=So+viele+Details+wie+möglich&labels=bug,beta-test).
+
+Es versteht sich von allein, dass ein Bug Report möglichst viele Informationen enthalten sollte. Stresse dich aber bitte nicht zu sehr mir einen umfangreichen Bericht zu schreiben. Schick mir am besten so schnell wie möglich die ersten Informationen, nachtragen kannst du später immer noch mehr (falls überhaupt notwendig). Je schneller ich von den Bugs weiss, desto schneller werden sie noch während der Beta-Phase gefixt, wodurch möglicherweise andere erst sichtbar werden.
+
+Auch ist es nicht schlimm, wenn du dir nicht sicher bist, ob etwas ein Bug sein könnte, oder falls du denkst mir könnte das schon bekannt sein. Lieber einige falsch-positive als einen falsch-negativ, der dann die Beta-Phase überlebt. Lass mich einfach all deine Gedanken zu Gothic Free Aim oder den Erweiterungsmods wissen.
+
+Ich möchte das ganze möglichst offen gestalten. Ich freue mich also auch immer, wenn du mir zwischen durch jegliche Rückmeldungen geben willst (ob positiv oder negativ). Das ist aber nicht notwendig.
+
+<br/>
+
+----
+
+<br/>
+
+# Featuretests
+
+Hier einige Informationen zu jedem Feature, welche man unter die Lupe nehmen kann. Dabei handelt es sich nur um Ansätze. Nimm diese Informationen also nur als unvollständige Referenz auf. Ich würde mich freuen, wenn die Features darüber hinaus noch in Wegen getestet werden, die ich noch nicht bedacht habe.
+
+Bedenke, dass (hoffentlich) jeder Tester diese Seite liest, und du nicht alles testen musst/sollst. Nimm dir lieber einige Sachen heraus, die dich interessieren und prüfe sie ins Detail - oder - wenn du den Spass verlierst konzentriere dich auf ein anderes Feature. Dabei wäre es dann für mich hilfreich, abschliessend von dir zu wissen, was du inwiefern getestet hast, damit ich am Ende der Beta-Phase noch mögliche Lücken selbst schliessen kann.
+
+- [Freies Zielen testen](#freies-zielen-testen)
+    - Fernkampf
+    - Magie
+    - Bewegen während dem Zielen
+- Wieder aufsammeln von Projektilen testen
+- Kollisionen testen
+- Kritische Treffer testen
+
+## Freies Zielen testen
+
