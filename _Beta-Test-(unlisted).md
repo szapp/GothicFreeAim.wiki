@@ -11,9 +11,9 @@ Vielen Dank, dass du am Beta-Test von Gothic Free Aim teilnimmst! Hier findest d
 - [Eckdaten](#eckdaten)
 - [Informationen zu GFA](#informationen-zu-gfa)
 - [Vorgehensweise](#vorgehensweise)
+- [Featuretests](#featuretests)
 - [Installation](#installation)
 - [Bug Reports](#bug-reports)
-- [Featuretests](#featuretests)
 
 ---
 
@@ -84,33 +84,43 @@ Hier bietet sich am besten an, die verpackte Erweiterungsmod zu installieren und
 
 > Nebenbemerkung: Speicherstände sind nur in einer Richtung kompatibel, da in der Erweiterungsmod einmalig die Anzahl der Pfeile und Bolzen reduziert werden, was natürlich nur in eine Richtung funktioniert. Ebenso wenig ist die Gothic 2 Erweiterungsmod mit einer älteren Version der Mod kompatibel!
 
-Auf die [Featuretests](#featuretests) unten musst du also nicht gezielt eingehen. Es sei denn du möchtest das.  
-Hier sind die Fragen etwas anders gestellt:
-- **Spielgefühl**
-    - Kann man das Spiel normal spielen, oder fallen dir Nachteile auf?
-    - Treten Ungereimtheiten im Storyverlauf auf?
-    - Stehen die Features irgendwie im Konflikt mit Quests?
-- **Feies Zielen generell**
+[Nachfolgend](#featuretests) findest du zu jedem Feature einige Stichpunkte, was Untersuchung bedarf.
+
+Zusätzlich sind folgende Fragen zum Spielgefühl für diese Art von Tester interessant:
+- Kann man das Spiel normal spielen, oder fallen dir Nachteile auf?
+- Treten Ungereimtheiten im Storyverlauf auf?
+- Stehen die Features irgendwie im Konflikt mit Quests?
+- Fördert oder hemmt es das Spielgefühl, dass man in der Gothic 2 Steuerung bei Zaubern anders läuft?
+- Gibt es im Laufe der Story eine Pfeil/Bolzen-Knappheit, oder im Gegenteil, immer noch zu viele?
+
+# Featuretests
+
+Hier sind einige Informationen zu jedem Feature, welche man unter die Lupe nehmen kann. Dabei handelt es sich nur um Ansätze. Nimm diese Informationen also nur als unvollständige Referenz auf. Ich würde mich freuen, wenn die Features darüber hinaus noch in Wegen getestet werden, die ich noch nicht bedacht habe.
+
+- Freies Zielen testen
     - Wie ist die Maussteuerung?
-    - Ist die Schwerkraft in der Flugbahn von Projektilen realistisch?  
-    - Ist es beispielsweise, viel zu schwer/leicht Gegner zu treffen?
+    - Balancing zwischen freiem Zielen an/aus: Bringt eins wahnsinnig mehr Vorteile dem anderen gegenüber?
+    - Balancing zwischen Gothic 1 und Gothic 2 Steuerung: Fühlen sie sich ähnlich an, oder funktioniert das eine
+      schlechter als das andere?
+    - Balancing zwischen Bogen und Armbrust: [[Hier|_DE:Features-(unlisted)#fernkampf]]) sind die Unterschiede
+      erklärt. Ist nun plötzlich eines der beiden overpowered, oder sehr benachteiligt?
+    - Bewegen während des Zielens:
+        - Sehen die Animationen realistisch aus?
+        - Ist die Schnelligkeit der Bewegungen in Ordnung?
+    - Ist die Schwerkraft in der Flugbahn von Projektilen realistisch?
+    - Ist es (auf Entfernung) viel zu schwer/leicht Gegner zu treffen?
     - Ist die Streuung realistisch und spiegelt sie die Trefferwahrscheinlichkeit wieder?
-    - Sind Kopfschüsse zu einfach/schwer?
-- **Balancing zwischen freiem Zielen an/aus**
-    - Bringt eins wahnsinnig mehr Vorteile dem anderen gegenüber?
-- **Balancing zwischen Gothic 1 und Gothic 2 Steuerung**
-    - Fühlen sie sich ähnlich an, oder funktioniert das eine schlechter als das andere?
-- **Balancing zwischen Bogen und Armbrust**
-    - Bogen haben ja die Spannkraft und Armbrüste dafür einen Rückstoss und benötigen ruhiges Zielen (siehe [[hier|_DE:Features-(unlisted)#fernkampf]]). Ist nun plötzlich eines der
-      beiden overpowered, oder sehr benachteiligt?
-- **Bewegen während dem Zielen**
-    - Sehen die Animationen realistisch aus?
-    - Ist die Schnelligkeit der Bewegungen in Ordnung?
-    - Fördert oder hemmt es das Spielgefühl, dass man in der Gothic 2 Steuerung bei Zaubern anders läuft?
-- **Wiederaufsammeln von Projektilen**
-    - Gibt es im Laufe der Story eine Pfeil/Bolzen-Knappheit, oder im Gegenteil, immer noch zu viele?
-    - Sieht es unnatürlich aus, wie die Pfeile auf dem Boden liegenbleiben?
-- Dabei aber trotzdem die Augen nach Bugs offen zu halten.
+- Wieder aufsammeln von Projektilen testen
+    - Kann man Pfeile immer aufsammeln (egal ob nach Weltenwechsel, Speichern/Laden, Neustarten, etc.)?
+- Kollisionen testen  
+  *Diese Tests sind gerade für Gothic 1 wichtig, da dort das Kollisionensverhalten neu implementiert sind.*
+    - Sieht es unnatürlich aus, wie die Pfeile auf dem Boden liegen-/im Holz stecken bleiben?
+    - *Gothic 1:* Wirken die Kollisionssounds realisitisch (neu implementiert, existierten vorher nicht).
+- Kritische Treffer testen
+    - Sind kritische Treffer (standardmässig Kopfschüsse) zu einfach/schwer?
+    - Wer es auf sich nehmen will, kann *ALLE* NPC-Typen einmal abschiessen. Dort sollten keine Fehlermeldungen mehr
+      auftreten.
+- Immer Augen nach Bugs und Crashes offen zu halten.
 
 # Installation
 
@@ -120,12 +130,12 @@ Wenn du dich hier genug informiert hast, kann es nun los gehen.
   Spine bietet den Vorteil, dass ich Änderungen sofort vornehmen kann, die bei jedem Tester ein automatisches Update
   triggern. Um dich für die Beta-Phase frei zu schalten benötige ich deinen Benutzernamen bei Spine.  
   Wenn du vorziehst ohne Spine zu testen, schicke ich dir die Installation direkt zu. Beachte, dass ich im Falle von
-  Bugfixes nicht versichern kann, dir jedes Mal einen Installer erstelle und ihn dir zu schicke. (Dieser Aufwand ist
-  für mich einer der Hauptgründe, Spine für den Beta-Test zu verwenden).
-- **Skriptseitig**
+  Bugfixes nicht versichern kann, dir jedes Mal einen Installer zu erstellen und ihn dir zu schicken. (Dieser Aufwand
+  ist für mich einer der Hauptgründe, Spine für den Beta-Test zu verwenden).
+- **Skriptseitig**  
   Um die Skripte zu testen, befolge einfach die [[Anleitung hier im Wiki|Installation-and-Requirements]]. Diese ist in
-  Englisch. Sollte es dazu Schwierigkeiten geben, melde dich bitte. Dass die Installation verständlich ist, kann auch
-  Teil des Beta-Tests sein.
+  Englisch. Sollte es dazu Schwierigkeiten geben, melde dich bitte. Dass die Installationsanleitung verständlich ist,
+  kann auch Teil des Beta-Tests sein.
   Bugfixes während der Beta-Phase kannst du hier direkt mitverfolgen und dir immer die neuste Version vom Repo klonen
   oder herunterladen.
 
@@ -138,24 +148,3 @@ Es versteht sich von allein, dass ein Bug Report möglichst viele Informationen 
 Auch ist es nicht schlimm, wenn du dir nicht sicher bist, ob etwas ein Bug sein könnte, oder falls du denkst mir könnte das schon bekannt sein. Lieber einige falsch-positive als einen falsch-negativ, der dann die Beta-Phase überlebt. Lass mich einfach all deine Gedanken zu Gothic Free Aim oder den Erweiterungsmods wissen.
 
 Ich möchte das ganze möglichst offen gestalten. Ich freue mich also auch immer, wenn du mir zwischen durch jegliche Rückmeldungen geben willst (ob positiv oder negativ). Das ist aber nicht notwendig.
-
-<br/>
-
-----
-
-<br/>
-
-# Featuretests
-
-Hier einige Informationen zu jedem Feature, welche man unter die Lupe nehmen kann. Dabei handelt es sich nur um Ansätze. Nimm diese Informationen also nur als unvollständige Referenz auf. Ich würde mich freuen, wenn die Features darüber hinaus noch in Wegen getestet werden, die ich noch nicht bedacht habe.
-
-- [Freies Zielen testen](#freies-zielen-testen)
-    - Fernkampf
-    - Magie
-    - Bewegen während dem Zielen
-- Wieder aufsammeln von Projektilen testen
-- Kollisionen testen
-- Kritische Treffer testen
-
-## Freies Zielen testen
-
