@@ -40,31 +40,31 @@ Diese Sub-Features sind vielseitig [[anpassbar|Ranged-Combat#wiki-wrapper]]. Die
 
 ### Zauber
 
-Freies Zielen für Zauber erlaubt zaubern in jegliche Richtungen, in die das Fadenkreuz zeigt. Zauber fliegen dabei genau auf das Fadenkreuz und sind nicht von Schwerkraft oder Streuung betroffen (so wie das für [freies Zielen für Fernkampf|#fernkampf] der Fall ist).
+Freies Zielen für Zauber erlaubt zaubern in jegliche Richtungen, in die das Fadenkreuz zeigt. Zauber fliegen dabei genau auf das Fadenkreuz zu und sind nicht von Schwerkraft oder Streuung betroffen (so wie das für [[freies Zielen für Fernkampf|#fernkampf]] der Fall ist).
 
-Nicht alle Zauber erlauben freies Zielen und somit die Anzeige eines Fadenkreuzes und das Bewegen während dem Zaubern. Nur Zauber, die auf einen Fokus wirken, aber keinen erfordern, unterstützen freies Zielen. Schlaf, z.B., erfordert zum Zaubern einen festen Fokus und ist deshalb nicht unterstützt. Genauso wenig werden Beschörungs-, Teleport-, Heil-, Licht und Flächenzauber unterstützt. Dies bleiben in der Mechanik grösstenteils unverändert. Zauber, wie Feuerball, Untote vernichten oder Eisblock und die grosse Anzahl der verbleibenden Zauber erlauben freies Zielen.
+Nicht alle Zauber erlauben freies Zielen und somit die Anzeige eines Fadenkreuzes und das Bewegen während dem Zaubern. Nur Zauber, die auf einen Fokus wirken, aber keinen erfordern, unterstützen freies Zielen. Schlaf, z.B., erfordert zum Zaubern einen festen Fokus und ist deshalb nicht unterstützt. Genauso wenig werden Beschörungs-, Teleport-, Heil-, Licht- und Flächenzauber unterstützt. Diese bleiben in der Mechanik grösstenteils unverändert. Zauber, wie Feuerball, Untote vernichten oder Eisblock und die grosse Anzahl der verbleibenden Zauber erlauben freies Zielen.
 
 Es gibt keine weiteren Anpassungsmöglichkeiten für freies Zielen mit Zaubern, neben Anpassungen vom Fadenkreuz.
 
 ## Wiederverwendbare Projektile
 
-Standardmässig, verschwinden Pfeile und Bolzen nachdem sie eine Oberfläche getroffen haben in sowohl Gothic 1 als auch in Gothic 2. Mit diesem Feature bleiben sie allerdings in der Welt und können wieder eingesammelt und wiederverwendet werden, egal ob sie in einer hölzernen Oberfläche stecken bleiben oder von Stein abprallen. Zusätzlich können sie aus dem Inventar abgeschossnener NPCs wieder erlangt ("ausgeweidet") werden.
+Standardmässig, verschwinden Pfeile und Bolzen nachdem sie eine Oberfläche getroffen haben sowohl in Gothic 1 als auch in Gothic 2. Mit diesem Feature bleiben sie allerdings in der Welt und können wieder eingesammelt und wiederverwendet werden, egal ob sie in einer hölzernen Oberfläche stecken bleiben oder von Stein abprallen. Zusätzlich können sie aus dem Inventar abgeschossener NPCs zurückgewonnen ("ausgeweidet") werden.
 
 Die Details dieses Features sind [[anpassbar|Re-usable-Projectiles#wiki-wrapper]], z.B. wann ein Projektil wieder aufsammelbar ist und ob es durch ein "benutztes" Projektil ersetzt wird.
 
-> Zu Beachten ist, dass dieses Feature das Re-balancing der Anzahl der Projektile in der Welt erfordert. Standardmässig würden es sonst zu viele sein, da eine grosse Anzahl wieder verwendet werden kann.
+> Zu Beachten ist, dass dieses Feature ein Re-balancing der Anzahl der Projektile in der Welt erfordert. Standardmässig würden es sonst zu viele sein, da eine grosse Anzahl wieder verwendet werden kann.
 
 ## Angepasste Kollisionen
 
-Standardmässig verschwinden Pfeile und Bolzen nach dem Aufschlag in Gothic 1 sofort. In Gothic 2, prallen sie allerdings von bestimmten Oberflächen ab, oder bleiben in hölzernen Oberflächen stecken. Dieses Feature tut standardmässig einmal nichts anderes als dieses Verhalten in Gothic 1 zu implementieren.
+Standardmässig verschwinden Pfeile und Bolzen nach dem Aufschlag in Gothic 1 sofort. In Gothic 2 prallen sie allerdings von bestimmten Oberflächen ab, oder bleiben in hölzernen Oberflächen stecken. Dieses Feature tut standardmässig einmal nichts anderes als dieses Verhalten in Gothic 1 zu implementieren.
 
-Die Kraft dieses Features (für sowohl Gothic 1 als auch Gothic 2) entfaltet sich jedoch erst in den hohen [[Anpassungsmöglichkeiten|Custom-Collisions#wiki-wrapper]]. Es ist möglich verschiedene Kollisionsverhaltensregeln nach Oberflächenmaterialien und -Texturen zu erstellen und die Trefferregistrierung mit NPCs zu verändern.
+Die Kraft dieses Features (für sowohl Gothic 1 als auch Gothic 2) entfaltet sich jedoch erst in den hohen [[Anpassungsmöglichkeiten|Custom-Collisions#wiki-wrapper]]. Es ist möglich verschiedene Kollisionsverhaltensregeln nach Oberflächenmaterialien und -Texturen zu erstellen und die Trefferregistrierung mit NPCs zu manipulieren.
 
 ## Kritische Treffer
 
 Standardmässig skaliert das das Waffentalent die Wahrscheinlichkeit von kritischen Treffen im Fernkampf in Gothic 1, während es in Gothic 2 überhaupt keine kritischen Treffer im Fernkampf gibt.
 
-Mit der Fähigkeit vom freien Zielen, ist es auch möglich kritische Treffer auf Grund von Treffern auf Körperteile zu ermitteln. In der Standardkonfigurations dieses Features, gibt es einen Schadensmultiplikator für Kopfschüsse.  
-In Gothic 2 hängt ein kritischer Treffer nur davon ab, ob der Schuss die Schwachstelle trifft, in Gothic 1 muss man kritische Treffer erst erlernen (Waffentalent). Dabei werden in Stufe 0 keine kritischen Treffer registriert, in Stufe 1 nur 50% der getroffenen kritischen Schüsse und in Stufe 2 alle getroffenen kritischen Schüsse (wie in Gothic 2 der Fall). Dies soll in Gothic 1 den Anreiz bewahren, Fernkampfwaffentalente zu lernen.
+Mit der Fähigkeit vom freien Zielen, ist es auch möglich kritische Treffer auf Grund von Treffern auf Körperteile zu ermitteln. In der Standardkonfiguration dieses Features, gibt es einen Schadensmultiplikator für Kopfschüsse.  
+Dabei hängt in Gothic 2 ein kritischer Treffer nur davon ab, ob der Schuss die Schwachstelle trifft. In Gothic 1 muss man kritische Treffer erst erlernen (Waffentalent). Dabei werden in Stufe 0 keine kritischen Treffer registriert, in Stufe 1 nur 50% der getroffenen kritischen Schüsse und in Stufe 2 alle getroffenen kritischen Schüsse (wie in Gothic 2 der Fall). Dies soll in Gothic 1 den Anreiz bewahren, Fernkampfwaffentalente zu lernen.
 
 Kritische Trefferzonen (oder Schwachstellen) lassen sich individuell für alle NPCs [[definieren und anpassen|Critical-Hits#wiki-wrapper]].
