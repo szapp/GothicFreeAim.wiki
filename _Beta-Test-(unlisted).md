@@ -83,25 +83,28 @@ Hier bietet sich am besten an, die verpackte Erweiterungsmod zu installieren und
 > Nebenbemerkung: Speicherstände sind nur in einer Richtung kompatibel, da in der Erweiterungsmod einmalig die Anzahl der Pfeile und Bolzen reduziert werden, was natürlich nur in eine Richtung funktioniert. Ebenso wenig ist die Gothic 2 Erweiterungsmod mit einer älteren Version der Mod kompatibel!
 
 Auf die [Featuretests](#featuretests) unten musst du also nicht gezielt eingehen. Es sei denn du möchtest das.  
-Wichtiger ist es hier, zu testen...
-- **...wie sich das Spielgefühl macht**
+Hier sind die Fragen etwas anders gestellt:
+- **Spielgefühl**
     - Kann man das Spiel normal spielen, oder fallen dir Nachteile auf?
     - Treten Ungereimtheiten im Storylauf auf?
     - Stehen die Features irgendwie im Konflikt mit Quests?
-- **...wie sich das Balancing zwischen freiem Zielen an/aus anfühlt**
-    - Bringt eins wahnsinnig mehr Vorteile dem anderen gegenüber?
-- **...wie sich das Balancing zwischen Gothic 1 und Gothic 2 Steuerung anfühlt**
-    - Fühlen sie sich ähnlich an, oder funktioniert das eine schlechter als das andere?
-- **...wie sich das Balancing zwischen Bogen und Armbrust anfühlt**
-    - Bogen haben ja die Spannkraft und Armbrüste dafür einen Rückstoss und benötigen ruhiges Zielen (siehe [[hier|_DE:Features-(unlisted)#fernkampf]]). Ist nun plötzlich eines der
-      beiden overpowered, oder sehr benachteiligt?
-- **...wie sich das Zielen generell anfühlt**
+- **Feies Zielen generell**
     - Wie ist die Maussteuerung?
     - Ist die Schwerkraft in der Flugbahn von Projektilen realistisch?  
     - Ist es beispielsweise, viel zu schwer/leicht Gegner zu treffen?
     - Ist die Streuung realistisch und spiegelt sie die Trefferwahrscheinlichkeit wieder?
     - Sind Kopfschüsse zu einfach/schwer?
-- ...aber trotzdem die Augen nach Bugs offen zu halten.
+- **Balancing zwischen freiem Zielen an/aus**
+    - Bringt eins wahnsinnig mehr Vorteile dem anderen gegenüber?
+- **Balancing zwischen Gothic 1 und Gothic 2 Steuerung**
+    - Fühlen sie sich ähnlich an, oder funktioniert das eine schlechter als das andere?
+- **Balancing zwischen Bogen und Armbrust**
+    - Bogen haben ja die Spannkraft und Armbrüste dafür einen Rückstoss und benötigen ruhiges Zielen (siehe [[hier|_DE:Features-(unlisted)#fernkampf]]). Ist nun plötzlich eines der
+      beiden overpowered, oder sehr benachteiligt?
+- **Wiederaufsammeln von Projektilen**
+    - Gibt es im Laufe der Story eine Pfeil/Bolzen-Knappheit, oder im Gegenteil, immer noch zu viele?
+    - Sieht es unnatürlich aus, wie die Pfeile auf dem Boden liegenbleiben?
+- Dabei aber trotzdem die Augen nach Bugs offen zu halten.
 
 # Installation
 
