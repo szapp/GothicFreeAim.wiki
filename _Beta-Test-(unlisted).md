@@ -4,36 +4,19 @@ This page is not meant for the general public.
 
 # Beta-Test
 
-Vielen Dank, dass du am Beta-Test von Gothic Free Aim teilnimmst! Hier findest du einige Informationen zur Testphase.
+Vielen Dank, dass du am Beta-Test von Gothic Free Aim teilnimmst! Hier findest du einige Informationen zur Testphase. Bitte nimm dir die Zeit und lies diese Seite. Vieles kannst du überspringen, je nach dem, worauf du dich beim Testen fokussierst.
+
+# Inhalt
+
+
+
+# Eckdaten
+
 
 
 # Informationen zu GFA
 
-Damit so ein Test gut von statten gehen kann, ist es wichtig hier zusammenzufassen, was sich überhaupt alles durch GFA ändert.
-
-Es gibt fünf an- und ausstellbare Features. Diese Features haben noch einige Sub-Features.
-1. [Freies Zielen für Fernkampf](#1-und-2-freies-zielen-für-fernkampf-und-magie)
-1. [Freies Zielen für Magie](#1-und-2-freies-zielen-für-fernkampf-und-magie)
-1. [Wiederverwenden von Pfeilen](#3-wiederverwenden-von-pfeilen)
-1. [Angepasstes Kollisionsverhalten](#4-angepasstes-kollisionsverhalten)
-1. [Kritische Treffer](#5-kritische-treffer)
-
-Diese fünf Features sind in der Beta-Test-Mod alle aktiviert. Skript-Tester können diese an- und ausschalten.
-
-Auf diese fünf Features möchte ich kurz eingehen.
-
-### 1. und 2. Freies Zielen für Fernkampf und Magie
-...
-
-### 3. Wiederverwenden von Pfeilen
-...
-
-### 4. Angepasstes Kollisionsverhalten
-...  
-Dies ist besonders für Gothic 1 interessant, dort war z.B. das Abprallen von Pfeilen zuvor noch gar nicht implementiert.
-
-### 5. Kritische Treffer
-...
+Damit so ein Test gut von statten gehen kann, ist es wichtig zu wissen, was sich alles durch das Skriptpakt in Gothic ändert. Dazu bitte ich den [[Feature-Überblick|Features]] im Wiki zu lesen. Diese Seite ist auf Englisch, daher hier eine sporadische deutsche Übersetzung.
 
 # Vorgehensweise
 
