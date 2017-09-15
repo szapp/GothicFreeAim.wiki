@@ -64,6 +64,7 @@ Die Kraft dieses Features (für sowohl Gothic 1 als auch Gothic 2) entfaltet sic
 
 Standardmässig skaliert das das Waffentalent die Wahrscheinlichkeit von kritischen Treffen im Fernkampf in Gothic 1, während es in Gothic 2 überhaupt keine kritischen Treffer im Fernkampf gibt.
 
-Mit der Fähigkeit vom freien Zielen, ist es auch möglich kritische Treffer auf Grund von Treffern auf Körperteile zu ermitteln. In der Standardkonfigurations dieses Features, gibt es einen Schadensmultiplikator für Kopfschüsse.
+Mit der Fähigkeit vom freien Zielen, ist es auch möglich kritische Treffer auf Grund von Treffern auf Körperteile zu ermitteln. In der Standardkonfigurations dieses Features, gibt es einen Schadensmultiplikator für Kopfschüsse.  
+In Gothic 2 hängt ein kritischer Treffer nur davon ab, ob der Schuss die Schwachstelle trifft, in Gothic 1 muss man kritische Treffer erst erlernen (Waffentalent). Dabei werden in Stufe 0 keine kritischen Treffer registriert, in Stufe 1 nur 50% der getroffenen kritischen Schüsse und in Stufe 2 alle getroffenen kritischen Schüsse (wie in Gothic 2 der Fall). Dies soll in Gothic 1 den Anreiz bewahren, Fernkampfwaffentalente zu lernen.
 
 Kritische Trefferzonen (oder Schwachstellen) lassen sich individuell für alle NPCs [[definieren und anpassen|Critical-Hits#wiki-wrapper]].
