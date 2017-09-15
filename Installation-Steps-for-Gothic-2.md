@@ -77,7 +77,7 @@ If you omit this, you are stating this was your own work which is effectively vi
     ```
     GFA_Init(GFA_ALL & ~GFA_CRITICALHIT);
     ```
-    Read on [here](Features-and-Configuration#initialization-by-features) to find out more about the different
+    Read on [[here|Features-and-Configuration#initialization-by-features]] to find out more about the different
     features.
  8. In `_work\data\Anims\Humans.mds` add the lines as indicated in `_work\data\Anims\Humans.mds.additions`.  
     Do the same analogous for `_work\data\Anims\MDS_Overlay\Humans_BowT2.mds.additions` and
@@ -87,4 +87,4 @@ If you omit this, you are stating this was your own work which is effectively vi
     - `_work\data\Anims\_compiled\HUMANS_BOWT2.MSB`
     - `_work\data\Anims\_compiled\HUMANS_CBOWT2.MSB`
 
-After parsing the scripts, GFA should be fully implemented. Read on [here](Features-and-Configuration) to find out how to adjust GFA to your preferences.
+After parsing the scripts, GFA should be fully implemented. Read on [[here|Features-and-Configuration#wiki-wrapper]] to find out how to adjust GFA to your preferences.
