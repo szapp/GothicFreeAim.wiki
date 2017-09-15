@@ -20,27 +20,27 @@ If you omit this, you are stating this was your own work which is effectively vi
 3. Have the files parsed:  
     - In `_work\data\Scripts\Content\Gothic.src`, somewhere **after** Ikarus, LeGo and `ANIMS\FOCUS.D`, add
       ```
-      FREEAIM\freeAim_G1.src
+      GFA\GFA_G1.src
       ````
     - In `_work\data\Scripts\System\Camera.src`, at the end, add
       ```
-      camera\caminstfreeaim.d
+      Camera\CamInstGFA.d
       ```
     - In `_work\data\Scripts\System\PFX.src`, at the end, add
        ```
-       Pfx\PfxInstFreeAim_G1.d
+       PFX\PfxInstGFA_G1.d
        ```
     - In `_work\data\Scripts\System\SFX.src`, at the end, add
        ```
-       sfx\sfxinstfreeaim.d
+       SFX\SfxInstGFA.d
        ```
     - In `_work\data\Scripts\System\VisualFX.src`, at the end, add
        ```
-       visualfx\visualfxfreeaim.d
+       VisualFX\VisualFxInstGFA.d
        ```
     - In `_work\data\Scripts\System\Menu.src`, between `_intern\menu.d` and `menu\menu_main.d`, add
        ```
-       menu\menu_opt_game_freeaim.d
+       Menu\Menu_Opt_Game_GFA.d
        ```
  4. Add a new menu entry to the options game menu. With this users can enable and disable free aiming from the options
     menu. Keep in mind, that there are still players preferring keyboard controls over mouse. Free aiming will always
@@ -60,7 +60,7 @@ If you omit this, you are stating this was your own work which is effectively vi
       posy = MENU_BACK_Y+300;
       ```
 
-    - In `_work\data\Scripts\System\Menu\Menu_Opt_Game_FreeAim.d` set the constant `MENU_ID_GFA` to the next
+    - In `_work\data\Scripts\System\Menu\Menu_Opt_Game_GFA.d` set the constant `MENU_ID_GFA` to the next
       available slot in the menu, typically `(XX-1)/2`. For example:
       ```
       const int  MENU_ID_GFA      = 7; // Next available Y-spot in the menu
