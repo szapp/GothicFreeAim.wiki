@@ -1,4 +1,4 @@
-Gothic Free Aim bietet mehr als nur freies Zielen und kommt mit einer Vielzahl an verwandten Sub-Features. Diese sind hier aufgeführt und erklärt, in wie weit sie die Spielmechanik ändern.  
+Gothic Free Aim bietet mehr als nur freies Zielen und kommt mit einer Vielzahl an verwandten Sub-Features. Diese sind hier aufgeführt und erklärt, in­wie­weit sie die Spielmechanik ändern.  
 An dieser Stelle wird nicht auf die hohen Konfigurationsmöglichkeiten von jedem Feature eingegangen. [[Hier|Features-and-Configuration#wiki-wrapper]] gibt es dazu mehr Informationen.
 
 ## Liste der Features
@@ -22,10 +22,10 @@ Die Kernmechanik erlaubt freie Mausbewegungen während dem Zielen und das Schies
 Freies Zielen für Fernkampf enthält die meisten Sub-Features. Hier ist eine unsortierte Liste davon.
 - **Variierende Schwerkraft und Schaden von Projektilen**  
   Die Zeit, wie lang ein Bogen gespannt wird, beeinflusst die Schwerkraft und den Schaden des Schusses. Je kürzer die
-  Spannzeit, desto schnell fällt der Pfeil ab und desto weniger Schaden macht er.  
+  Spannzeit, desto schneller fällt der Pfeil ab und desto weniger Schaden verursacht er.  
   Da Armbrüste mechanisch ist, ist dort die Schwerkraft und der Schaden nicht nach Spannzeit, sondern mit ruhigem
   Zielen verbunden. Je kürzer die letzte Mausbewegung zurückliegt, desto schneller fällt der Bolzen ab und desto
-  weniger Schade macht er.  
+  weniger Schade verursacht er.  
   Diese Effekte werden durch Animation des Fadenkreuzes veranschaulicht.
 - **Variierender Waffenrückstoss**  
   Da Armbrüste mechanisch sind, geben sie einen Rückstoss (Kamerabewegung nach oben zum Zeitpunk des Schiessens). Je
