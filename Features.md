@@ -1,0 +1,68 @@
+Gothic Free Aim offers more than just free aiming and comes with a number of associated sub-features. They are listed here and are explained in how exactly they change the game mechanics.  
+It is not elaborated upon the vast configuration options of each feature. You can read more about it [[here|Features-and-Configuration]].
+
+## List of Features
+- [Free aiming](#free-aiming)
+    - [Free aiming for ranged combat](#ranged-combat)
+    - [Free aiming for spells](#spells)
+- [Re-usable projectiles](#re-usable-projectiles)
+- [Custom collisions](#custom-collisions)
+- [Critical hits](#critical-hits)
+
+The features are highly configurable and can be individually enabled or disabled. You can find more in-depth information [[here|Features-and-Configuration]].
+
+----
+
+## Free Aiming
+
+The core mechanics allows free mouse movement while aiming and shooting in the direction of a displayed reticle. While doing so it is possible for the player to move.
+
+### Ranged Combat
+
+Free aiming for ranged weapons includes the most sub-features. Here is an unsorted list.
+- **Varying projectile gravity and damage**  
+  The time the bow has been drawn affects the gravity and damage of the shot. The shorter the draw time, the faster is
+  the drop of the arrow and the less damage it makes.  
+  Since crossbows are mechanical, the gravity and damage are not determined by draw time, but by how long the crossbow
+  has been held steadily without movement. The less time since the last mouse movement the faster is the drop of the
+  bolt and the less damage it makes. 
+  These effects are indicated by the reticle.
+- **Varying weapon recoil**  
+  Since crossbows are mechanical, they exhibit a recoil (camera movement upwards at time of shooting). The less
+  strength the player has, the higher is the recoil; with more strength the recoil becomes less impactful.
+- **Hit chance by scattering**  
+  Instead of the default Gothic hit chance, by which only a fraction of shots are registered on the target, the
+  hit chance is implemented by scattering the shots. This accuracy is scaled with the weapon hit chance in Gothic 2
+  and with dexterity in Gothic 1, where a value 100 corresponds to 100% accuracy, which is 0% scattering of shots.
+
+These sub-features are highly [[customizable|Ranged-Combat]]. The above details show the example configuration that is set by default.
+
+### Spells
+
+Free aiming for spells allows casting a spells in any direction the reticle is pointing into. Spells travel directly towards the reticle without gravity or varying accuracy (like it is found in [free aiming for ranged weapons](#ranged-weapons)).
+
+Not all spells allow free aiming and hence the display of a reticle. Only spells that affect a focus, but do not require a focus to be cast, support free aiming. Sleep, for example, requires a focus and thus is not supported. Similarly summoning spells, teleport spells, healing spells, light spells and area of effect spells are not supported. However, spells like fireball, destroy undead, ice block and a wide range of other spells use free aiming.
+
+There are no further customization options for free aiming with spells, aside from reticle adjustments.
+
+## Re-usable Projectiles
+
+By default, arrows and bolts vanish upon hitting a surface in both Gothic 1 and Gothic 2. Here, however, whether they get stuck in wooden surfaces or bounce off of stone, they remain in the world and can be collected and reused. Additionally, the can be retrieved from the inventories of shot NPCs.
+
+The details of this feature are [[customizable|Re-usable-Projectiles]], e.g. when is a projectile collectable, is it replaced by a "used" projectile.
+
+> Note, that this feature requires re-balancing the amount of projectiles present in the world. By default, there would be too many, as a large number can be re-used.
+
+## Custom Collisions
+
+By default, arrows and bolts always vanish on impact in Gothic 1. In Gothic 2, they additionally bounce off of certain surfaces or may get stuck in wooden surfaces. The feature here in itself essentially only implements this behavior for Gothic 1.
+
+The real power of the feature (for both Gothic 1 and Gothic 2), however, lies in its [[customization|Custom-Collisions]]. It is possible to design collision behavior rules by surface material and texture and to alter hit registration on NPCs.
+
+## Critical Hits
+
+By default critical hits in ranged combat are scaled with the weapon talent in Gothic 1, whereas there are no critical hits for ranged combat in Gothic 2 at all.
+
+With the ability of free aiming, it is possible to detect critical hits by hitting body parts. It is default configuration, this feature gives a damage multiplier for head shots.
+
+These critical hit zones (or weak spots) can be individually [[configured|Critical-Hits]] for all NPCs.
