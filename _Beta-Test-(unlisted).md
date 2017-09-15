@@ -49,7 +49,7 @@ Vielen Dank, dass du am Beta-Test von Gothic Free Aim teilnimmst! Hier findest d
 
 Damit so ein Test gut von statten gehen kann, ist es wichtig zu wissen, was sich alles durch das Skriptpakt in Gothic ändert. Dazu bitte ich den [[Feature-Überblick|Features]] im Wiki zu lesen. Diese Seite ist auf Englisch, daher [[hier |_DE:Features-(unlisted)#wiki-wrapper]] eine sporadische deutsche Übersetzung.
 
-Zu den einzelnen Features gibt es hier weiter unten genauere Informationen worauf dort jeweils beim Testen geachtet werden kann/sollte.
+Zu den einzelnen Features gibt es [hier](#featuretests) weiter unten genauere Informationen worauf dort jeweils beim Testen geachtet werden kann/sollte.
 
 Nicht wundern, wenn hier manchmal von Skriptpaket und dann wieder von Erweiterungsmodifikationen die Rede ist. Diese Informationsseite geht an alle Beta-Tester, von denen einige das Skriptpaket und andere die Erweiterungsmods verwenden. Auch Gothic 1 und Gothic 2 ist beides vertreten. Beachte einfach die für dich relevanten Informationen.
 
@@ -70,9 +70,9 @@ Bedenke, dass (hoffentlich) jeder Tester diese Seite liest, und du nicht alles t
 
 Für gezielte, eher technische Tests, kannst du dir entweder die Erweiterungsmod nehmen und per Marvin-Mode und Debugging-Ausgaben testen, oder du installierst dir das Skriptpaket und manipulierst hier sogar die [[Konfiguration|Features-and-Configuration#wiki-wrapper]] um noch gezielter zu testen.
 
-Sich der Konfiguration anzunehmen wäre ein extremer Bonus für den ich natürlich sehr dankbar wäre, allerdings möchte ich das von keinem erwarten. Falls du allerdings darauf Lust hast, dich etwas mit der Konfiguration auseinander zu setzen, wäre ich gespannt was du von der Dokumentation und der Benutzerfreundlichkeit sagst. Um sich einen Überblick zu verschaffen, sollte das Wiki [[hier|Features-and-Configuration#wiki-wrapper]] etwas weiter helfen, sowie auch das [[Diagramm zur Projektarchitektur|Project-Architecture#wiki-wrapper]], die alle Funktionen in Verbindung setzt.
+Sich der Konfiguration anzunehmen wäre ein extremer Bonus für den ich natürlich sehr dankbar wäre, allerdings möchte ich das von keinem erwarten. Falls du allerdings darauf Lust hast, dich etwas mit der Konfiguration auseinander zu setzen, wäre ich gespannt was du von der Dokumentation und der Benutzerfreundlichkeit sagst. Um sich einen Überblick zu verschaffen, sollte das Wiki [[hier|Features-and-Configuration#wiki-wrapper]] etwas weiter helfen, sowie auch das [[Diagramm zur Projektarchitektur|Project-Architecture#wiki-wrapper]], die alle Funktionen miteinander in Verbindung setzt. (Derzeit ist die Dokumentation über die Konfiguration nur teilweise im Wiki, allerdings findet sich im Grunde alles in den [config-Dateien](../blob/master/_work/data/Scripts/Content/GFA/config), bis das Wiki vervollständigt ist.)
 
-Bei den gezielten technischen Tests geht es vor allem auch um Ausnahmesituationen. Z.B. Weltenwechsel, Spielladen, Fallen, Schwimmen. Diese habe schon ausgiebig abgeklappert, aber vielleicht habe etwas übersehen. Vor allem sind Ideen und Tests, die darüber hinaus gehen wichtig.
+Bei den gezielten technischen Tests geht es vor allem auch um Ausnahmesituationen, z.B. Weltenwechsel, Spielladen, Fallen, Schwimmen. Diese habe schon ausgiebig abgeklappert, aber vielleicht habe etwas übersehen. Vor allem sind Ideen und Tests, die darüber hinaus gehen wichtig.
 
 [Hier](#featuretests) findest du zu jedem Feature einige Stichpunkte, was Untersuchung bedarf.
 
