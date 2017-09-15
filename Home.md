@@ -5,7 +5,9 @@
 that enables free aiming for ranged weapons and spells.**  
 &nbsp;</div>
 
-## Wiki Contents:
+<div align="center">
+<table width="100%">
+<td align="left">
 
 [[Features|Features]]  
 [[Installation & Requirements|Installation-and-Requirements]]  
@@ -21,4 +23,4 @@ that enables free aiming for ranged weapons and spells.**
  &nbsp; &nbsp; [[Additional Settings|Additional-Settings]]  
 [[Project Architecture|Project-Architecture]]  
 [[Debugging & Console Commands|Debugging-and-Console-Commands]]  
-[[Tutorials|Tutorials]]
+[[Tutorials|Tutorials]]</td></table></div>
