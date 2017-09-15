@@ -108,6 +108,7 @@ Hier sind einige Informationen zu jedem Feature, welche man unter die Lupe nehme
         - Sehen die Animationen realistisch aus?
         - Ist die Schnelligkeit der Bewegungen in Ordnung?
     - Ist die Schwerkraft in der Flugbahn von Projektilen realistisch?
+    - Kommt es immer noch vor, dass man NPCs im Fernkampf bewusstlos schiessen kann (anstatt dass sie direkt sterben)?
     - Ist es (auf Entfernung) viel zu schwer/leicht Gegner zu treffen?
     - Ist die Streuung realistisch und spiegelt sie die Trefferwahrscheinlichkeit wieder?
 - Wieder aufsammeln von Projektilen testen
@@ -132,6 +133,7 @@ Wenn du dich hier genug informiert hast, kann es nun los gehen.
   Wenn du vorziehst ohne Spine zu testen, schicke ich dir die Installation direkt zu. Beachte, dass ich im Falle von
   Bugfixes nicht versichern kann, dir jedes Mal einen Installer zu erstellen und ihn dir zu schicken. (Dieser Aufwand
   ist für mich einer der Hauptgründe, Spine für den Beta-Test zu verwenden).
+  > Für Gothic 1 ist es sehr empfehlenswert das Systempack zu benutzen, um die Maussteuerung angenehmer zu machen.
 - **Skriptseitig**  
   Um die Skripte zu testen, befolge einfach die [[Anleitung hier im Wiki|Installation-and-Requirements]]. Diese ist in
   Englisch. Sollte es dazu Schwierigkeiten geben, melde dich bitte. Dass die Installationsanleitung verständlich ist,
