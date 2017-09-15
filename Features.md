@@ -39,7 +39,7 @@ These sub-features are highly [[customizable|Ranged-Combat]]. The above details 
 
 ### Spells
 
-Free aiming for spells allows casting a spells in any direction the reticle is pointing into. Spells travel directly towards the reticle without gravity or varying accuracy (like it is found in [free aiming for ranged weapons](#ranged-weapons)).
+Free aiming for spells allows casting a spells in any direction the reticle is pointing into. Spells travel directly towards the reticle without gravity or varying accuracy (like it is found in [free aiming for ranged weapons](#ranged-combat)).
 
 Not all spells allow free aiming and hence the display of a reticle and moving while investing or casting. Only spells that affect a focus, but do not require a focus to be cast, support free aiming. Sleep, for example, requires a focus and thus is not supported. Similarly summoning spells, teleport spells, healing spells, light spells and area of effect spells are not supported. However, spells like fireball, destroy undead, ice block and a wide range of other spells use free aiming.
 
