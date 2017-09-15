@@ -1,4 +1,4 @@
-Some steps have been taken to make debugging GFA easier and to help with customizing it (see [[Features & Configuration|Features-and-Configuration]]).
+Some steps have been taken to make debugging GFA easier and to help with customizing it (see [[Features & Configuration|Features-and-Configuration#wiki-wrapper]]).
 
 ## Console Commands
 The below commands can be entered into the in-game console. It is opened in marvin mode (`b` `marvin` `b`) by pressing `F2`.
@@ -10,9 +10,9 @@ Command              | Description
 `GFA info`           | Displays the enabled features of GFA.
 `GFA stats`          | Displays the shooting statistics (shots, shots hit, personal accuracy, critical hits).
 `GFA stats reset`    | Reset the shooting statistics to zero.
-`debug GFA zSpy`     | Toggles debugging output in the zSpy. It sets the constant `GFA_DEBUG_PRINT`, see [below](#output-to-zspy). This command requires `GFA_DEBUG_CONSOLE` to be true (see [[configuration|Additional-Settings]])
-`debug GFA weakspot` | Toggles the visualization of the trajectory of the last projectile and the bounding box of the defined weak spot for the hit target (if any). This will help deciding on suitable dimensions for weak spots. It sets the constant `GFA_DEBUG_WEAKSPOT`. This command requires `GFA_DEBUG_CONSOLE` to be true (see [[configuration|Additional-Settings]]).
-`debug GFA traceray` | Toggles the visualization of the aim ray and the determined nearest intersection. This should only be useful if the underlying GFA mechanics are modified (which is not recommended). It sets the constant `GFA_DEBUG_TRACERAY`. This command requires `GFA_DEBUG_CONSOLE` to be true (see [[configuration|Additional-Settings]]).
+`debug GFA zSpy`     | Toggles debugging output in the zSpy. It sets the constant `GFA_DEBUG_PRINT`, see [below](#output-to-zspy). This command requires `GFA_DEBUG_CONSOLE` to be true (see [[configuration|Additional-Settings#wiki-wrapper]])
+`debug GFA weakspot` | Toggles the visualization of the trajectory of the last projectile and the bounding box of the defined weak spot for the hit target (if any). This will help deciding on suitable dimensions for weak spots. It sets the constant `GFA_DEBUG_WEAKSPOT`. This command requires `GFA_DEBUG_CONSOLE` to be true (see [[configuration|Additional-Settings#wiki-wrapper]]).
+`debug GFA traceray` | Toggles the visualization of the aim ray and the determined nearest intersection. This should only be useful if the underlying GFA mechanics are modified (which is not recommended). It sets the constant `GFA_DEBUG_TRACERAY`. This command requires `GFA_DEBUG_CONSOLE` to be true (see [[configuration|Additional-Settings#wiki-wrapper]]).
 
 
 ## Output to zSpy
