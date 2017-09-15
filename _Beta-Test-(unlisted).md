@@ -16,7 +16,7 @@ Vielen Dank, dass du am Beta-Test von Gothic Free Aim teilnimmst! Hier findest d
 
 # Informationen zu GFA
 
-Damit so ein Test gut von statten gehen kann, ist es wichtig zu wissen, was sich alles durch das Skriptpakt in Gothic ändert. Dazu bitte ich den [[Feature-Überblick|Features]] im Wiki zu lesen. Diese Seite ist auf Englisch, daher hier eine sporadische deutsche Übersetzung.
+Damit so ein Test gut von statten gehen kann, ist es wichtig zu wissen, was sich alles durch das Skriptpakt in Gothic ändert. Dazu bitte ich den [[Feature-Überblick|Features]] im Wiki zu lesen. Diese Seite ist auf Englisch, daher [[hier |_DE:Features-(unlisted)]] eine sporadische deutsche Übersetzung.
 
 # Vorgehensweise
 
