@@ -21,7 +21,7 @@ Vielen Dank, dass du am Beta-Test von Gothic Free Aim teilnimmst! Hier findest d
 
 <table width="100%">
  <tr><td>Startdatum</td><td>15. September 2017</td></tr>
- <tr><td>Enddatum</td><td>Offen (Angesetzte dauer ca. drei Wochen)</td></tr>
+ <tr><td>Enddatum</td><td>Offen (Angesetzte Dauer ca. drei Wochen)</td></tr>
  <tr><td valign="top">Plattform</td>
   <td>
    &bull; Gothic 1<br/>
