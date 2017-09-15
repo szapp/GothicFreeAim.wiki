@@ -14,10 +14,10 @@ Flag                    | Feature
 `GFA_ALL`               | Use all features
 
 These flags can be combined to initialize GFA selectively:
-```
+```D
 GFA_Init(GFA_ALL);                                   // Initialize all features
 GFA_Init(GFA_ALL & ~GFA_CRITICALHITS & ~GFA_SPELLS); // Initialize all but critical hits and free aiming for spells
-GFA_INIT(GFA_REUSE_PROJECTILES | GFA_RANGED);        // Initialize re-using of projectiles and free aiming for ranged combat only
+GFA_Init(GFA_REUSE_PROJECTILES | GFA_RANGED);        // Initialize re-using of projectiles and free aiming for ranged combat only
 ```
 
 ## Configuration
