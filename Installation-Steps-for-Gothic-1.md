@@ -16,7 +16,7 @@ If you omit this, you are stating this was your own work which is effectively vi
 
 1. Make sure [Ikarus](http://forum.worldofplayers.de/forum/threads/1299679) and [LeGo](https://app.assembla.com/spaces/lego2/subversion/source/HEAD/dev) are installed and parsed in `_work\data\Scripts\Content\Gothic.src`.
 2. Copy all files from this repository into your Gothic installation. Mind the relative paths. Do not forget the
-   binary files (textures) that come with the [release](../releases).
+   binary files (GFA_Textures.zip) that come with the [release](../releases).
 3. Have the files parsed:  
     - In `_work\data\Scripts\Content\Gothic.src`, somewhere **after** Ikarus, LeGo and `ANIMS\FOCUS.D`, add
       ```
