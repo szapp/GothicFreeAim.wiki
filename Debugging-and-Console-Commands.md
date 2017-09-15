@@ -31,7 +31,7 @@ When the constant `GFA_DEBUG_PRINT` is true, or it is enabled by console command
     - Critical hit base damage
     - Damage on target (damage by formula)
     - Critical hit zone (body node/weak spot) and its dimensions
-    - Additional debugging information as set in the [[configuration|Critical-Hits]].
+    - Additional debugging information as set in the [[configuration|Critical-Hits#wiki-wrapper]].
 
   This output is only display if the feature critical hits is used.
 - Information about damage behavior of shots from bows and crossbows at time of shooting, containing
