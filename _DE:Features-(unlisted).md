@@ -27,10 +27,10 @@ Freies Zielen für Fernkampf enthält die meisten Sub-Features. Hier ist eine un
   Zielen verbunden. Je kürzer die letzte Mausbewegung zurückliegt, desto schneller fällt der Bolzen ab und desto
   weniger Schade macht er.  
   Diese Effekte werden durch Animation des Fadenkreuzes veranschaulicht.
-- **Variierender Waffenrückstoss**
+- **Variierender Waffenrückstoss**  
   Da Armbrüste mechanisch sind, geben sie einen Rückstoss (Kamerabewegung nach oben zum Zeitpunk des Schiessens). Je
   weniger Stärke der Spieler hat, desto stärker ist der Rückstoss; mit mehr Stärke wird der Rückstoss schwächer.
-- **Trefferchance nach Streuung**
+- **Trefferchance nach Streuung**  
   Anstatt der Gothic-Standard-Trefferchance, nach der nur ein Bruchteil der Schüsse auf einen NPC tatsächlich Schaden
   anrichten, wird hier die Trefferchance durch tatsächliche Streuung der Schüsse bestimmt. Die Treffergenauigkeit ist
   in Gothic 2 mit dem Waffentalent skaliert und in Gothic 1 mit der Geschicklichkeit, wobei jeweils ein Wert von 100
