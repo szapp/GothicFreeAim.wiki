@@ -1,5 +1,5 @@
 Gothic Free Aim bietet mehr als nur freies Zielen und kommt mit einer Vielzahl an verwandten Sub-Features. Diese sind hier aufgeführt und erklärt, in wie weit sie die Spielmechanik ändern.  
-An dieser Stelle wird nicht auf die hohen Konfigurationsmöglichkeiten von jedem Feature eingegangen. [[Hier|Features-and-Configuration]] gibt es dazu mehr Informationen.
+An dieser Stelle wird nicht auf die hohen Konfigurationsmöglichkeiten von jedem Feature eingegangen. [[Hier|Features-and-Configuration#wiki-wrapper]] gibt es dazu mehr Informationen.
 
 ## Liste der Features
 - [Freies Zielen](#freies-zielen)
@@ -9,7 +9,7 @@ An dieser Stelle wird nicht auf die hohen Konfigurationsmöglichkeiten von jedem
 - [Angepasste Kollisionen](#angepasste-kollisionen)
 - [Kritische Treffer](#kritische-treffer)
 
-Diese Features sind vielseitig konfigurierbar und können unabhängig von einander an- oder ausgeschaltet werden. Dazu gibt es [[hier|Features-and-Configuration]] weitere Informationen.
+Diese Features sind vielseitig konfigurierbar und können unabhängig von einander an- oder ausgeschaltet werden. Dazu gibt es [[hier|Features-and-Configuration#wiki-wrapper]] weitere Informationen.
 
 ----
 
@@ -36,7 +36,7 @@ Freies Zielen für Fernkampf enthält die meisten Sub-Features. Hier ist eine un
   in Gothic 2 mit dem Waffentalent skaliert und in Gothic 1 mit der Geschicklichkeit, wobei jeweils ein Wert von 100
   eine Treffergenauigkeit von 100% bedeutet, was einer Streuung von 0% entspricht.
 
-Diese Sub-Features sind vielseitig [[anpassbar|Ranged-Combat]]. Die oben stehenden Details zeigen die Beispielkonfiguration, die standardmässig benutzt wird.
+Diese Sub-Features sind vielseitig [[anpassbar|Ranged-Combat#wiki-wrapper]]. Die oben stehenden Details zeigen die Beispielkonfiguration, die standardmässig benutzt wird.
 
 ### Zauber
 
@@ -50,7 +50,7 @@ Es gibt keine weiteren Anpassungsmöglichkeiten für freies Zielen mit Zaubern, 
 
 Standardmässig, verschwinden Pfeile und Bolzen nachdem sie eine Oberfläche getroffen haben in sowohl Gothic 1 als auch in Gothic 2. Mit diesem Feature bleiben sie allerdings in der Welt und können wieder eingesammelt und wiederverwendet werden, egal ob sie in einer hölzernen Oberfläche stecken bleiben oder von Stein abprallen. Zusätzlich können sie aus dem Inventar abgeschossnener NPCs wieder erlangt ("ausgeweidet") werden.
 
-Die Details dieses Features sind [[anpassbar|Re-usable-Projectiles]], z.B. wann ein Projektil wieder aufsammelbar ist und ob es durch ein "benutztes" Projektil ersetzt wird.
+Die Details dieses Features sind [[anpassbar|Re-usable-Projectiles#wiki-wrapper]], z.B. wann ein Projektil wieder aufsammelbar ist und ob es durch ein "benutztes" Projektil ersetzt wird.
 
 > Zu Beachten ist, dass dieses Feature das Re-balancing der Anzahl der Projektile in der Welt erfordert. Standardmässig würden es sonst zu viele sein, da eine grosse Anzahl wieder verwendet werden kann.
 
@@ -58,7 +58,7 @@ Die Details dieses Features sind [[anpassbar|Re-usable-Projectiles]], z.B. wann 
 
 Standardmässig verschwinden Pfeile und Bolzen nach dem Aufschlag in Gothic 1 sofort. In Gothic 2, prallen sie allerdings von bestimmten Oberflächen ab, oder bleiben in hölzernen Oberflächen stecken. Dieses Feature tut standardmässig einmal nichts anderes als dieses Verhalten in Gothic 1 zu implementieren.
 
-Die Kraft dieses Features (für sowohl Gothic 1 als auch Gothic 2) entfaltet sich jedoch erst in den hohen [[Anpassungsmöglichkeiten|Custom-Collisions]]. Es ist möglich verschiedene Kollisionsverhaltensregeln nach Oberflächenmaterialien und -Texturen zu erstellen und die Trefferregistrierung mit NPCs zu verändern.
+Die Kraft dieses Features (für sowohl Gothic 1 als auch Gothic 2) entfaltet sich jedoch erst in den hohen [[Anpassungsmöglichkeiten|Custom-Collisions#wiki-wrapper]]. Es ist möglich verschiedene Kollisionsverhaltensregeln nach Oberflächenmaterialien und -Texturen zu erstellen und die Trefferregistrierung mit NPCs zu verändern.
 
 ## Kritische Treffer
 
@@ -66,4 +66,4 @@ Standardmässig skaliert das das Waffentalent die Wahrscheinlichkeit von kritisc
 
 Mit der Fähigkeit vom freien Zielen, ist es auch möglich kritische Treffer auf Grund von Treffern auf Körperteile zu ermitteln. In der Standardkonfigurations dieses Features, gibt es einen Schadensmultiplikator für Kopfschüsse.
 
-Kritische Trefferzonen (oder Schwachstellen) lassen sich individuell für alle NPCs [[definieren und anpassen|Critical-Hits]].
+Kritische Trefferzonen (oder Schwachstellen) lassen sich individuell für alle NPCs [[definieren und anpassen|Critical-Hits#wiki-wrapper]].
