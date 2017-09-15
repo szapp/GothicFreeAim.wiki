@@ -63,6 +63,6 @@ The real power of the feature (for both Gothic 1 and Gothic 2), however, lies in
 
 By default critical hits in ranged combat are scaled with the weapon talent in Gothic 1, whereas there are no critical hits for ranged combat in Gothic 2 at all.
 
-With the ability of free aiming, it is possible to detect critical hits by hitting body parts. It is default configuration, this feature gives a damage multiplier for head shots.
+With the ability of free aiming, it is possible to detect critical hits by hitting body parts. In its default configuration, this feature gives a damage multiplier for head shots.
 
 These critical hit zones (or weak spots) can be individually [[configured|Critical-Hits]] for all NPCs.
