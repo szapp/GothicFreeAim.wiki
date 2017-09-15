@@ -13,4 +13,5 @@
  &nbsp; &nbsp; [[Additional Settings|Additional-Settings]]  
 [[Project Architecture|Project-Architecture]]  
 [[Debugging & Console Commands|Debugging-and-Console-Commands]]  
+[Download](../../releases)  
 [[Tutorials|Tutorials]]
