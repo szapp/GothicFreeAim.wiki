@@ -8,32 +8,97 @@ Vielen Dank, dass du am Beta-Test von Gothic Free Aim teilnimmst! Hier findest d
 
 # Inhalt
 
+- [Eckdata](#eckdaten)
+- [Informationen zu GFA](#informationen-zu-gfa)
+- [Vorgehensweise](#vorgehensweise)
+- [Installation](#installation)
 
+---
 
 # Eckdaten
 
-
+<table width="100%">
+ <tr><td>Startdatum</td><td>15. September 2017</td></tr>
+ <tr><td>Enddatum</td><td>Offen (Dauer ca. drei Wochen)</td></tr>
+ <tr><td valign="top">Plattform</td>
+  <td>
+   &bull; Gothic 1<br/>
+   &bull; Gothic 2: Die Nacht des Raben
+  </td>
+ </tr>
+ <tr><td valign="top">Medium</td>
+  <td>
+   &bull; Skriptbasiert<br/>
+   &bull; Verpackte Erweiterungsmod
+  </td>
+ </tr>
+ <tr><td valign="top">Ziele</td>
+  <td>
+   &bull; Überprüfen, ob alle Features technisch einwandfrei laufen<br/>
+   &bull; Überprüfen, ob grosse Balancingprobleme auftauchen<br/>
+   &bull; Überprüfen, ob sich ein gutes Spielgefühl entwickelt
+  </td>
+ </tr>
+ <tr><td>Bug Reports</td><td>Lieber immer wieder sofort wenn Bugs auftreten, anstatt am Ende</td></tr>
+ <tr><td>Bug Fixes</td><td>Sofort und fortlaufend während der Beta-Phase</td></tr>
+</table>
 
 # Informationen zu GFA
 
-Damit so ein Test gut von statten gehen kann, ist es wichtig zu wissen, was sich alles durch das Skriptpakt in Gothic ändert. Dazu bitte ich den [[Feature-Überblick|Features]] im Wiki zu lesen. Diese Seite ist auf Englisch, daher [[hier |_DE:Features-(unlisted)]] eine sporadische deutsche Übersetzung.
+Damit so ein Test gut von statten gehen kann, ist es wichtig zu wissen, was sich alles durch das Skriptpakt in Gothic ändert. Dazu bitte ich den [[Feature-Überblick|Features]] im Wiki zu lesen. Diese Seite ist auf Englisch, daher [[hier |_DE:Features-(unlisted)#wiki-wrapper]] eine sporadische deutsche Übersetzung.
+
+Zu den einzelnen Features gibt es hier weiter unten genauere Informationen worauf dort jeweils beim Testen geachtet werden kann/sollte.
 
 # Vorgehensweise
 
 Bei den Testern denke ich an zwei Typen:
-1. Den gezielten Stresstester, der versucht fast böswillig jeden technischen Fehler zu finden oder zu provozieren.
-2. Den entspannten Storyspieler, der beim Durchspielen von Gothic auf das generelle Spielgefühl und Ungereimtheiten achtet.
+1. Den [gezielten Stresstester](#typ-1-gezielte-stresstests), der versucht fast böswillig jeden technischen Fehler zu finden oder zu provozieren.
+2. Den [entspannten Storyspieler](#typ-2-story-fokussierte-tests), der beim Durchspielen von Gothic auf das generelle Spielgefühl und Ungereimtheiten achtet.
 
 Das sollen die zwei Extreme sein. Vermutlich findest du dich irgendwo in der Mitte. Wie du testest, soll aber ganz dir überlassen sein.  
 Nachfolgend findest du zu den beiden Typen einige Anhaltspunkte, worauf geachtet werden kann.
 
+Zuvor noch einige generelle Hilfestellungen. Das Skriptpaket (und auch die Erweiterungsmods) kommen mit Konsolenbefehlen, die einige Informationen zum Debuggen liefern können. Standardmässig sind alle Debugging-Informationen, die an den zSpy geschickt werden können ausgeschaltet. Diese lassen sich per Konsolenbefehl aber aktivieren. Dazu hier eine [[Referenz mit allen Befehlen und Debugging-Ausgaben auf dem zSpy|Debugging-and-Console-Commands#wiki-wrapper]].
+
 # Typ 1: Gezielte Stresstests
 
-Für gezielte, eher technische Test, kannst du dich an dieser Liste orientieren. Allerdings ist dies nur eine unvollständige Ansammlung von Gedanken. Für diese Tests musst du etwas kreativ werden und dir ausdenken, wo evtl. Bugs auftreten könnten. Hätte ich dazu schon eine Anleitung, hätte ich sie wohl schon selbst gefunden.  
-Vor allem soll es um Grenz- und Ausnahmesituationen gehen. Das mag etwas vergleichbares wie ein Weltenwechsel sein, oder während dem Zielen seitwärts in ein Gewässer laufen. Solche Fälle habe ich sicher noch nicht alle bedacht.
+Für gezielte, eher technische Test, kannst du dir entweder die Erweiterungsmod nehmen und per Marvin-Mode und Debugging-Ausgaben testen, oder du installierst dir das Skriptpaket und manipulierst hier sogar die [[Konfiguration|Features-and-Configuration#wiki-wrapper]] um noch gezielter zu testen.
+
+Sich der Konfiguration anzunehmen wäre ein extremer Bonus für den ich natürlich sehr dankbar wäre, allerdings möchte ich das von keinem erwarten. Falls du allerdings darauf Lust hast, dich etwas mit der Konfiguration auseinander zu setzen, wäre ich gespannt was du von der Dokumentation und der Benutzerfreundlichkeit sagst. Um sich einen Überblick zu verschaffen, sollte das Wiki hier etwas weiter helfen, sowie auch das [[Diagramm zur Projektarchitektur|Project-Architecture#wiki-wrapper]], die alle Funktionen in Verbindung setzt.
+
+
 
 ...
 
 # Typ 2: Story-fokussierte Tests
 
-...
+Ziel des Testens ist es hier nichts explizit zu testen, sondern die Erweiterungsmod "normal" durch- oder anzuspielen und dabei auf das generelle Spielgefühl, Balancing und Ungereimtheiten zu achten.
+
+Hier bietet sich am besten an, die verpackte Erweiterungsmod zu installieren und einfach Gothic 1 oder Gothic 2 damit durchzuspielen (komplett durchspielen sollte nicht notwendig sein). Dabei ist interessant, dass man nicht zwingend mit einem neuen Spiel anfangen muss. Spielstände von den originalen Gothic-Teilen sind mit der Erweiterungsmod kompatibel, sodass man von einem beliebigen Spielstand starten kann (im World of Gothic Forum sollten einige Speicherstände zu Verfügung stehen).
+
+> Nebenbemerkung: Speicherstände sind nur in einer Richtung kompatibel, da in der Erweiterungsmod einmalig die Anzahl der Pfeile und Bolzen reduziert werden, was natürlich nur in eine Richtung funktioniert. Ebenso wenig ist die Gothic 2 Erweiterungsmod mit einer älteren Version der Mod kompatibel!
+
+# Features
+
+Hier einige Informationen zu jedem Feature, welche man unter die Lupe nehmen kann. Dabei handelt es sich nur um Ansätze. Nimm diese Informationen also nur als unvollständige Referenz auf. Ich würde mich freuen, wenn die Features darüber hinaus noch in Wegen getestet werden, die ich noch nicht bedacht habe.
+
+# Installation
+
+Wenn du dich hier genug informiert hast, kann es nun los gehen.
+- **Erweiterungsmods zu Gothic und Gothic 2**  
+  Für die verpackten Mods schalte ich dich bei [[Spine|http://forum.worldofplayers.de/forum/threads/1493485]] frei.
+  Spine bietet den Vorteil, dass ich Änderungen sofort vornehmen kann, die bei jedem Tester ein automatisches Update
+  triggern. Um dich für die Beta-Phase frei zu schalten benötige ich deinen Benutzernamen bei Spine.  
+  Wenn du vorziehst ohne Spine zu testen, schicke ich dir die Installation direkt zu. Beachte, dass ich im Falle von
+  Bugfixes nicht versichern kann, dir jedes Mal einen Installer erstelle und ihn dir zu schicke. (Dieser Aufwand ist
+  für mich einer der Hauptgründe, Spine für den Beta-Test zu verwenden).
+- **Skriptseitig**
+  Um die Skripte zu testen, befolge einfach die [[Anleitung hier im Wiki|Installation-and-Requirements]]. Diese ist in
+  Englisch. Sollte es dazu Schwierigkeiten geben, melde dich bitte. Dass die Installation verständlich ist, kann auch
+  Teil des Beta-Tests sein.
+  Bugfixes während der Beta-Phase kannst du hier direkt mitverfolgen und dir immer die neuste Version vom Repo klonen
+  oder herunterladen.
+
+# Bug Reports
+
+Auf welchem Weg du Bugs reportest, ist nicht wichtig. Du kannst sie mir PN über WoG schicken oder hier im Issuetracker von GitHub ein [Ticket öffnen](../issues/new?labels=bug,beta-test).
