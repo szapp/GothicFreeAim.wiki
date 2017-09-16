@@ -61,13 +61,13 @@ If you omit this, you are stating this was your own work which is effectively vi
       items[17]       = "MENUITEM_GAME_BACK";
       ```
     - In the same file find `posy = MENU_BACK_Y;` in the instance `MENUITEM_GAME_BACK` and change it to
-      ```
+      ```D
       posy = MENU_BACK_Y+300;
       ```
 
     - In `_work\data\Scripts\System\Menu\Menu_Opt_Game_GFA.d` set the constant `MENU_ID_GFA` to the next
       available slot in the menu, typically `(XX-1)/2` which is 7 by default. For example:
-      ```
+      ```D
       const int  MENU_ID_GFA      = 7; // Next available Y-spot in the menu
       ```
 
@@ -75,11 +75,11 @@ If you omit this, you are stating this was your own work which is effectively vi
 
  7. In `_work\data\Scripts\Content\Story\Startup.d` find the function `INIT_Global()`. Inside, either somewhere
     *after* Ikarus and LeGo or *instead* of them, initialize Gothic Free Aim with
-    ```
+    ```D
     GFA_Init(GFA_ALL);
     ```
     `GFA_ALL` will enable all features that come with this script package. You can disable features like so
-    ```
+    ```D
     GFA_Init(GFA_ALL & ~GFA_CRITICALHIT);
     ```
     Read on [[here|Features-and-Configuration#initialization-by-features]] to find out more about the different
