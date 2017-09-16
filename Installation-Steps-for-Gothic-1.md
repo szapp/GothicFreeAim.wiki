@@ -26,7 +26,7 @@ If you omit this, you are stating this was your own work which is effectively vi
       ```
       Camera\CamInstGFA.d
       ```
-    - In `_work\data\Scripts\System\PFX.src`, at the end, add
+    - In `_work\data\Scripts\System\ParticleFX.src`, at the end, add
        ```
        PFX\PfxInstGFA_G1.d
        ```
