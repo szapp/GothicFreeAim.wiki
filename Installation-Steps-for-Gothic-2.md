@@ -26,7 +26,7 @@ If you omit this, you are stating this was your own work which is effectively vi
       ```
       Camera\CamInstGFA.d
       ```
-    - In `_work\data\Scripts\System\PFX.src`, at the end, add
+    - In `_work\data\Scripts\System\ParticleFX.src`, at the end, add
        ```
        PFX\PfxInstGFA_G2.d
        ```
@@ -47,21 +47,26 @@ If you omit this, you are stating this was your own work which is effectively vi
     be possible to disable in the `Gothic.ini` file.
 
     - In `_work\data\Scripts\System\Menu\Menu_Opt_Game.d` find `items[XX] = "MENUITEM_GAME_BACK";` in the instance `MENU_OPT_GAME` and change it to
-      ```
+      ```D
       items[XX]       = "MENUITEM_OPT_GFA";
       items[XX+1]     = "MENUITEM_OPT_GFA_CHOICE";
 
       items[XX+2]     = "MENUITEM_GAME_BACK";
       ```
-      By default, `XX` is 14.
+      By default, `XX` is 15 and it should look like this afterwards:
+      ```D
+      items[15]     = "MENUITEM_OPT_GFA";
+      items[16]     = "MENUITEM_OPT_GFA_CHOICE";
 
+      items[17]     = "MENUITEM_GAME_BACK";
+      ```
     - In the same file find `posy = MENU_BACK_Y;` in the instance `MENUITEM_GAME_BACK` and change it to
       ```
       posy = MENU_BACK_Y+300;
       ```
 
     - In `_work\data\Scripts\System\Menu\Menu_Opt_Game_GFA.d` set the constant `MENU_ID_GFA` to the next
-      available slot in the menu, typically `(XX-1)/2`. For example:
+      available slot in the menu, typically `(XX-1)/2` which is 7 by default. For example:
       ```
       const int  MENU_ID_GFA      = 7; // Next available Y-spot in the menu
       ```
