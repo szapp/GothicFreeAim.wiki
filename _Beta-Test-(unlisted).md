@@ -110,6 +110,13 @@ Hier sind einige Informationen zu jedem Feature, welche man unter die Lupe nehme
         - Ist die Schnelligkeit der Bewegungen in Ordnung?
         - Sehen die Animationen für alle Zauber gut aus (während dem Aufladen verändert sich bei manchen Zaubern die Pose des Spielers)?
         - Vor allem Meinungen zu den Animationen der Armbrust Stufe 2 interessieren mich.
+        - Mit der Gothic 2 Steuerung läuft der Spieler bei Zaubern nach vorn normal (nach hinten und seitlich langsam
+          mit den neuen Animationen). Erst sobald und solange man dabei einen Zauber aufläd, werden auch die
+          Animationen nach vorn aktiviert.
+          Eine Alternative wäre, dass man mit Gothic 2 Steuerung während des Zauberns **immer** mit den langsameren
+          Zielanimatinonen läuft, müsste deshalb Zauber immer wegstecken wenn man schneller laufen will.  
+          Welche der beiden Optionen gefällt dir besser (die erste kannst du ja testen, sie ist zur Zeit
+          implementiert)?
     - Ist die Schwerkraft in der Flugbahn von Projektilen realistisch?
     - Kommt es immer noch vor, dass man NPCs im Fernkampf bewusstlos schiessen kann (anstatt dass sie direkt sterben)?
     - Ist es (auf Entfernung) viel zu schwer/leicht Gegner zu treffen?
