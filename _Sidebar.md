@@ -1,5 +1,6 @@
 [[Table of Contents|Home#wiki-content]]  
 [[Features|Features#wiki-wrapper]]  
+[Youtube Trailer](http://www.youtube.com/watch?v=9CrFlxo21Qw)  
 [[Installation & Requirements|Installation-and-Requirements#wiki-wrapper]]  
  &nbsp; &nbsp; [[Gothic 1|Installation-Steps-for-Gothic-1#wiki-wrapper]]  
  &nbsp; &nbsp; [[Gothic 2|Installation-Steps-for-Gothic-2#wiki-wrapper]]  
@@ -14,4 +15,5 @@
 [[Project Architecture|Project-Architecture#wiki-wrapper]]  
 [[Debugging & Console Commands|Debugging-and-Console-Commands#wiki-wrapper]]  
 [Download](../releases)  
-[[Tutorials|Tutorials#wiki-wrapper]]
+[[Tutorials|Tutorials#wiki-wrapper]]  
+[[Contact & Discussion|Contact-and-Discussion#wiki-wrapper]]
