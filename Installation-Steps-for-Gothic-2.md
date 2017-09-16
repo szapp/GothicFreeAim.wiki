@@ -55,10 +55,10 @@ If you omit this, you are stating this was your own work which is effectively vi
       ```
       By default, `XX` is 15 and it should look like this afterwards:
       ```D
-      items[15]     = "MENUITEM_OPT_GFA";
-      items[16]     = "MENUITEM_OPT_GFA_CHOICE";
+      items[15]       = "MENUITEM_OPT_GFA";
+      items[16]       = "MENUITEM_OPT_GFA_CHOICE";
 
-      items[17]     = "MENUITEM_GAME_BACK";
+      items[17]       = "MENUITEM_GAME_BACK";
       ```
     - In the same file find `posy = MENU_BACK_Y;` in the instance `MENUITEM_GAME_BACK` and change it to
       ```
