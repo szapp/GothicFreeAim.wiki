@@ -155,6 +155,8 @@ Wenn du dich hier genug informiert hast, kann es nun los gehen.
 
 Auf welchem Weg du Bugs reportest, ist nicht wichtig. Du kannst sie mir [PN über WoG](http://forum.worldofplayers.de/forum/private.php?do=newpm&u=25960) schicken oder hier im Issuetracker von GitHub ein [Ticket öffnen](../issues/new?title=Kurze+Bug-Beschreibung&body=So+viele+Details+wie+möglich&labels=bug,beta-test).
 
+Hier ist eine Übersicht aller [während der Beta berichteten Bugs](../issues?q=label%3Abeta-test).
+
 Es versteht sich von allein, dass ein Bug Report möglichst viele Informationen enthalten sollte. Stresse dich aber bitte nicht zu sehr mir einen umfangreichen Bericht zu schreiben. Schick mir am besten so schnell wie möglich die ersten Informationen, nachtragen kannst du später immer noch mehr (falls überhaupt notwendig). Je schneller ich von den Bugs weiss, desto schneller werden sie noch während der Beta-Phase gefixt, wodurch möglicherweise andere erst sichtbar werden.
 
 Auch ist es nicht schlimm, wenn du dir nicht sicher bist, ob etwas ein Bug sein könnte, oder falls du denkst mir könnte das schon bekannt sein. Lieber einige falsch-positive als einen falsch-negativ, der dann die Beta-Phase überlebt. Lass mich einfach all deine Gedanken zu Gothic Free Aim oder den Erweiterungsmods wissen.
