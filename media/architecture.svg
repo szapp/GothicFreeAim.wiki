@@ -3333,8 +3333,8 @@
       <rect
          style="fill:#fbd2d3;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect16158"
-         width="356.89816"
-         height="55.152241"
+         width="356.89819"
+         height="67.747681"
          x="1620.9209"
          y="2892.0989" />
       <text
@@ -3350,6 +3350,10 @@
            id="tspan4954"
            x="1630.1709"
            y="2926.7571"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.49999946px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1;text-anchor:start;text-align:start;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal">Gothic 2 only</tspan><tspan
+           id="tspan2522"
+           x="1630.1709"
+           y="2942.3821"
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Pull out projectile for better focusability</tspan></text>
     </g>
     <g
@@ -3932,7 +3936,7 @@
            id="tspan5265"
            x="1358.6418"
            y="719.23834"
-           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Disable default critical hits of ranged combat</tspan></text>
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.49999946px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1;text-anchor:start;text-align:start;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal">Disable default critical hits of ranged combat</tspan></text>
     </g>
     <g
        transform="translate(-369.6486,2208.6305)"
@@ -4421,7 +4425,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">- Remove trail strip FX (Gothic 1 only)</tspan></text>
     </g>
     <g
-       transform="translate(593.87835,325.75578)"
+       transform="translate(556.37835,325.75578)"
        id="g16484">
       <rect
          y="668.83673"
@@ -4447,7 +4451,7 @@
     </g>
     <g
        id="g16492"
-       transform="translate(593.77346,407.66448)">
+       transform="translate(556.27346,407.66448)">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.70087093;stroke-opacity:1"
          id="rect16494"
@@ -5292,7 +5296,7 @@
          id="tspan4150-6-6-2">mouseUpdate</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5005)"
-       d="m 386.09004,-136.55053 142.15709,-0.483"
+       d="m 386.09004,-136.55053 138.40709,-0.483"
        id="path4999" />
     <text
        id="text5001"
@@ -6447,7 +6451,7 @@
       <rect
          y="668.96722"
          x="1349.4041"
-         height="52.476284"
+         height="67.060333"
          width="366.15466"
          id="rect6836"
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.94108021;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
@@ -6462,8 +6466,12 @@
            x="1358.6418"
            id="tspan6838">GFA_PreventFocusCollectionBodyStates()</tspan><tspan
            id="tspan3167"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.49999946px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1;text-anchor:start;text-align:start;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal"
            y="703.61334"
+           x="1358.6418">Gothic 2 only</tspan><tspan
+           id="tspan2524"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           y="719.23834"
            x="1358.6418">Disable focus collection while jumping/falling</tspan></text>
     </g>
     <rect
@@ -6737,15 +6745,15 @@
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker74659)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker75720)"
-       d="m 2034.0178,1076.4798 v -28.5005"
+       d="m 1996.5178,1076.4798 v -28.5005"
        id="path75716" />
     <path
        id="path77156"
-       d="M 769.93628,1904.4943 C 1680.1496,1887.4182 1681.3681,1046.5937 1940.7042,1039.3775"
+       d="M 769.93628,1904.4943 C 1680.1496,1887.4182 1643.8681,1046.5937 1903.2042,1039.3775"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker77160)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker79158)"
-       d="M 790.97316,1362.6827 C 1865.4252,1478.4096 1658.2357,1044.6633 1940.7042,1016.0066"
+       d="M 790.97316,1362.6827 C 1865.4252,1478.4096 1620.7357,1044.6633 1903.2042,1016.0066"
        id="path79154" />
     <path
        id="path81974"
@@ -6765,14 +6773,14 @@
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker87978)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker99558)"
-       d="m 770.3766,1913.0723 c 946.0497,-6.9244 913.7067,-803.4679 1170.768,-799.4341"
+       d="m 770.3766,1913.0723 c 946.0497,-6.9244 876.2067,-803.4679 1133.268,-799.4341"
        id="path99554" />
     <a
        id="a101398"
        transform="translate(0,-183.75)">
       <path
          style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker102408)"
-         d="m 1941.225,1280.5342 c -253.3517,-32.1583 -411.08,-79.3894 -505.1641,-279.3896 C 1243.6063,592.03225 994.40431,312.47454 718.16379,306.81351"
+         d="m 1903.725,1280.5342 c -253.3517,-32.1583 -373.58,-79.3894 -467.6641,-279.3896 C 1243.6063,592.03225 994.40431,312.47454 718.16379,306.81351"
          id="path101396" />
     </a>
     <text
@@ -6908,7 +6916,7 @@
          style="font-size:12.5px;stroke-width:0.93749994"
          y="4735.2095"
          x="2586.7891"
-         id="tspan8601">GFA, 2017-09-17</tspan></text>
+         id="tspan8601">GFA, 2017-09-18</tspan></text>
     <g
        transform="translate(0,241.87499)"
        id="g4116">
@@ -7398,7 +7406,7 @@
        id="path2258" />
     <path
        id="path2264"
-       d="M 893.23226,1248.7563 C 1752.2812,1519.946 1672.5388,1007.775 1940.8891,1004.0925"
+       d="M 893.23226,1248.7563 C 1752.2812,1519.946 1635.0388,1007.775 1903.3891,1004.0925"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker2268)" />
     <path
        id="path2270"
@@ -7456,7 +7464,7 @@
     </g>
     <path
        id="path2300"
-       d="m 1942.727,1119.9363 c -36.1558,4.231 -68.747,193.2783 -1.6825,226.4995"
+       d="m 1905.227,1119.9363 c -36.1558,4.231 -31.247,193.2783 35.8175,226.4995"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker2304)" />
     <rect
        y="2343.9111"
@@ -8271,7 +8279,7 @@
        id="path43735" />
     <path
        id="path44935"
-       d="m 810.42628,1591.4327 c 978.82702,12.6019 842.50612,-519.6095 1130.27792,-564.1761"
+       d="m 810.42628,1591.4327 c 978.82702,12.6019 805.00612,-519.6095 1092.77792,-564.1761"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker44939)" />
     <path
        id="path46453"
@@ -8505,7 +8513,7 @@
          id="tspan2532"
          x="64.10141"
          y="2506.4766"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">oCGame__HandleEvent()</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">oCGame::HandleEvent()</tspan></text>
     <g
        id="g2548"
        transform="translate(-2.6282685,398.27159)">
