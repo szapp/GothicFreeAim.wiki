@@ -16,4 +16,5 @@
 [[Debugging & Console Commands|Debugging-and-Console-Commands#wiki-wrapper]]  
 [Download](../releases)  
 [[Tutorials|Tutorials#wiki-wrapper]]  
+[[FAQ|FAQ#wiki-wrapper]]  
 [[Contact & Discussion|Contact-and-Discussion#wiki-wrapper]]
