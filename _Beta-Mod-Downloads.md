@@ -2,7 +2,7 @@ Ordered from newest to oldest.
 
 &nbsp;     | Gothic | Gothic 2
 ---------: | :----- | :-------
- ➤ **2017-09-30** | [![](https://upload.worldofplayers.de/files10/winrar_logo_15x15.png) Gothic-FreiesZielen_v1.0.0-beta.19.zip](https://www.dropbox.com/s/n1xa0snwqp096uc/Gothic-FreiesZielen_v1.0.0-beta.19.zip?dl=1) | [![](https://upload.worldofplayers.de/files10/winrar_logo_15x15.png) GothicII-FreiesZielen_v1.0.0-beta.19.zip](https://www.dropbox.com/s/k6x93k9k1yx0x88/GothicII-FreiesZielen_v1.0.0-beta.19.zip?dl=1)
+➤ 2017-09-30 | [![](https://upload.worldofplayers.de/files10/winrar_logo_15x15.png) Gothic-FreiesZielen_v1.0.0-beta.19.zip](https://www.dropbox.com/s/n1xa0snwqp096uc/Gothic-FreiesZielen_v1.0.0-beta.19.zip?dl=1) | [![](https://upload.worldofplayers.de/files10/winrar_logo_15x15.png) GothicII-FreiesZielen_v1.0.0-beta.19.zip](https://www.dropbox.com/s/k6x93k9k1yx0x88/GothicII-FreiesZielen_v1.0.0-beta.19.zip?dl=1)
  |  | 
 2017-09-29 | [![](https://upload.worldofplayers.de/files10/winrar_logo_15x15.png) Gothic-FreiesZielen_v1.0.0-beta.18.zip](https://www.dropbox.com/s/ujux2o6auqgwjsq/Gothic-FreiesZielen_v1.0.0-beta.18.zip?dl=1) | 
 2017-09-23 | [![](https://upload.worldofplayers.de/files10/winrar_logo_15x15.png) Gothic-FreiesZielen_v1.0.0-beta.17.zip](https://www.dropbox.com/s/023e0gl6drf0isl/Gothic-FreiesZielen_v1.0.0-beta.17.zip?dl=1) | 
