@@ -1,4 +1,4 @@
-Ordered from newest to oldest.
+Private beta downloads ordered from newest to oldest.
 
 &nbsp;     | Gothic | Gothic 2
 ---------: | :----- | :-------
