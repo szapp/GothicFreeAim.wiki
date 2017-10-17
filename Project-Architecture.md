@@ -1,4 +1,4 @@
-Gothic Free Aim is organized into internal functions ([_intern](../blob/master/_work/data/Scripts/Content/freeAim/_intern)) and configuration functions ([config](../blob/master/_work/data/Scripts/Content/freeAim/config)).
+Gothic Free Aim is organized into internal functions ([_intern](../blob/master/_work/data/Scripts/Content/GFA/_intern)) and configuration functions ([config](../blob/master/_work/data/Scripts/Content/GFA/config)).
 
 This diagram shows how all the functions of GFA are connected. When not otherwise specified, arrows denote one function
 calling another. The left column represents the engine, the middle shows the internal functions and on the right
