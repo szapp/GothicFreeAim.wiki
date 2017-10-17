@@ -2,10 +2,11 @@
 
 | Gothic                                                                                               | Gothic II: Night of the Raven                                                                                                                 |
 | :--------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------- |
-|                                                                                                      | [Reportversion 2.6.0.0](http://www.worldofgothic.de/dl/download_278.htm)                                                                      |
-| [G1 Mod Development Kit (MDK)](http://www.worldofgothic.de/dl/download_28.htm)                       | [G2 Mod Development Kit (MDK)](http://www.worldofgothic.de/dl/download_94.htm) + [patch 2.6a](http://www.worldofgothic.de/dl/download_99.htm) |
-| [Ikarus 1.2](http://forum.worldofplayers.de/forum/threads/1299679)                                   | [Ikarus 1.2](http://forum.worldofplayers.de/forum/threads/1299679)                                                                           |
-| [LeGo dev-branch](https://app.assembla.com/spaces/lego2/subversion/source/HEAD/dev) until supported  | ~[LeGo 2.4.0](http://lego.worldofplayers.de) or higher~ [LeGo dev-branch](https://app.assembla.com/spaces/lego2/subversion/source/HEAD/dev) for now                                                                                        |
+|                                                                                                      | [Reportversion 2.6.0.0](https://www.worldofgothic.de/dl/download_278.htm)                                                                      |
+| [Systempack 1.7](https://forum.worldofplayers.de/forum/threads/1340357) or higher (**highly recommended**) | [Systempack 1.7](https://forum.worldofplayers.de/forum/threads/1340357) (optional) |
+| [G1 Mod Development Kit (MDK)](https://www.worldofgothic.de/dl/download_28.htm)                       | [G2 Mod Development Kit (MDK)](https://www.worldofgothic.de/dl/download_94.htm) + [patch 2.6a](https://www.worldofgothic.de/dl/download_99.htm) |
+| [Ikarus 1.2](https://forum.worldofplayers.de/forum/threads/1299679)                                   | [Ikarus 1.2](https://forum.worldofplayers.de/forum/threads/1299679)                                                                           |
+| [LeGo dev-branch](https://app.assembla.com/spaces/lego2/subversion/source/HEAD/dev) until supported  | ~[LeGo 2.4.0](https://lego.worldofplayers.de) or higher~ [LeGo dev-branch](https://app.assembla.com/spaces/lego2/subversion/source/HEAD/dev) for now                                                                                        |
 
 
 ## Installation
