@@ -81,10 +81,17 @@ If you omit this, you are stating this was your own work which is effectively vi
     ```
     Read on [[here|Features-and-Configuration#initialization-by-features]] to find out more about the different
     features.
-6. <a name="inst6"></a>In `_work\data\Anims\Humans.mds` add the lines as indicated in `_work\data\Anims\Humans.mds.additions`.  
+6. <a name="inst6"></a>If you are using the feature `GFA_SPELLS`, it is recommended to add the following lines at the beginning of the function `C_CanNpcCollideWithSpell()` in the file `_work\data\Scripts\Content\AI\Magic\C_CanNpcCollideWithSpell.d` to restrict the range of spells.
+    ```D
+    // Do not damage beyond maximum fighting range (AI does not react)
+    if (Npc_GetDistToNpc(self, other) > FIGHT_DIST_CANCEL) {
+        return COLL_DONOTHING;
+    };
+    ```
+7. <a name="inst7"></a>In `_work\data\Anims\Humans.mds` add the lines as indicated in `_work\data\Anims\Humans.mds.additions`.  
     Do the same analogous for `_work\data\Anims\MDS_Overlay\Humans_BowT2.mds.additions` and
     `_work\data\Anims\MDS_Overlay\Humans_CBowT2.mds.additions`.
-7. <a name="inst7"></a>Backup and delete the following files
+8. <a name="inst8"></a>Backup and delete the following files
     - `_work\data\Anims\_compiled\HUMANS.MSB`
     - `_work\data\Anims\_compiled\HUMANS_BOWT2.MSB`
     - `_work\data\Anims\_compiled\HUMANS_CBOWT2.MSB`
