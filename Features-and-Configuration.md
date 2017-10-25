@@ -17,11 +17,13 @@ These flags can be combined to initialize GFA selectively:
 ```D
 GFA_Init(GFA_ALL);                                        // Initialize all features
 GFA_Init(GFA_ALL & ~GFA_REUSE_PROJECTILES & ~GFA_SPELLS); // Initialize all but re-using of projectiles and free aiming for spells
-GFA_Init(GFA_RANGED | GFA_CRITICALHITS);                  // Initialize  free aiming for ranged combat and critical hits only
+GFA_Init(GFA_RANGED | GFA_CRITICALHITS);                  // Initialize free aiming for ranged combat and critical hits only
 ```
 
 ### Recommended Initialization
-If you want to implement GFA into your modification without any additional work, it is recommended to initialize it without re-usable projectiles. This feature would require additional tweaking, because you would need to reduce the numbers of arrows and bolts in the world. Otherwise there would be too many (since the player can pick them up again). 
+If you want to implement GFA into your modification without any additional work, it is recommended to initialize it without re-usable projectiles. This feature would require additional tweaking, because you would need to reduce the numbers of arrows and bolts in the world. Otherwise there would be too many (since the player can pick them up again).
+
+Aside from that feature, GFA is well-balanced on does not require additional changes on the rest of the mod-project.
 ```D
 GFA_Init(GFA_ALL & ~GFA_REUSE_PROJECTILES);
 ```
