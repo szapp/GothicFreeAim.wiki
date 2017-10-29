@@ -18,6 +18,102 @@
        orient="auto"
        refY="0"
        refX="0"
+       id="marker19105"
+       style="overflow:visible">
+      <path
+         id="path19103"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker17449"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path17447" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker14937"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path14935" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker13145"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path13143" />
+    </marker>
+    <marker
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker12005"
+       style="overflow:visible">
+      <path
+         id="path12003"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
+    </marker>
+    <marker
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker10471"
+       style="overflow:visible">
+      <path
+         id="path10469"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker9123"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path9121" />
+    </marker>
+    <marker
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker5018"
+       style="overflow:visible">
+      <path
+         id="path5016"
+         style="fill:#787878;fill-opacity:1;fill-rule:evenodd;stroke:#787878;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
+    </marker>
+    <marker
+       orient="auto"
+       refY="0"
+       refX="0"
        id="marker5498"
        style="overflow:visible">
       <path
@@ -166,18 +262,6 @@
        style="overflow:visible">
       <path
          id="path2526"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
-    </marker>
-    <marker
-       orient="auto"
-       refY="0"
-       refX="0"
-       id="marker2522"
-       style="overflow:visible">
-      <path
-         id="path2520"
          style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
          d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
          transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
@@ -611,18 +695,6 @@
       <path
          id="path2213"
          style="fill:#787878;fill-opacity:1;fill-rule:evenodd;stroke:#787878;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
-    </marker>
-    <marker
-       orient="auto"
-       refY="0"
-       refX="0"
-       id="marker17610"
-       style="overflow:visible">
-      <path
-         id="path17608"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
          d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
          transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
     </marker>
@@ -1129,18 +1201,6 @@
          d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
          style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
          id="path15490" />
-    </marker>
-    <marker
-       style="overflow:visible"
-       id="marker14768"
-       refX="0"
-       refY="0"
-       orient="auto">
-      <path
-         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         id="path14766" />
     </marker>
     <marker
        style="overflow:visible"
@@ -1659,42 +1719,6 @@
          id="path44366" />
     </marker>
     <marker
-       orient="auto"
-       refY="0"
-       refX="0"
-       id="marker41031"
-       style="overflow:visible">
-      <path
-         id="path41033"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
-    </marker>
-    <marker
-       style="overflow:visible"
-       id="marker40545"
-       refX="0"
-       refY="0"
-       orient="auto">
-      <path
-         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         id="path40547" />
-    </marker>
-    <marker
-       orient="auto"
-       refY="0"
-       refX="0"
-       id="marker39903"
-       style="overflow:visible">
-      <path
-         id="path39905"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
-    </marker>
-    <marker
        style="overflow:visible"
        id="marker38108"
        refX="0"
@@ -1762,30 +1786,6 @@
        style="overflow:visible">
       <path
          id="path22716"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
-    </marker>
-    <marker
-       style="overflow:visible"
-       id="marker22205"
-       refX="0"
-       refY="0"
-       orient="auto">
-      <path
-         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         id="path22207" />
-    </marker>
-    <marker
-       orient="auto"
-       refY="0"
-       refX="0"
-       id="marker21497"
-       style="overflow:visible">
-      <path
-         id="path21499"
          style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
          d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
          transform="matrix(-1.1,0,0,-1.1,-1.1,0)" />
@@ -2031,18 +2031,6 @@
          id="path16702-4-97" />
     </marker>
     <marker
-       style="overflow:visible"
-       id="marker16700-6"
-       refX="0"
-       refY="0"
-       orient="auto">
-      <path
-         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         id="path16702-8" />
-    </marker>
-    <marker
        orient="auto"
        refY="0"
        refX="0"
@@ -2153,7 +2141,7 @@
             <dc:title>mud-freak (@szapp)</dc:title>
           </cc:Agent>
         </dc:creator>
-        <dc:date>2017-09-24</dc:date>
+        <dc:date>2017-10-29</dc:date>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -2189,17 +2177,17 @@
      id="layer1">
     <text
        id="text18992"
-       y="3178.9248"
+       y="3327.0498"
        x="1020.9104"
        style="font-style:normal;font-weight:normal;font-size:37.5px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#fbd2d3;fill-opacity:1;stroke:none;stroke-width:0.9375"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:88.375px;line-height:1.10000002;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';letter-spacing:9.375px;fill:#fbd2d3;fill-opacity:1;stroke-width:0.9375"
-         y="3178.9248"
+         y="3327.0498"
          x="1020.9104"
          id="tspan18990">Re-usable</tspan><tspan
          id="tspan18999"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:88.375px;line-height:1.10000002;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';letter-spacing:9.375px;fill:#fbd2d3;fill-opacity:1;stroke-width:0.9375"
-         y="3276.1372"
+         y="3424.2622"
          x="1020.9104">Projectiles</tspan></text>
     <text
        xml:space="preserve"
@@ -2219,19 +2207,19 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:37.5px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#eabfff;fill-opacity:1;stroke:none;stroke-width:0.9375"
        x="1935.9104"
-       y="2020.1748"
+       y="2245.1748"
        id="text18484"><tspan
          id="tspan18480"
          x="1935.9104"
-         y="2020.1748"
+         y="2245.1748"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:88.375px;line-height:1.10000002;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';letter-spacing:9.375px;fill:#eabfff;fill-opacity:1;stroke-width:0.9375">Spell</tspan><tspan
          x="1935.9104"
-         y="2117.3872"
+         y="2342.3872"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:88.375px;line-height:1.10000002;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';letter-spacing:9.375px;fill:#eabfff;fill-opacity:1;stroke-width:0.9375"
          id="tspan18482">Free</tspan><tspan
          id="tspan18486"
          x="1935.9104"
-         y="2214.5999"
+         y="2439.5999"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:88.375px;line-height:1.10000002;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';letter-spacing:9.375px;fill:#eabfff;fill-opacity:1;stroke-width:0.9375">Aiming</tspan></text>
     <text
        id="text18476"
@@ -2250,11 +2238,11 @@
          x="1487.428">Free Aiming</tspan></text>
     <path
        style="fill:none;stroke:#646464;stroke-width:1.875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:22.49999975, 22.49999975;stroke-dashoffset:0;stroke-opacity:1"
-       d="M 56.058746,4185.9035 H 2702.7796"
+       d="M 56.058746,4197.1535 H 2702.7796"
        id="path18472" />
     <path
        style="fill:none;stroke:#646464;stroke-width:1.875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:22.49999975, 22.49999975;stroke-dashoffset:0;stroke-opacity:1"
-       d="M 56.058746,2904.341 H 2702.7796"
+       d="M 56.058746,3134.966 H 2702.7796"
        id="path17606" />
     <path
        id="path18470"
@@ -2283,7 +2271,7 @@
        id="rect4136-9"
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <rect
-       y="1876.8832"
+       y="2101.8831"
        x="57.062691"
        height="152.66003"
        width="338.80835"
@@ -2447,7 +2435,7 @@
          id="tspan4683">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 626.74177,-111.39069 v 0"
+       d="m 626.74177,-68.265692 v 0"
        id="path4726" />
     <g
        transform="translate(147.65793,117.06054)"
@@ -2640,17 +2628,17 @@
     </g>
     <text
        id="text4138-6-5"
-       y="1897.1776"
+       y="2122.1775"
        x="64.088699"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
-         y="1897.1776"
+         y="2122.1775"
          x="64.088699"
          id="tspan4140-5-5">oCAIHuman::MagicMode()</tspan></text>
     <g
        id="g4164-4-7"
-       transform="translate(-3.1255849,1797.7441)">
+       transform="translate(-3.1255849,2022.7441)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -2685,7 +2673,7 @@
            id="tspan4160-25-9"> </tspan></text>
     </g>
     <g
-       transform="translate(147.64298,1814.9633)"
+       transform="translate(147.64298,2039.9633)"
        id="g4332-0">
       <rect
          style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -2719,16 +2707,16 @@
     </g>
     <text
        id="text4681-83-9-8"
-       y="1913.8535"
+       y="2138.8535"
        x="444.20901"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="1913.8535"
+         y="2138.8535"
          x="444.20901"
          id="tspan4683-0-6-4">Hook</tspan></text>
     <g
-       transform="translate(844.08829,969.4672)"
+       transform="translate(844.08829,1194.4672)"
        id="g4332-0-1">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.92241812;stroke-opacity:1"
@@ -2762,18 +2750,18 @@
     </g>
     <path
        id="path9682"
-       d="m 769.7019,1889.1611 c 336.746,-23.0925 482.0512,-631.803 487.0765,-774.9352"
+       d="m 769.7019,2114.1611 c 336.746,-23.0925 482.0512,-631.803 487.0765,-774.9352"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker9692)" />
     <path
        id="path9862"
-       d="M 1356.0806,1021.9237 C 1346.737,604.05055 1026.8574,131.77863 718.1638,130.97136"
+       d="M 1356.0806,1246.9237 C 1346.737,829.05054 1026.8574,131.77863 718.1638,130.97136"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#Arrow1Lstart)" />
     <path
        id="path10220"
-       d="M 1273.6158,1021.9513 C 1274.4479,730.81463 1100.9001,449.77951 730.31365,449.3485"
+       d="M 1273.6158,1246.9513 C 1274.4479,955.81462 1100.9001,449.77951 730.31365,449.3485"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker10228)" />
     <g
-       transform="translate(147.85233,2054.5393)"
+       transform="translate(147.85233,2270.1643)"
        id="g4332-0-3">
       <rect
          style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -2799,10 +2787,10 @@
     </g>
     <path
        id="path9682-2"
-       d="M 689.65419,2120.9605 C 1064.2358,2076.7964 1293.1004,1309.6294 1291.9008,1114.5599"
+       d="M 689.65419,2345.9605 C 1064.2358,2301.7964 1293.1004,1534.6294 1291.9008,1339.5599"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker9692-7)" />
     <g
-       transform="translate(957.4812,1119.4672)"
+       transform="translate(957.4812,1344.4672)"
        id="g4332-0-1-6">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.92241812;stroke-opacity:1"
@@ -2836,14 +2824,14 @@
     </g>
     <path
        id="path9682-2-1"
-       d="m 690.09915,2132.4952 c 372.79525,-40.2664 701.72345,-758.6508 708.09715,-873.8981"
+       d="m 690.09915,2357.4952 c 372.79525,-40.2664 701.72345,-758.6508 708.09715,-873.8981"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker9692-7-1)" />
     <path
        id="path10220-1"
-       d="M 1405.4008,1171.194 C 1412.6934,724.2863 1253.7745,456.39135 730.63804,434.8314"
+       d="M 1405.4008,1396.194 C 1412.6934,949.28629 1253.7745,456.39135 730.63804,434.8314"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker10228-4)" />
     <g
-       transform="translate(148.08328,1204.625)"
+       transform="translate(148.08328,1429.625)"
        id="g15945">
       <rect
          style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:0.83820897;stroke-opacity:1"
@@ -2869,10 +2857,10 @@
     </g>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker14401)"
-       d="m 1444.2725,1256.3338 c 1.4714,54.473 76.875,614.3708 76.875,614.3708"
+       d="m 1444.2725,1481.3338 c 1.4714,54.473 76.875,614.3708 76.875,614.3708"
        id="path14393" />
     <g
-       transform="translate(574.05303,1204.625)"
+       transform="translate(574.05303,1429.625)"
        id="g15952">
       <rect
          y="668.9278"
@@ -2910,7 +2898,7 @@
     </g>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker14401-4)"
-       d="m 1760.4718,1901.9587 625.3285,0.5"
+       d="m 1760.4718,2126.9587 625.3285,0.5"
        id="path14393-3" />
     <g
        id="g15945-9"
@@ -2963,7 +2951,7 @@
            x="1358.6418">Monitor menu (free aiming)</tspan></text>
     </g>
     <g
-       transform="translate(-574.42934,-796.13167)"
+       transform="translate(-574.42934,-753.00667)"
        id="g16020">
       <rect
          y="624.9364"
@@ -2989,7 +2977,7 @@
     </g>
     <g
        id="g16028"
-       transform="translate(195.50365,1435.6487)">
+       transform="translate(195.50365,1660.6487)">
       <rect
          style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:0.75869936;stroke-opacity:1"
          id="rect16030"
@@ -3014,7 +3002,7 @@
     </g>
     <g
        id="g16036"
-       transform="translate(201.16034,1344.9088)">
+       transform="translate(201.16034,1569.9088)">
       <rect
          style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:0.74878067;stroke-opacity:1"
          id="rect16038"
@@ -3064,7 +3052,7 @@
     </g>
     <g
        id="g16052"
-       transform="translate(-341.05888,240.93972)">
+       transform="translate(-341.05888,465.93972)">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.79289567;stroke-opacity:1"
          id="rect16054"
@@ -3089,7 +3077,7 @@
     </g>
     <g
        id="g16060"
-       transform="translate(-308.03423,1452.1722)">
+       transform="translate(-308.03423,1677.1722)">
       <rect
          style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:0.77815145;stroke-opacity:1"
          id="rect16062"
@@ -3113,7 +3101,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Get spell instance</tspan></text>
     </g>
     <g
-       transform="translate(-0.1350312,-1880.7463)"
+       transform="translate(-0.1350312,-2021.0207)"
        id="g16068">
       <rect
          y="668.80096"
@@ -3143,7 +3131,7 @@
     </g>
     <g
        id="g16076"
-       transform="translate(-534.90923,1452.1722)">
+       transform="translate(-534.90923,1677.1722)">
       <rect
          style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:0.71296173;stroke-opacity:1"
          id="rect16078"
@@ -3167,7 +3155,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Check if spell supports free aim</tspan></text>
     </g>
     <g
-       transform="translate(593.77341,500.82293)"
+       transform="translate(593.77341,725.82293)"
        id="g16084">
       <rect
          y="668.89209"
@@ -3193,7 +3181,7 @@
     </g>
     <g
        id="g16092"
-       transform="translate(-0.13494355,-1805.9077)">
+       transform="translate(-0.13494355,-1945.2165)">
       <rect
          style="fill:#000500;fill-opacity:0;stroke:#000000;stroke-width:0.65397358;stroke-opacity:1"
          id="rect16094"
@@ -3221,7 +3209,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Print License</tspan></text>
     </g>
     <g
-       transform="translate(-0.135,-1427.7115)"
+       transform="translate(-0.1350002,-1492.2657)"
        id="g16100">
       <rect
          y="668.84863"
@@ -3229,7 +3217,7 @@
          height="63.32016"
          width="211.88908"
          id="rect16102"
-         style="fill:#fffb7c;fill-opacity:1;stroke:#000000;stroke-width:0.7512728;stroke-opacity:1" />
+         style="fill:#daeafb;fill-opacity:1;stroke:#000000;stroke-width:0.7512728;stroke-opacity:1" />
       <text
          id="text16104"
          y="687.07526"
@@ -3239,7 +3227,7 @@
            style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
            y="687.07526"
            x="1358.6418"
-           id="tspan16106">GFA_DebugWeakspot()</tspan><tspan
+           id="tspan16106">GFA_DebugTrajectory()</tspan><tspan
            id="tspan2919"
            style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
            y="703.61334"
@@ -3247,7 +3235,7 @@
            id="tspan2923"
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
            y="719.23834"
-           x="1358.6418">Enable weakspot visualization</tspan><tspan
+           x="1358.6418">Enable collision visualization</tspan><tspan
            id="tspan2921"
            style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
            y="726.92096"
@@ -3255,7 +3243,7 @@
     </g>
     <g
        id="g16108"
-       transform="translate(593.7734,563.98189)">
+       transform="translate(593.7734,788.98189)">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.87213355;stroke-opacity:1"
          id="rect16110"
@@ -3279,7 +3267,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Get reticle texture by value</tspan></text>
     </g>
     <g
-       transform="translate(-822.69055,-84.024599)"
+       transform="translate(-822.69055,-108.3996)"
        id="g16116">
       <rect
          y="668.89209"
@@ -3287,7 +3275,7 @@
          height="51.045715"
          width="267.87805"
          id="rect16118"
-         style="fill:#000500;fill-opacity:0;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:#daeafb;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
       <text
          id="text16120"
          y="687.07526"
@@ -3305,7 +3293,7 @@
     </g>
     <g
        id="g16124"
-       transform="translate(-0.13504748,-1354.5156)">
+       transform="translate(-0.13504748,-1568.07)">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.74581027;stroke-opacity:1"
          id="rect16126"
@@ -3333,7 +3321,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Enabled trace ray visualization</tspan></text>
     </g>
     <g
-       transform="translate(-0.13499946,-1731.0683)"
+       transform="translate(-0.13499946,-1869.4122)"
        id="g16132">
       <rect
          y="668.77026"
@@ -3363,7 +3351,7 @@
     </g>
     <g
        id="g16140"
-       transform="translate(-822.70911,2493.0658)">
+       transform="translate(-822.70911,2560.5658)">
       <rect
          style="fill:#fbd2d3;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect16142"
@@ -3553,7 +3541,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Completely remove projectile</tspan></text>
     </g>
     <g
-       transform="translate(-822.73194,3200.5817)"
+       transform="translate(-822.73194,3167.2836)"
        id="g16196">
       <rect
          y="668.9375"
@@ -3579,7 +3567,7 @@
     </g>
     <g
        id="g16204"
-       transform="translate(-822.61404,3509.9418)">
+       transform="translate(-822.61404,3425.5668)">
       <rect
          style="fill:#caf8b6;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect16206"
@@ -3607,7 +3595,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">- Inject different behavior</tspan></text>
     </g>
     <g
-       transform="translate(-822.64734,-836.67785)"
+       transform="translate(-822.64734,-793.55285)"
        id="g16212">
       <rect
          y="668.84894"
@@ -3708,7 +3696,7 @@
     </g>
     <g
        id="g16244"
-       transform="translate(-271.26494,-824.9293)">
+       transform="translate(-271.26494,-744.3043)">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.79289567;stroke-opacity:1"
          id="rect16246"
@@ -3817,9 +3805,9 @@
          y="668.88416"
          x="1349.3209"
          height="63.717896"
-         width="253.20642"
+         width="294.30701"
          id="rect16278"
-         style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.82231742;stroke-opacity:1" />
+         style="fill:#daeafb;fill-opacity:1;stroke:#000000;stroke-width:0.82231742;stroke-opacity:1" />
       <text
          id="text16280"
          y="687.07526"
@@ -3829,7 +3817,7 @@
            style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
            y="687.07526"
            x="1358.6418"
-           id="tspan16282">GFA_UpdateSettingsG2Ctrl()</tspan><tspan
+           id="tspan16282">GFA_SetControlSchemeRanged()</tspan><tspan
            id="tspan4963"
            style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
            y="703.61334"
@@ -3841,7 +3829,7 @@
     </g>
     <g
        id="g16284"
-       transform="translate(-271.26495,-764.02259)">
+       transform="translate(-271.26495,-683.39759)">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.76577777;stroke-opacity:1"
          id="rect16286"
@@ -3869,7 +3857,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Overwrite camera modes</tspan></text>
     </g>
     <g
-       transform="translate(-822.62967,80.919701)"
+       transform="translate(-822.62967,317.1697)"
        id="g16292">
       <rect
          y="668.91205"
@@ -3895,7 +3883,7 @@
     </g>
     <g
        id="g16300"
-       transform="translate(-102.1525,3728.045)">
+       transform="translate(-102.1525,3756.17)">
       <rect
          style="fill:#fffb7c;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect16302"
@@ -3919,7 +3907,7 @@
            style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Wrapper function</tspan></text>
     </g>
     <g
-       transform="translate(-102.17862,3577.185)"
+       transform="translate(-102.17862,3616.204)"
        id="g16308">
       <rect
          y="668.9314"
@@ -3945,7 +3933,7 @@
     </g>
     <g
        id="g16316"
-       transform="translate(-102.16519,3652.1731)">
+       transform="translate(-102.16519,3685.2364)">
       <rect
          style="fill:#fffb7c;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect16318"
@@ -3969,7 +3957,7 @@
            style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Wrapper function</tspan></text>
     </g>
     <g
-       transform="translate(-822.59256,3414.6731)"
+       transform="translate(-822.59256,3343.1497)"
        id="g16324">
       <rect
          y="668.87506"
@@ -4023,107 +4011,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.49999946px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1;text-anchor:start;text-align:start;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal">Disable default critical hits of ranged combat</tspan></text>
     </g>
     <g
-       transform="translate(-369.6486,2246.1305)"
-       id="g16340">
-      <rect
-         y="668.82904"
-         x="1349.2657"
-         height="51.426888"
-         width="190.25415"
-         id="rect16342"
-         style="fill:#000500;fill-opacity:0;stroke:#000000;stroke-width:0.71210617;stroke-opacity:1" />
-      <text
-         id="text16344"
-         y="687.07526"
-         x="1358.6418"
-         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         xml:space="preserve"><tspan
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
-           y="687.07526"
-           x="1358.6418"
-           id="tspan16346">GFA_VisualizeBBox()</tspan><tspan
-           id="tspan4937"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
-           y="703.61334"
-           x="1358.6418">Render bounding box</tspan></text>
-    </g>
-    <g
-       id="g16348"
-       transform="translate(-369.6486,2172.8376)">
-      <rect
-         style="fill:#000500;fill-opacity:0;stroke:#000000;stroke-width:0.69518423;stroke-opacity:1"
-         id="rect16350"
-         width="181.27112"
-         height="52.769619"
-         x="1349.2573"
-         y="668.82056" />
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         x="1358.6418"
-         y="687.07526"
-         id="text16352"><tspan
-           id="tspan16354"
-           x="1358.6418"
-           y="687.07526"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">GFA_VisualizeLine()</tspan><tspan
-           id="tspan4935"
-           x="1358.6418"
-           y="703.61334"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Render line</tspan></text>
-    </g>
-    <g
-       transform="translate(-822.7714,2157.2909)"
-       id="g16356">
-      <rect
-         y="668.85675"
-         x="1349.2935"
-         height="51.371529"
-         width="221.19873"
-         id="rect16358"
-         style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.76750118;stroke-opacity:1" />
-      <text
-         id="text16360"
-         y="687.07526"
-         x="1358.6418"
-         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         xml:space="preserve"><tspan
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
-           y="687.07526"
-           x="1358.6418"
-           id="tspan16362">GFA_VisualizeTraceRay()</tspan><tspan
-           id="tspan4876"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
-           y="703.61334"
-           x="1358.6418">Visualize traceray if on</tspan></text>
-    </g>
-    <g
-       id="g16364"
-       transform="translate(-822.77143,2270.1696)">
-      <rect
-         style="fill:#fffb7c;fill-opacity:1;stroke:#000000;stroke-width:0.78452373;stroke-opacity:1"
-         id="rect16366"
-         width="231.18176"
-         height="50.028675"
-         x="1349.302"
-         y="668.86523" />
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         x="1358.6418"
-         y="687.07526"
-         id="text16368"><tspan
-           id="tspan16370"
-           x="1358.6418"
-           y="687.07526"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">GFA_VisualizeWeakspot()</tspan><tspan
-           id="tspan4878"
-           x="1358.6418"
-           y="703.61334"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Visualize weak spot if on</tspan></text>
-    </g>
-    <g
-       transform="translate(-419.25778,-2021.0218)"
+       transform="translate(-419.25778,-1871.0218)"
        id="g16372">
       <rect
          y="668.89209"
@@ -4149,7 +4037,7 @@
     </g>
     <g
        id="g16380"
-       transform="translate(-419.25783,-1953.2133)">
+       transform="translate(-419.25783,-1803.2133)">
       <rect
          style="fill:#caf8b6;fill-opacity:1;stroke:#000000;stroke-width:0.90621823;stroke-opacity:1"
          id="rect16382"
@@ -4173,7 +4061,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Hooks for custom collisions</tspan></text>
     </g>
     <g
-       transform="translate(-419.25778,-1885.0735)"
+       transform="translate(-419.25778,-1735.0735)"
        id="g16388">
       <rect
          y="668.89209"
@@ -4199,7 +4087,7 @@
     </g>
     <g
        id="g16396"
-       transform="translate(-419.25782,-1817.9277)">
+       transform="translate(-419.25782,-1667.9277)">
       <rect
          style="fill:#fbd2d3;fill-opacity:1;stroke:#000000;stroke-width:0.8989206;stroke-opacity:1"
          id="rect16398"
@@ -4221,56 +4109,6 @@
            x="1358.6418"
            y="703.61334"
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Hooks for collectable projectiles</tspan></text>
-    </g>
-    <g
-       transform="translate(-419.25778,-1751.4453)"
-       id="g16404">
-      <rect
-         y="668.87341"
-         x="1349.3102"
-         height="48.686501"
-         width="242.28935"
-         id="rect16406"
-         style="fill:#000500;fill-opacity:0;stroke:#000000;stroke-width:0.9375;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <text
-         id="text16408"
-         y="687.07526"
-         x="1358.6418"
-         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         xml:space="preserve"><tspan
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
-           y="687.07526"
-           x="1358.6418"
-           id="tspan16410">GFA_InitDamageBehavior()</tspan><tspan
-           id="tspan2915"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
-           y="703.61334"
-           x="1358.6418">Hook for damage behavior fix</tspan></text>
-    </g>
-    <g
-       id="g16412"
-       transform="translate(-419.25776,-1684.3001)">
-      <rect
-         style="fill:#000500;fill-opacity:0;stroke:#000000;stroke-width:0.88414103;stroke-opacity:1"
-         id="rect16414"
-         width="293.41925"
-         height="48.603241"
-         x="1349.3518"
-         y="668.91504" />
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         x="1358.6418"
-         y="687.07526"
-         id="text16416"><tspan
-           id="tspan16418"
-           x="1358.6418"
-           y="687.07526"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">GFA_InitFixDroppedProjectileAI()</tspan><tspan
-           id="tspan2917"
-           x="1358.6418"
-           y="703.61334"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Hook for dropped projecilte AI fix</tspan></text>
     </g>
     <g
        transform="translate(-670.7573,-1432.5294)"
@@ -4357,24 +4195,16 @@
        id="path16692-8" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker16700-07-8)"
-       d="m 821.2668,-754.73799 c 45.3252,-2.5802 -8.25683,-507.58711 106.90637,-506.69101"
+       d="m 821.06228,-757.90058 c 45.3252,-2.5802 -8.05231,-354.42452 107.11089,-353.52842"
        id="path16692-9-8" />
     <path
        id="path19353"
-       d="m 821.20028,-747.82927 c 72.1953,-1.8731 -4.76868,-445.31163 106.22292,-445.29423"
+       d="m 821.06228,-754.15445 c 72.1953,-1.87309 -4.63068,-288.98645 106.36092,-288.96905"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker19355)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker20627)"
-       d="m 820.89092,-740.92055 c 87.7517,-1.166 10.38988,-384.86845 107.23938,-384.85105"
+       d="m 821.06229,-750.40831 c 87.7517,-1.166 10.21851,-225.3807 107.06801,-225.3633"
        id="path20625" />
-    <path
-       id="path21495"
-       d="m 821.20028,-734.01183 c 94.1157,-0.4589 29.87952,-321.77357 106.93002,-320.34197"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker21497)" />
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker22205)"
-       d="m 820.85777,-727.10311 c 102.1157,-1.4589 37.49157,-260.34072 106.56542,-260.34072"
-       id="path22203" />
     <g
        id="g16444"
        transform="translate(176.75361,-243.9705)">
@@ -4477,7 +4307,7 @@
     </g>
     <g
        id="g16476"
-       transform="translate(-822.60965,3323.0945)">
+       transform="translate(-822.60965,3247.6032)">
       <rect
          style="fill:#daeafb;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect16478"
@@ -4505,7 +4335,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">- Remove trail strip FX (Gothic 1 only)</tspan></text>
     </g>
     <g
-       transform="translate(556.37835,325.75578)"
+       transform="translate(556.37835,550.75578)"
        id="g16484">
       <rect
          y="668.83673"
@@ -4531,7 +4361,7 @@
     </g>
     <g
        id="g16492"
-       transform="translate(556.27346,407.66448)">
+       transform="translate(556.27346,632.66448)">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.70087093;stroke-opacity:1"
          id="rect16494"
@@ -4555,7 +4385,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Show/update reticle</tspan></text>
     </g>
     <g
-       transform="translate(-822.69055,670.17542)"
+       transform="translate(-822.69055,895.17542)"
        id="g16500">
       <rect
          y="668.89209"
@@ -4609,7 +4439,7 @@
            style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Wrapper function</tspan></text>
     </g>
     <g
-       transform="translate(200.48284,1076.4162)"
+       transform="translate(200.48284,1301.4162)"
        id="g16516">
       <rect
          y="668.84717"
@@ -4635,86 +4465,70 @@
     </g>
     <path
        id="path19353-4"
-       d="m 834.71123,-607.74926 c 1131.09357,3.04601 1205.33607,328.5594 1198.58037,1599.52241"
+       d="M 834.71123,-633.99926 C 1965.8048,-630.95325 2040.0473,-54.18987 2033.2916,1216.7731"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker19355-7)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker16700-07-4)"
-       d="m 999.6352,-358.84189 c 37.8252,-3.0802 18.5465,-133.13457 76.4842,-133.59637"
+       d="m 999.96665,-358.84189 c 37.82515,-3.0802 18.21505,-133.13457 76.15275,-133.59637"
        id="path16692-9-3" />
     <path
        id="path26908"
-       d="m 1000.1352,-351.3081 c 37.8252,-3.0802 17.2094,-68.35379 75.1471,-68.81559"
+       d="m 999.96665,-353.41332 c 37.82525,-3.0802 17.37795,-66.24857 75.31565,-66.71037"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker26910)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker27396)"
-       d="m 1000.2981,-326.54985 c 45.7802,0.23436 3.322,183.89163 75.1809,182.76692"
+       d="m 999.96665,-326.27046 c 45.78015,0.23436 4.31635,192.98724 76.17525,191.86253"
        id="path27394" />
     <path
        id="path27808"
-       d="m 1000.1352,-320.84189 c 38.4881,0.23436 -1.4813,253.183679 76.3438,252.058966"
+       d="m 999.96665,-320.84189 c 38.48805,0.23436 -1.31275,279.433678 76.51235,278.308965"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker27810)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker16700-07-4-7)"
-       d="m 950.245,-145.65554 c 79.3252,0.9198 26.4642,15.41831 125.4019,14.95651"
+       d="m 950.245,-102.53054 c 79.3252,0.9198 27.12711,41.668308 126.0648,41.206508"
        id="path16692-9-3-1" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker16700-07-4-7-6)"
-       d="m 950.0463,-134.77676 c 64.3252,2.4198 60.641,79.258517 126.5788,80.796717"
+       d="m 950.0463,-91.651761 c 64.3252,2.4198 60.641,105.508515 126.5788,107.046715"
        id="path16692-9-3-1-8" />
     <path
        id="path22712-2"
-       d="m 739.03005,-143.73299 70.49023,-0.44901"
+       d="m 739.03005,-100.60799 70.49023,-0.44901"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker22714-0)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker16700-07-8-9)"
-       d="m 821.00238,-761.64671 c 32.8252,-2.2052 -16.36258,-563.94149 106.80062,-564.04539"
+       d="m 821.06228,-761.64671 c 32.8252,-2.2052 -16.42248,-413.94149 106.74072,-414.04539"
        id="path16692-9-8-9" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:8, 4;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker16700-07-9)"
-       d="m 834.23849,-612.50225 c 182.79311,1.95907 241.82591,-31.07338 512.44151,-38.40958"
+       d="m 821.25626,-720.43925 c 447.81654,0.41046 337.19444,-67.62511 525.42374,-72.97257"
        id="path16692-9-9" />
     <path
        id="path37254"
-       d="m 834.19258,-617.25524 c 286.86082,13.125 283.43142,-98.81104 512.50942,-102.01211"
+       d="m 821.25626,-724.18538 c 485.89344,-0.17228 398.73564,-135.59298 525.44574,-137.58196"
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:8, 4;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker37256)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:8, 4;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker38108)"
-       d="M 834.19994,-631.51422 C 1388.9918,-652.23837 1216.5577,-945.2711 1346.9893,-947.4365"
+       d="m 821.25626,-735.42378 c 644.86654,0.31677 412.16534,-354.51272 525.73304,-354.51272"
        id="path38106" />
     <text
        id="text35165-6"
-       y="-694.99274"
+       y="-760.61774"
        x="1243.5198"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
          id="tspan35169-3"
-         y="-694.99274"
+         y="-760.61774"
          x="1243.5198">Register</tspan><tspan
          id="tspan35175-0"
          style="font-size:15px;line-height:1.25"
-         y="-676.24274"
+         y="-741.86774"
          x="1243.5198">console</tspan><tspan
          id="tspan35173-6"
          style="font-size:15px;line-height:1.25"
-         y="-657.49274"
+         y="-723.11774"
          x="1243.5198">commands</tspan></text>
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker16700-6)"
-       d="m 747.8304,2849.954 c 37.3252,-1.5802 171.1844,2.1357 229.1785,2.875"
-       id="path16692-3" />
-    <path
-       id="path39901"
-       d="m 747.8304,2866.204 c 37.3252,-1.5802 171.1844,59.8857 229.1785,60.625"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker39903)" />
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker40545)"
-       d="m 757.98665,2974.1999 c 37.3252,-1.5802 161.02815,-32.1102 219.02225,-31.3709"
-       id="path40543" />
-    <path
-       id="path41029"
-       d="m 757.98665,2956.6999 c 37.3252,-1.5802 161.52815,-90.6102 219.52225,-89.8709"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker41031)" />
     <a
        transform="translate(0,-161.25)"
        id="a4920">
@@ -4751,19 +4565,19 @@
        id="path16692-7" />
     <path
        id="path51600"
-       d="m 769.7403,4125.0888 c 139.4981,5.576 322.3444,287.2001 474.7501,294"
+       d="m 769.77635,4056.4169 c 139.4981,5.576 285.18525,386.6487 474.71405,390.7969"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker52104)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker52464)"
-       d="m 770.2403,4108.5888 c 164.69528,0.4167 251.4489,234.1417 475.3359,237.5"
+       d="m 769.77635,4043.5485 c 164.69528,0.4167 251.91285,332.932 475.79985,336.2903"
        id="path52462" />
     <path
        id="path51600-5"
-       d="m 769.3124,4093.0392 c 209.21402,11.8022 211.22854,177.4236 476.043,178.1558"
+       d="m 769.77635,4030.6801 c 209.21402,11.8022 210.76459,281.0327 475.57905,281.7649"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker52104-8)" />
     <path
        id="path51600-5-6"
-       d="m 1650.4734,2065.9201 -0.2071,36.6558"
+       d="m 1650.4734,2290.9201 -0.2071,36.6558"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker52104-8-9)" />
     <path
        id="path56246"
@@ -4787,15 +4601,15 @@
        id="path61333" />
     <path
        id="path62005"
-       d="m 850.56278,3896.0038 c 245.35072,5.2833 116.51087,-95.7604 220.21312,-96.4867"
+       d="m 850.56278,3864.1288 c 245.35072,5.2833 116.51087,-63.8854 220.21312,-64.6117"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker62007)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker57826-7)"
-       d="m 851.49844,3879.1078 c 237.70406,-6.1841 57.99106,-153.3714 220.00976,-158.2418"
+       d="m 851.49844,3847.2328 c 237.70406,-6.1841 57.99106,-121.4964 220.00976,-126.3668"
        id="path57824-9" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker66935)"
-       d="m 796.78317,4210.7776 c 152.16282,3.5072 276.45843,-80.4779 447.70483,-79.8467"
+       d="m 796.78317,4130.1526 c 152.16282,3.5072 276.45843,0.1471 447.70483,0.7783"
        id="path66933" />
     <g
        id="g70413"
@@ -4885,7 +4699,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Dynamically define collision behavior</tspan></text>
     </g>
     <g
-       transform="translate(1037.9883,3535.935)"
+       transform="translate(1037.9883,3564.06)"
        id="g70437">
       <rect
          y="668.89984"
@@ -4927,7 +4741,7 @@
     </g>
     <g
        id="g70445"
-       transform="translate(1037.996,3654.0481)">
+       transform="translate(1037.996,3682.1731)">
       <rect
          style="fill:#fffb7c;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect70447"
@@ -4959,7 +4773,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">auto aim</tspan></text>
     </g>
     <g
-       transform="translate(1037.996,3739.295)"
+       transform="translate(1037.996,3767.42)"
        id="g70453">
       <rect
          y="668.89209"
@@ -5133,7 +4947,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Dynamically set reticle</tspan></text>
     </g>
     <g
-       transform="translate(1038.0183,1076.4162)"
+       transform="translate(1038.0183,1301.4162)"
        id="g70501">
       <rect
          y="668.83856"
@@ -5163,7 +4977,7 @@
     </g>
     <path
        id="path56246-6-0"
-       d="m 814.79418,3181.6411 c 358.22262,-1.9645 1243.96182,91.7285 1570.10642,87.5991"
+       d="m 814.79418,3241.6411 c 358.22262,-1.9645 1243.96182,31.7285 1570.10642,27.5991"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker56254-7-8)" />
     <path
        id="path56246-6-0-1"
@@ -5270,7 +5084,7 @@
          id="tspan4150-6-6">rtn</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker4937)"
-       d="m 834.3498,-602.99627 c 61.92023,-0.0418 58.85968,202.80957 59.78455,234.75141"
+       d="m 834.3498,-620.34002 c 61.92023,-0.0418 58.85968,220.15332 59.78455,252.09516"
        id="path4935" />
     <text
        xml:space="preserve"
@@ -5283,7 +5097,7 @@
          y="-347.18784"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <rect
-       y="-213.71384"
+       y="-170.58884"
        x="57.299393"
        height="118.42017"
        width="338.57422"
@@ -5291,16 +5105,16 @@
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <text
        id="text4138-6-5-6-6"
-       y="-193.64865"
+       y="-150.52365"
        x="64.10141"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
-         y="-193.64865"
+         y="-150.52365"
          x="64.10141"
          id="tspan4140-5-5-7-1">unknown</tspan></text>
     <g
-       transform="translate(-2.6282685,-2301.8534)"
+       transform="translate(-2.6282685,-2258.7284)"
        id="g4922-8">
       <text
          xml:space="preserve"
@@ -5336,7 +5150,7 @@
            id="tspan4160-25-9-0-7"> </tspan></text>
     </g>
     <rect
-       y="-168.85446"
+       y="-125.72946"
        x="68.129318"
        height="60.652641"
        width="317.33963"
@@ -5346,24 +5160,24 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="73.777069"
-       y="-151.49289"
+       y="-108.36789"
        id="text4144-62-3-9"><tspan
          x="73.777069"
-         y="-151.49289"
+         y="-108.36789"
          style="font-size:15px;line-height:1.25"
          id="tspan4150-6-6-2">mouseUpdate</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5005)"
-       d="m 386.09004,-136.55053 138.40709,-0.483"
+       d="m 386.09004,-93.425531 138.40709,-0.483"
        id="path4999" />
     <text
        id="text5001"
-       y="-142.17355"
+       y="-99.048553"
        x="428.62463"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="-142.17355"
+         y="-99.048553"
          x="428.62463"
          id="tspan5003">Hook</tspan></text>
     <path
@@ -5384,7 +5198,7 @@
        id="path5322" />
     <path
        id="path5328"
-       d="M 396.51986,1918.6123 H 524.47289"
+       d="M 396.51986,2143.6123 H 524.47289"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5330)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5342)"
@@ -5404,19 +5218,19 @@
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5360)" />
     <path
        id="path5364"
-       d="M 1545.3949,4356.9512 H 2384.489"
+       d="M 1545.3949,4385.0762 H 2384.489"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5366)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5372)"
-       d="M 1528.4685,4431.8388 H 2384.489"
+       d="M 1528.4685,4459.9638 H 2384.489"
        id="path5370" />
     <path
        id="path5376"
-       d="M 1563.6778,4281.9638 H 2384.489"
+       d="M 1563.6778,4310.0888 H 2384.489"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5378)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker4916)"
-       d="M 1315.8154,1022.3934 C 1316.9636,650.50183 976.44035,196.23913 761.74039,195.43186"
+       d="M 1315.8154,1247.3934 C 1316.9636,875.50182 976.44035,196.23913 761.74039,195.43186"
        id="path4914" />
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -5424,26 +5238,26 @@
        width="338.80835"
        height="111.91214"
        x="57.062691"
-       y="1318.9688" />
+       y="1543.9688" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="63.690605"
-       y="1339.2631"
+       y="1564.2631"
        id="text4926"><tspan
          id="tspan4928"
          x="63.690605"
-         y="1339.2631"
+         y="1564.2631"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">oCNpc::SetWeaponMode()</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="442.02597"
-       y="1372.2257"
+       y="1597.2257"
        id="text4946"><tspan
          id="tspan4948"
          x="442.02597"
-         y="1372.2257"
+         y="1597.2257"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -5606,17 +5420,17 @@
     </g>
     <text
        id="text5022"
-       y="4090.2134"
-       x="439.71555"
+       y="4033.9634"
+       x="449.09055"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="4090.2134"
-         x="439.71555"
+         y="4033.9634"
+         x="449.09055"
          id="tspan5024">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5088)"
-       d="m 386.26681,4033.1312 h 137.7207"
+       d="m 386.26681,4033.1312 c 39.14497,1.3837 59.2393,-79.4679 137.7207,-82.5"
        id="path5026" />
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -5624,20 +5438,20 @@
        width="338.57422"
        height="184.71136"
        x="57.299393"
-       y="673.87006" />
+       y="910.12006" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="64.10141"
-       y="692.72632"
+       y="928.97632"
        id="text5056"><tspan
          id="tspan5058"
          x="64.10141"
-         y="692.72632"
+         y="928.97632"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">oCNpc::OnDamage_Anim()</tspan></text>
     <g
        id="g5060"
-       transform="translate(-2.6282685,-1347.9784)">
+       transform="translate(-2.6282685,-1111.7284)">
       <text
          id="text5062"
          y="2167.9609"
@@ -5677,33 +5491,33 @@
        width="317.33963"
        height="60.652641"
        x="68.129318"
-       y="785.02063" />
+       y="1021.2706" />
     <text
        id="text5078"
-       y="802.38208"
+       y="1038.6321"
        x="73.777069"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          id="tspan5080"
          style="font-size:15px;line-height:1.25"
-         y="802.38208"
+         y="1038.6321"
          x="73.777069">gotHitAniName</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="442.02597"
-       y="823.85083"
+       y="1060.1008"
        id="text5082"><tspan
          id="tspan5084"
          x="442.02597"
-         y="823.85083"
+         y="1060.1008"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <path
        id="path5086"
-       d="m 385.20615,819.4873 c 58.77891,0.83089 86.71106,-30.21487 139.78699,-33.98534"
+       d="m 385.20615,1055.7373 c 58.77891,0.8309 86.71106,-30.2149 139.78699,-33.9853"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker13342)" />
     <rect
-       y="528.91138"
+       y="504.53638"
        x="57.299393"
        height="118.42017"
        width="338.57422"
@@ -5711,16 +5525,16 @@
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <text
        id="text5094"
-       y="550.85162"
+       y="526.47662"
        x="64.10141"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
-         y="550.85162"
+         y="526.47662"
          x="64.10141"
          id="tspan5096">oCAIVobMove::DoAI()</tspan></text>
     <g
-       transform="translate(-2.6282685,-1559.2284)"
+       transform="translate(-2.6282685,-1583.6034)"
        id="g5098">
       <text
          xml:space="preserve"
@@ -5756,7 +5570,7 @@
            id="tspan5112"> </tspan></text>
     </g>
     <rect
-       y="575.64581"
+       y="551.27081"
        x="68.129318"
        height="60.652641"
        width="317.33963"
@@ -5766,134 +5580,53 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="73.777069"
-       y="593.00708"
+       y="568.63208"
        id="text5116"><tspan
          x="73.777069"
-         y="593.00708"
+         y="568.63208"
          style="font-size:15px;line-height:1.25"
          id="tspan5118">stopMovement</tspan></text>
     <text
        id="text5120"
-       y="605.10083"
+       y="580.72583"
        x="442.02597"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="605.10083"
+         y="580.72583"
          x="442.02597"
          id="tspan5122">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker11670)"
-       d="m 385.20615,610.1123 139.78699,-0.1768"
+       d="m 385.20615,585.7373 139.78699,-0.1768"
        id="path5124" />
-    <rect
-       y="2865.2188"
-       x="57.062691"
-       height="68.159912"
-       width="338.80835"
-       id="rect5126"
-       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text5128"
-       y="2885.5132"
-       x="63.690605"
-       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
-         y="2885.5132"
-         x="63.690605"
-         id="tspan5130">zCWorld::AdvanceClock()</tspan></text>
-    <g
-       id="g5132"
-       transform="translate(-3.5236729,2786.0795)">
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         x="71.214287"
-         y="119.14792"
-         id="text5134"><tspan
-           x="71.214287"
-           y="119.14792"
-           style="font-size:15px;line-height:1.25"
-           id="tspan5136">G1</tspan><tspan
-           x="71.214287"
-           y="137.89792"
-           style="font-size:15px;line-height:1.25"
-           id="tspan5138">G2</tspan></text>
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         x="96.132698"
-         y="118.44486"
-         id="text5140"><tspan
-           id="tspan5142"
-           x="96.132698"
-           y="118.44486"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New'">0x5F7A80</tspan><tspan
-           x="96.132698"
-           y="137.19485"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New'"
-           id="tspan5144">0x6260E0</tspan><tspan
-           x="96.132698"
-           y="155.94485"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New'"
-           id="tspan5146"> </tspan></text>
-    </g>
-    <text
-       id="text5148"
-       y="2855.8508"
-       x="439.02597"
-       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-size:15px;line-height:1.25"
-         y="2855.8508"
-         x="439.02597"
-         id="tspan5150">Hook</tspan></text>
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker17610)"
-       d="m 396.51986,2894.8623 c 42.97164,-1.0158 51.50611,-42.0115 128.47328,-42.1768"
-       id="path5152" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="440.02597"
-       y="2974.7258"
-       id="text5158"><tspan
-         id="tspan5160"
-         x="440.02597"
-         y="2974.7258"
-         style="font-size:15px;line-height:1.25">Hook</tspan></text>
-    <path
-       id="path5162"
-       d="m 396.51986,2912.8623 c 42.82443,-0.059 46.26807,55.8232 127.47328,55.8232"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker14768)" />
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="440.48242"
-       y="4023.2617"
+       x="453.60742"
+       y="3953.8867"
        id="text5168"><tspan
          id="tspan5170"
-         x="440.48242"
-         y="4023.2617"
+         x="453.60742"
+         y="3953.8867"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5178)"
-       d="m 386.45615,4082.1123 c 45.35544,0.023 40.9003,26.6677 137.53699,26.3952"
+       d="m 386.45615,4082.1123 c 45.35544,0.023 40.9003,-48.3323 137.53699,-48.6048"
        id="path5176" />
     <path
        id="path5182"
-       d="m 386.45615,4102.1123 c 28.69424,7.0056 41.29805,106.9337 137.93474,106.6612"
+       d="m 386.45615,4102.1123 c 28.69424,7.0056 41.29805,31.9337 137.93474,31.6612"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5184)" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="440.60593"
-       y="4169.2739"
+       x="449.98093"
+       y="4122.3989"
        id="text5188"><tspan
          id="tspan5190"
-         x="440.60593"
-         y="4169.2739"
+         x="449.98093"
+         y="4122.3989"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <rect
        y="4510.1611"
@@ -6202,20 +5935,20 @@
        width="338.57422"
        height="118.42017"
        x="57.299393"
-       y="3110.7864" />
+       y="3178.2864" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="64.10141"
-       y="3130.8516"
+       y="3198.3516"
        id="text5335"><tspan
          id="tspan5337"
          x="64.10141"
-         y="3130.8516"
+         y="3198.3516"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">oCAIArrow::DoAI()</tspan></text>
     <g
        id="g5339"
-       transform="translate(-2.6282685,1022.6466)">
+       transform="translate(-2.6282685,1090.1466)">
       <text
          id="text5341"
          y="2167.9609"
@@ -6255,30 +5988,30 @@
        width="317.33963"
        height="60.652641"
        x="68.129318"
-       y="3155.6458" />
+       y="3223.1458" />
     <text
        id="text5357"
-       y="3173.0071"
+       y="3240.5071"
        x="73.777069"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          id="tspan5359"
          style="font-size:15px;line-height:1.25"
-         y="3173.0071"
+         y="3240.5071"
          x="73.777069">rtn</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="442.02597"
-       y="3185.1008"
+       y="3252.6008"
        id="text5361"><tspan
          id="tspan5363"
          x="442.02597"
-         y="3185.1008"
+         y="3252.6008"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <path
        id="path5365"
-       d="m 385.20615,3190.1123 139.78699,-0.1768"
+       d="m 385.20615,3257.6123 139.78699,-0.1768"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5028)" />
     <rect
        style="fill:#3a4aa6;fill-opacity:0;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -6440,7 +6173,7 @@
          y="4392.8511"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <g
-       transform="translate(-822.79521,554.8681)"
+       transform="translate(-822.79521,779.8681)"
        id="g6842">
       <rect
          y="668.96722"
@@ -6460,7 +6193,7 @@
            x="1358.6418"
            id="tspan6838">GFA_PreventFocusCollectionBodyStates()</tspan><tspan
            id="tspan3167"
-           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.49999946px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1;text-anchor:start;text-align:start;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.49999905px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
            y="703.61334"
            x="1358.6418">Gothic 2 only</tspan><tspan
            id="tspan2524"
@@ -6469,7 +6202,7 @@
            x="1358.6418">Disable focus collection while jumping/falling</tspan></text>
     </g>
     <rect
-       y="1172.0361"
+       y="1397.0361"
        x="57.299393"
        height="118.42017"
        width="338.57422"
@@ -6477,16 +6210,16 @@
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <text
        id="text6848"
-       y="1192.1016"
+       y="1417.1016"
        x="64.10141"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
-         y="1192.1016"
+         y="1417.1016"
          x="64.10141"
          id="tspan6846">oCAIHuman::PC_ActionMove()</tspan></text>
     <g
-       transform="translate(-2.6282685,-916.1034)"
+       transform="translate(-2.6282685,-691.1034)"
        id="g6864">
       <text
          xml:space="preserve"
@@ -6518,7 +6251,7 @@
            id="tspan6860">0x699F83</tspan></text>
     </g>
     <rect
-       y="1216.8955"
+       y="1441.8955"
        x="68.129318"
        height="60.652641"
        width="317.33963"
@@ -6528,38 +6261,38 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="73.777069"
-       y="1234.2568"
+       y="1459.2568"
        id="text6870"><tspan
          x="73.777069"
-         y="1234.2568"
+         y="1459.2568"
          style="font-size:15px;line-height:1.25"
          id="tspan6868">bodyState</tspan></text>
     <text
        id="text6874"
-       y="1246.3506"
+       y="1471.3506"
        x="442.02597"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="1246.3506"
+         y="1471.3506"
          x="442.02597"
          id="tspan6872">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5301)"
-       d="m 385.20615,1251.3623 139.78699,-0.1768"
+       d="m 385.20615,1476.3623 139.78699,-0.1768"
        id="path6876" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="405.02597"
-       y="1273.2261"
+       y="1498.2261"
        id="text6882"><tspan
          id="tspan6880"
          x="405.02597"
-         y="1273.2261"
+         y="1498.2261"
          style="font-size:15px;line-height:1.25">Gothic 2 only</tspan></text>
     <g
-       transform="translate(-822.61404,3103.0668)"
+       transform="translate(-822.61404,3084.3167)"
        id="g6890">
       <rect
          y="668.89655"
@@ -6585,21 +6318,21 @@
     </g>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker9365)"
-       d="m 386.45615,3933.3623 c 40.62667,0.3765 41.49221,-137.7315 138.1289,-138.004"
+       d="m 386.45615,3933.3623 c 40.62667,0.3765 41.49221,-156.4815 138.1289,-156.754"
        id="path6892" />
     <text
        id="text6896"
-       y="3803.8867"
-       x="440.48242"
+       y="3779.5117"
+       x="453.60742"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="3803.8867"
-         x="440.48242"
+         y="3779.5117"
+         x="453.60742"
          id="tspan6894">Hook</tspan></text>
     <path
        id="path6898"
-       d="m 386.45615,3955.8623 c 40.62667,0.3765 57.48943,-55.6039 138.21622,-59.8539"
+       d="m 386.45615,3955.8623 c 40.62667,0.3765 57.48943,-89.3539 138.21622,-93.6039"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker15492)" />
     <path
        id="path5292"
@@ -6615,11 +6348,11 @@
        id="path5286" />
     <path
        id="path9376"
-       d="M 888.09432,-120.26966 C 908.38925,1142.1593 1021.2537,1775.2471 1063.6169,2119.517"
+       d="M 888.09432,-77.144662 C 919.63925,1185.2843 1021.2537,2000.2471 1063.6169,2344.517"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker9380)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker10676)"
-       d="M 881.65696,-120.04431 C 912.35532,1471.6258 1000.1933,1474.0655 999.76237,2118.5511"
+       d="M 881.65696,-76.919312 C 928.29282,1514.7508 1000.1933,1699.0655 999.76237,2343.5511"
        id="path10672" />
     <path
        id="path5021"
@@ -6631,27 +6364,27 @@
        id="path4923" />
     <path
        id="path4929"
-       d="m 1761.2394,1771.0005 h 623.794"
+       d="m 1761.2394,1996.0005 h 623.794"
        style="display:inline;fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker4931)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker16743)"
-       d="m 790.37851,1377.9257 c 172.29439,13.2259 552.32329,621.9004 752.23609,741.3424"
+       d="m 790.37851,1602.9257 c 172.29439,13.2259 552.32329,621.9004 752.23609,741.3424"
        id="path16739" />
     <path
        id="path18569"
-       d="m 769.93628,1922.4316 c 480.10482,-1.3858 451.90412,19.4445 773.09342,215.7549"
+       d="m 769.93628,2147.4316 c 480.10482,-1.3858 451.90412,19.4445 773.09342,215.7549"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker18573)" />
     <path
        id="path20111"
-       d="m 1762.8579,2136.3337 642.7015,0.5"
+       d="m 1762.8579,2361.3337 642.7015,0.5"
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:0.9375;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:11.24999971, 11.24999971;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#Arrow2Lstart)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:0.9375;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:11.24999971, 11.24999971;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#marker22023)"
-       d="m 1762.8688,2044.4587 643.6281,0.5"
+       d="m 1762.8688,2269.4587 643.6281,0.5"
        id="path22019" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker23883)"
-       d="m 769.93628,1914.114 c 578.78122,-9.375 640.79662,-125.0841 777.64662,-139.8413"
+       d="m 769.93628,2139.114 c 578.78122,-9.375 640.79662,-125.0841 777.64662,-139.8413"
        id="path23879" />
     <a
        transform="translate(0,-200.625)"
@@ -6663,26 +6396,26 @@
     </a>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker29105)"
-       d="m 851.50028,3910.6523 c 168.45282,-0.02 185.50922,147.3915 393.39032,145.9138"
+       d="m 851.50028,3878.7773 c 168.45282,-0.02 185.50922,179.2665 393.39032,177.7888"
        id="path29101" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.9375;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker32447)"
-       d="m 1222.3497,1066.3913 c -19.507,-0.9934 -27.2627,-52.8426 -29.5065,-102.06233"
+       d="m 1222.3497,1291.3913 c -19.507,-0.9934 -27.2627,-52.8426 -29.5065,-102.0623"
        id="path32443" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker33605)"
-       d="m 893.1494,1238.3041 c 109.8406,-0.3541 135.521,-191.8106 139.5744,-274.24301"
+       d="m 893.1494,1463.3041 c 109.8406,-0.3541 135.521,-191.8106 139.5744,-274.243"
        id="path33601" />
     <path
        id="path34873"
-       d="M 769.93628,1880.8434 C 1074.5745,1870.1493 1077.1397,1130.8991 1075.0741,964.43251"
+       d="m 769.93628,2105.8434 c 304.63822,-10.6941 307.20342,-749.9443 305.13782,-916.4109"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker34877)" />
     <a
        id="a36243"
        transform="translate(0,-181.875)">
       <path
          style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.9375;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker37349)"
-         d="M 1075.1095,1089.265 C 1072.781,747.52175 942.62211,401.70637 762.61807,394.53079"
+         d="M 1075.1095,1314.265 C 1072.781,972.52174 942.62211,401.70637 762.61807,394.53079"
          id="path36241" />
     </a>
     <path
@@ -6723,65 +6456,65 @@
        id="path60851" />
     <path
        id="path62063"
-       d="m 1563.1039,4267.4524 c 383.0682,-292.4158 297.9741,-3068.1026 244.8387,-3421.62"
+       d="M 1563.1039,4295.5774 C 1946.1721,4003.1616 1861.078,1199.3498 1807.9426,845.8324"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker62067)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker62961)"
-       d="M 1545.2914,4340.242 C 2021.6165,3921.0248 1866.4493,1166.503 1813.5676,838.3324"
+       d="M 1545.2914,4368.367 C 2021.6165,3949.1498 1866.4493,1166.503 1813.5676,838.3324"
        id="path62957" />
     <path
        id="path63881"
-       d="M 1528.0958,4416.2685 C 2078.3177,3895.8994 1887.0939,1175.0266 1813.5676,827.0824"
+       d="M 1528.0958,4444.3935 C 2078.3177,3924.0244 1887.0939,1175.0266 1813.5676,827.0824"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker63885)" />
     <path
        id="path73439"
-       d="m 2011.4404,991.66185 c 0.01,-266.24999 5.9221,-652.27013 -92.5,-751.68249 C 1809.5426,129.48087 1409.2739,172.72731 762.4033,183.3512"
+       d="m 2011.4404,1216.6618 c 0.01,-266.24995 5.9221,-877.27008 -92.5,-976.68244 C 1809.5426,129.48087 1409.2739,172.72731 762.4033,183.3512"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker74659)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker75720)"
-       d="m 1996.5178,1076.4798 v -28.5005"
+       d="m 1996.5178,1301.4798 v -28.5005"
        id="path75716" />
     <path
        id="path77156"
-       d="m 769.93628,1897.4787 c 910.21332,-17.0761 873.93182,-850.885 1133.26792,-858.1012"
+       d="m 769.93628,2122.4787 c 910.21332,-17.0761 873.93182,-850.885 1133.26792,-858.1012"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker77160)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker79158)"
-       d="M 790.97316,1362.6827 C 1865.4252,1478.4096 1620.7357,1044.6633 1903.2042,1016.0066"
+       d="M 790.97316,1587.6827 C 1865.4252,1703.4096 1620.7357,1269.6633 1903.2042,1241.0066"
        id="path79154" />
     <path
        id="path81974"
-       d="m 2231.1802,1264.4587 174.0477,0.5"
+       d="m 2231.1802,1489.4587 174.0477,0.5"
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:0.9375;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:11.24999971, 11.24999971;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#marker81978)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:0.9375;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:11.24999971, 11.24999971;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#marker82956)"
-       d="m 2209.2075,1200.7087 197.5438,0.5"
+       d="m 2209.2075,1425.7087 197.5438,0.5"
        id="path82952" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker86718)"
-       d="m 769.93628,1938.9471 c 177.9195,1.9759 238.92162,110.2924 283.17972,180.2483"
+       d="m 769.93628,2163.9471 c 177.9195,1.9759 238.92162,110.2924 283.17972,180.2483"
        id="path86714" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker99558)"
-       d="m 770.3766,1905.7963 c 946.0497,-6.9244 876.2067,-796.1919 1133.268,-792.1581"
+       d="m 770.3766,2130.7963 c 946.0497,-6.9244 876.2067,-796.1919 1133.268,-792.1581"
        id="path99554" />
     <a
        id="a101398"
        transform="translate(0,-183.75)">
       <path
          style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker102408)"
-         d="m 1903.725,1280.5342 c -253.3517,-32.1583 -373.58,-79.3894 -467.6641,-279.3896 C 1243.6063,592.03225 994.40431,303.09954 718.16379,297.43851"
+         d="M 1903.725,1505.5342 C 1650.3733,1473.3759 1530.145,1201.1448 1436.0609,1001.1446 1243.6063,592.03225 994.40431,303.09954 718.16379,297.43851"
          id="path101396" />
     </a>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="440.48242"
-       y="3895.7617"
+       x="455.48242"
+       y="3865.7617"
        id="text104800"><tspan
          id="tspan104798"
-         x="440.48242"
-         y="3895.7617"
+         x="455.48242"
+         y="3865.7617"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker2023)"
@@ -6799,11 +6532,11 @@
          id="tspan2033">Gothic 1 only</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker2041)"
-       d="m 814.83827,3200.272 c 106.02461,-1.3128 99.35137,355.7163 255.79033,354.2386"
+       d="m 814.83827,3260.272 c 106.02461,-1.3128 99.35137,295.7163 255.79033,294.2386"
        id="path2037" />
     <g
        id="g2049"
-       transform="translate(-0.135,-1656.2294)">
+       transform="translate(-0.135,-1793.6079)">
       <rect
          style="fill:#daeafb;fill-opacity:1;stroke:#000000;stroke-width:0.76054448;stroke-opacity:1"
          id="rect2043"
@@ -6831,7 +6564,7 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">Print shooting statistics</tspan></text>
     </g>
     <g
-       transform="translate(-0.13504748,-1504.5156)"
+       transform="translate(-0.13504748,-1643.8743)"
        id="g2057">
       <rect
          y="668.84235"
@@ -6861,11 +6594,11 @@
     </g>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:8, 4;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker2063)"
-       d="M 834.23401,-626.76122 C 1279.4792,-629.41287 1265.8458,-870.5744 1346.9002,-875.4758"
+       d="m 821.25626,-731.67765 c 593.02904,-0.58234 437.29754,-279.40805 525.64394,-286.29815"
        id="path2059" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:8, 4;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker2069)"
-       d="M 834.23401,-622.00823 C 1184.606,-611.17416 1264.7768,-801.84062 1346.702,-803.40796"
+       d="m 821.25626,-727.93152 c 542.88124,0.73762 443.52054,-216.40909 525.44574,-217.97643"
        id="path2065" />
     <text
        id="text4942"
@@ -6906,9 +6639,9 @@
          style="font-size:12.5px;stroke-width:0.93749994"
          y="4735.2095"
          x="2586.7891"
-         id="tspan8601">GFA, 2017-09-24</tspan></text>
+         id="tspan8601">GFA, 2017-10-29</tspan></text>
     <g
-       transform="translate(0,241.87499)"
+       transform="translate(0,466.87499)"
        id="g4116">
       <rect
          y="1783.4108"
@@ -6929,7 +6662,7 @@
            style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';stroke-width:0.93749994">May be called from outside</tspan></text>
     </g>
     <g
-       transform="translate(0,333.75)"
+       transform="translate(0,558.75)"
        id="g4124">
       <rect
          style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.93749994;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:normal"
@@ -6950,7 +6683,7 @@
            id="tspan4120">May be called from outside</tspan></text>
     </g>
     <g
-       transform="translate(0,-601.87499)"
+       transform="translate(0,-376.87499)"
        id="g4216">
       <rect
          style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.93749994;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:normal"
@@ -6972,7 +6705,7 @@
     </g>
     <g
        id="g4224"
-       transform="translate(0,-539.99999)">
+       transform="translate(0,-314.99999)">
       <rect
          y="1783.4108"
          x="2406.248"
@@ -6997,20 +6730,20 @@
        width="338.57422"
        height="118.42017"
        x="57.299393"
-       y="2055.1611" />
+       y="2270.7861" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="64.10141"
-       y="2075.2266"
+       y="2290.8516"
        id="text6201"><tspan
          id="tspan6199"
          x="64.10141"
-         y="2075.2266"
+         y="2290.8516"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">oCSpell::Setup()</tspan></text>
     <g
        id="g6215"
-       transform="translate(-2.6282685,-32.978404)">
+       transform="translate(-2.6282685,182.64659)">
       <text
          id="text6207"
          y="2167.9609"
@@ -7046,31 +6779,31 @@
        width="317.33963"
        height="60.652641"
        x="68.129318"
-       y="2100.0205" />
+       y="2315.6455" />
     <text
        id="text6221"
-       y="2117.3818"
+       y="2333.0068"
        x="73.777069"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          id="tspan6219"
          style="font-size:15px;line-height:1.25"
-         y="2117.3818"
+         y="2333.0068"
          x="73.777069">initFallbackNone</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="442.02597"
-       y="2129.4756"
+       y="2345.1006"
        id="text6225"><tspan
          id="tspan6223"
          x="442.02597"
-         y="2129.4756"
+         y="2345.1006"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <path
        id="path6227"
-       d="m 385.20615,2134.4873 139.78699,-0.1768"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker10567)" />
+       d="m 385.20615,2350.1123 139.78699,-0.1768"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker14937)" />
     <g
        id="g13497"
        transform="translate(505.03247,-2123.9193)">
@@ -7250,24 +6983,24 @@
          id="tspan19003">Initialization</tspan></text>
     <text
        id="text19023"
-       y="4513.9248"
+       y="4551.4248"
        x="1598.4104"
        style="font-style:normal;font-weight:normal;font-size:37.5px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#fffb7c;fill-opacity:1;stroke:none;stroke-width:0.9375"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:88.375px;line-height:1.10000002;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';letter-spacing:9.375px;fill:#fffb7c;fill-opacity:1;stroke-width:0.9375"
-         y="4513.9248"
+         y="4551.4248"
          x="1598.4104"
          id="tspan19021">Critical</tspan><tspan
          id="tspan19027"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:88.375px;line-height:1.10000002;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';letter-spacing:9.375px;fill:#fffb7c;fill-opacity:1;stroke-width:0.9375"
-         y="4611.1372"
+         y="4648.6372"
          x="1598.4104">Hits</tspan></text>
     <path
        id="path19031"
        d="m 2505.349,-1150.6201 v 131.8851 h -54.8973 l 87.7278,136.7486 78.585,-136.7486 h -53.6967 v -131.8854 z"
        style="fill:#dedede;fill-opacity:1;stroke:none;stroke-width:0.9375px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
     <g
-       transform="translate(-0.135,-1579.3544)"
+       transform="translate(-0.135,-1717.8036)"
        id="g2209">
       <rect
          y="668.85327"
@@ -7297,11 +7030,11 @@
     </g>
     <path
        id="path2211"
-       d="m 834.19994,-636.26721 c 598.67736,-24.3133 372.30036,-389.70699 512.78936,-392.80989"
+       d="m 821.25626,-739.16991 c 679.28544,0 385.24404,-429.30429 525.73304,-432.40719"
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:8, 4;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker2215)" />
     <g
        id="g2218"
-       transform="translate(-271.265,-1038.4611)">
+       transform="translate(-271.265,-959.7111)">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.82231742;stroke-opacity:1"
          id="rect2208"
@@ -7330,10 +7063,10 @@
     </g>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker2224)"
-       d="m 999.90083,-345.69 c 37.82517,-3.0802 17.94097,7.23491 75.87867,6.77311"
+       d="m 999.96665,-342.55618 c 47.25925,-3.84845 23.17005,74.88929 75.81285,74.88929"
        id="path2220" />
     <g
-       transform="translate(-271.26499,-961.61414)"
+       transform="translate(-271.26499,-880.98914)"
        id="g2234">
       <rect
          y="668.89209"
@@ -7359,11 +7092,11 @@
     </g>
     <path
        id="path2236"
-       d="m 1000.1352,-340.3867 c 42.2783,0.90417 17.7468,72.00618 75.6845,71.54438"
+       d="m 1000.1352,-337.1276 c 42.2783,0.90417 17.7468,94.99708 75.6845,94.53528"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker2240)" />
     <g
        id="g2250"
-       transform="translate(-271.26499,-897.77854)">
+       transform="translate(-271.26499,-817.15354)">
       <rect
          style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:0.83820897;stroke-opacity:1"
          id="rect2242"
@@ -7388,22 +7121,22 @@
     </g>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker2256)"
-       d="m 1000.1352,-332.8867 c 44.3877,-2.1427 17.9812,123.56868 75.9189,123.10688"
+       d="m 999.96665,-331.69903 c 44.38775,-2.1427 18.14975,148.63101 76.08745,148.16921"
        id="path2252" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker2262)"
-       d="M 897.04364,-120.26966 C 959.89488,612.74521 815.21493,1448.4853 1552.0886,2103.1363"
+       d="M 897.04364,-77.144662 C 959.89488,655.87021 815.21493,1673.4853 1552.0886,2328.1363"
        id="path2258" />
     <path
        id="path2264"
-       d="M 893.23226,1248.7563 C 1752.2812,1519.946 1635.0388,1007.775 1903.3891,1004.0925"
+       d="M 893.23226,1473.7563 C 1752.2812,1744.946 1635.0388,1232.775 1903.3891,1229.0925"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker2268)" />
     <path
        id="path2270"
-       d="m 893.1494,1264.5541 c 72.71749,15.5558 304.9875,568.9846 649.7253,843.366"
+       d="m 893.1494,1489.5541 c 72.71749,15.5558 304.9875,568.9846 649.7253,843.366"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker2274)" />
     <g
-       transform="translate(593.77346,653.28948)"
+       transform="translate(593.77346,878.28948)"
        id="g2284">
       <rect
          y="668.82343"
@@ -7429,10 +7162,10 @@
     </g>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:0.9375;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:11.24999971, 11.24999971;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#marker2298)"
-       d="m 2129.9302,1346.9587 275.2977,0.5"
+       d="m 2129.9302,1571.9587 275.2977,0.5"
        id="path2286" />
     <g
-       transform="translate(0,-457.49999)"
+       transform="translate(0,-232.49999)"
        id="g2294">
       <rect
          style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.93749994;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:normal"
@@ -7454,10 +7187,10 @@
     </g>
     <path
        id="path2300"
-       d="m 1905.227,1119.9363 c -36.1558,4.231 -31.247,193.2783 35.8175,226.4995"
+       d="m 1905.227,1344.9363 c -36.1558,4.231 -31.247,193.2783 35.8175,226.4995"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker2304)" />
     <rect
-       y="2400.1611"
+       y="2608.2861"
        x="57.299393"
        height="118.42017"
        width="338.57422"
@@ -7465,16 +7198,16 @@
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <text
        id="text2310"
-       y="2420.2266"
+       y="2628.3516"
        x="64.10141"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
-         y="2420.2266"
+         y="2628.3516"
          x="64.10141"
          id="tspan2308">oCNpc::Interrupt()</tspan></text>
     <g
-       transform="translate(-2.6282685,312.02159)"
+       transform="translate(-2.6282685,520.14659)"
        id="g2324">
       <text
          xml:space="preserve"
@@ -7506,7 +7239,7 @@
            id="tspan2320">0x735C45</tspan></text>
     </g>
     <rect
-       y="2445.0205"
+       y="2653.1455"
        x="68.129318"
        height="60.652641"
        width="317.33963"
@@ -7516,29 +7249,29 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="73.777069"
-       y="2462.3818"
+       y="2670.5068"
        id="text2330"><tspan
          x="73.777069"
-         y="2462.3818"
+         y="2670.5068"
          style="font-size:15px;line-height:1.25"
          id="tspan2328">stopAnis</tspan></text>
     <text
        id="text2334"
-       y="2474.4756"
+       y="2682.6006"
        x="442.02597"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="2474.4756"
+         y="2682.6006"
          x="442.02597"
          id="tspan2332">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker8113)"
-       d="m 385.20615,2479.4873 139.78699,-0.1768"
+       d="m 385.20615,2687.6123 139.78699,-0.1768"
        id="path2336" />
     <g
        id="g2346"
-       transform="translate(147.85233,2399.5393)">
+       transform="translate(147.85233,2607.6643)">
       <rect
          y="54.541069"
          x="378.78598"
@@ -7562,7 +7295,7 @@
            x="388.16058">Prevent damage from stopping animations</tspan></text>
     </g>
     <g
-       transform="translate(-2.6282685,-175.4784)"
+       transform="translate(-2.6282685,49.521592)"
        id="g10341">
       <text
          xml:space="preserve"
@@ -7594,7 +7327,7 @@
            id="tspan10337">0x4733D9</tspan></text>
     </g>
     <rect
-       y="1957.5205"
+       y="2182.5205"
        x="68.129318"
        height="60.652641"
        width="317.33963"
@@ -7604,28 +7337,28 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="73.777069"
-       y="1974.8818"
+       y="2199.8818"
        id="text10347"><tspan
          x="73.777069"
-         y="1974.8818"
+         y="2199.8818"
          style="font-size:15px;line-height:1.25"
          id="tspan10345">rtn</tspan></text>
     <text
        id="text11447"
-       y="1996.3506"
+       y="2221.3506"
        x="442.02597"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="1996.3506"
+         y="2221.3506"
          x="442.02597"
          id="tspan11445">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker10567)"
-       d="m 385.20615,2001.3623 139.78699,-0.1768"
+       d="m 385.20615,2226.3623 139.78699,-0.1768"
        id="path11449" />
     <g
-       transform="translate(147.85233,1928.9143)"
+       transform="translate(147.85233,2153.9143)"
        id="g11459">
       <rect
          style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -7650,7 +7383,7 @@
            id="tspan11455">Restrict movement while in spell mode</tspan></text>
     </g>
     <g
-       transform="translate(-274.28423,1364.0472)"
+       transform="translate(-274.28423,1589.0472)"
        id="g11469">
       <rect
          y="668.86206"
@@ -7676,11 +7409,11 @@
     </g>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker13167)"
-       d="m 790.31276,2015.7553 c 93.72363,0 113.887,28.1279 282.35084,25.0125"
+       d="m 790.31276,2240.7553 c 93.72363,0 113.887,28.1279 282.35084,25.0125"
        id="path13163" />
     <g
        id="g14467"
-       transform="translate(-822.62967,326.5447)">
+       transform="translate(-822.62967,551.5447)">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect14459"
@@ -7704,7 +7437,7 @@
            id="tspan14463">Fix Gothic bug with incorrect body states</tspan></text>
     </g>
     <rect
-       y="884.53632"
+       y="1109.5363"
        x="57.299393"
        height="118.42017"
        width="338.57422"
@@ -7712,16 +7445,16 @@
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <text
        id="text14473"
-       y="904.60132"
+       y="1129.6013"
        x="64.10141"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
-         y="904.60132"
+         y="1129.6013"
          x="64.10141"
          id="tspan14471">oCAniCtrl_Human::SearchStandAni()</tspan></text>
     <g
-       transform="translate(-2.6282685,-1203.6034)"
+       transform="translate(-2.6282685,-978.6034)"
        id="g14489">
       <text
          xml:space="preserve"
@@ -7757,7 +7490,7 @@
            id="tspan14485"> </tspan></text>
     </g>
     <rect
-       y="929.39563"
+       y="1154.3956"
        x="68.129318"
        height="60.652641"
        width="317.33963"
@@ -7767,25 +7500,25 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="73.777069"
-       y="946.75708"
+       y="1171.7571"
        id="text14495"><tspan
          x="73.777069"
-         y="946.75708"
+         y="1171.7571"
          style="font-size:15px;line-height:1.25"
          id="tspan14493">walkmode</tspan></text>
     <text
        id="text14499"
-       y="977.60083"
+       y="1202.6008"
        x="442.02597"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="977.60083"
+         y="1202.6008"
          x="442.02597"
          id="tspan14497">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker15603)"
-       d="m 385.20615,963.8623 c 46.17964,0.87064 82.0077,48.2158 139.78699,48.2158"
+       d="m 385.20615,1188.8623 c 46.17964,0.8706 82.0077,48.2158 139.78699,48.2158"
        id="path14501" />
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -7793,20 +7526,20 @@
        width="338.57422"
        height="118.42017"
        x="57.299393"
-       y="1028.9113" />
+       y="1253.9113" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="64.10141"
-       y="1048.9763"
+       y="1273.9763"
        id="text14517"><tspan
          id="tspan14515"
          x="64.10141"
-         y="1048.9763"
+         y="1273.9763"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">oCNpc::SetWeaponMode2()</tspan></text>
     <g
        id="g14533"
-       transform="translate(-2.6282685,-1059.2284)">
+       transform="translate(-2.6282685,-834.2284)">
       <text
          id="text14523"
          y="2167.9609"
@@ -7846,30 +7579,30 @@
        width="317.33963"
        height="60.652641"
        x="68.129318"
-       y="1073.7706" />
+       y="1298.7706" />
     <text
        id="text14539"
-       y="1091.1321"
+       y="1316.1321"
        x="73.777069"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          id="tspan14537"
          style="font-size:15px;line-height:1.25"
-         y="1091.1321"
+         y="1316.1321"
          x="73.777069">walkmode</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="442.02597"
-       y="1086.3508"
+       y="1311.3508"
        id="text14543"><tspan
          id="tspan14541"
          x="442.02597"
-         y="1086.3508"
+         y="1311.3508"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <path
        id="path14545"
-       d="m 385.20615,1108.2373 c 33.07682,0 73.37691,-75.8166 139.78699,-75.0859"
+       d="m 385.20615,1333.2373 c 33.07682,0 73.37691,-75.8166 139.78699,-75.0859"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker14549)" />
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -7877,20 +7610,20 @@
        width="338.57422"
        height="187.37921"
        x="57.299393"
-       y="2194.1387" />
+       y="2406.0137" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="64.10141"
-       y="2213.9766"
+       y="2425.8516"
        id="text17427"><tspan
          id="tspan17425"
          x="64.10141"
-         y="2213.9766"
+         y="2425.8516"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">oCNpc::EV_Strafe()</tspan></text>
     <g
        id="g17441"
-       transform="translate(-2.6282685,102.02159)">
+       transform="translate(-2.6282685,313.89659)">
       <text
          id="text17433"
          y="2167.9609"
@@ -7926,33 +7659,33 @@
        width="317.33963"
        height="60.652641"
        x="68.129318"
-       y="2235.0205" />
+       y="2446.8955" />
     <text
        id="text17447"
-       y="2252.3818"
+       y="2464.2568"
        x="73.777069"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          id="tspan17445"
          style="font-size:15px;line-height:1.25"
-         y="2252.3818"
+         y="2464.2568"
          x="73.777069">commonOffset</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="442.02597"
-       y="2264.4756"
+       y="2476.3506"
        id="text17451"><tspan
          id="tspan17449"
          x="442.02597"
-         y="2264.4756"
+         y="2476.3506"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <path
        id="path17453"
-       d="m 385.20615,2269.4873 139.78699,-0.1768"
+       d="m 385.20615,2481.3623 139.78699,-0.1768"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker8113)" />
     <g
-       transform="translate(147.85233,2189.5393)"
+       transform="translate(147.85233,2401.4143)"
        id="g17463">
       <rect
          style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -7978,11 +7711,11 @@
     </g>
     <path
        id="path17471"
-       d="M 846.41808,2281.0402 C 1448.888,2276.3527 1485.8337,2141.3243 1542.767,2147.1699"
+       d="M 846.41808,2493.8527 C 1448.888,2489.1652 1485.8337,2366.3243 1542.767,2372.1699"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker17475)" />
     <g
        id="g19517"
-       transform="translate(-2.6282685,-775.4784)">
+       transform="translate(-2.6282685,-550.4784)">
       <text
          id="text19509"
          y="2167.9609"
@@ -8018,19 +7751,19 @@
        width="317.33963"
        height="60.652641"
        x="68.129318"
-       y="1357.5205" />
+       y="1582.5205" />
     <text
        id="text19523"
-       y="1374.8818"
+       y="1599.8818"
        x="73.777069"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          id="tspan19521"
          style="font-size:15px;line-height:1.25"
-         y="1374.8818"
+         y="1599.8818"
          x="73.777069">player</tspan></text>
     <g
-       transform="translate(-64.284232,1452.1722)"
+       transform="translate(-64.284232,1677.1722)"
        id="g19659">
       <rect
          y="668.86206"
@@ -8056,26 +7789,26 @@
     </g>
     <path
        id="path21545"
-       d="m 905.89016,-120.20103 c 38.37645,368.99823 18.35511,1018.03455 149.52844,1371.85583 139.368,375.9252 294.1659,496.7109 302.0079,867.2651"
+       d="M 905.89016,-77.076032 C 944.26661,291.9222 905.49527,970.95852 1036.6686,1324.7798 c 139.368,375.9252 312.9159,648.5859 320.7579,1019.1401"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker21549)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker24315)"
-       d="m 846.80641,2261.8686 c 207.64379,-5.2561 425.34289,-5.5226 478.74569,-89.3862"
+       d="m 846.80641,2474.6811 c 207.64379,-5.2561 425.34289,6.6649 478.74569,-77.1987"
        id="path24311" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker28671)"
-       d="m 770.13045,1930.7492 c 156.0681,3.9842 322.50055,5.8719 345.37915,100.0937"
+       d="m 770.13045,2155.7492 c 156.0681,3.9842 322.50055,5.8719 345.37915,100.0937"
        id="path28667" />
     <path
        id="path36155"
-       d="m 1297.587,2170.7084 c -15.7578,15.9571 -30.741,15.3689 -50.2586,1.1111"
+       d="m 1297.587,2395.7084 c -15.7578,15.9571 -30.741,15.3689 -50.2586,1.1111"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker36159)" />
     <path
        id="path40457"
-       d="m 385.20615,1376.9873 139.78699,-0.1768"
+       d="m 385.20615,1601.9873 139.78699,-0.1768"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker40461)" />
     <g
-       transform="translate(-822.62967,902.1697)"
+       transform="translate(-822.62967,1127.1697)"
        id="g43667">
       <rect
          y="668.91205"
@@ -8105,20 +7838,20 @@
        width="338.57422"
        height="118.42017"
        x="57.299393"
-       y="1460.1613" />
+       y="1685.1613" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="64.10141"
-       y="1480.2263"
+       y="1705.2263"
        id="text43673"><tspan
          id="tspan43671"
          x="64.10141"
-         y="1480.2263"
+         y="1705.2263"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">oCAIHuman::PC_CheckSpecialStates()</tspan></text>
     <g
        id="g43689"
-       transform="translate(-2.6282685,-627.9784)">
+       transform="translate(-2.6282685,-402.9784)">
       <text
          id="text43679"
          y="2167.9609"
@@ -8158,33 +7891,33 @@
        width="317.33963"
        height="60.652641"
        x="68.129318"
-       y="1505.0206" />
+       y="1730.0206" />
     <text
        id="text43695"
-       y="1522.3821"
+       y="1747.3821"
        x="73.777069"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          id="tspan43693"
          style="font-size:15px;line-height:1.25"
-         y="1522.3821"
+         y="1747.3821"
          x="73.777069">lie</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="442.02597"
-       y="1553.2258"
+       y="1778.2258"
        id="text43699"><tspan
          id="tspan43697"
          x="442.02597"
-         y="1553.2258"
+         y="1778.2258"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <path
        id="path43701"
-       d="m 385.20615,1539.4873 c 46.17964,0.8706 82.0077,48.2158 139.78699,48.2158"
+       d="m 385.20615,1764.4873 c 46.17964,0.8706 82.0077,48.2158 139.78699,48.2158"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker15603)" />
     <rect
-       y="1604.5363"
+       y="1829.5363"
        x="57.299393"
        height="118.42017"
        width="338.57422"
@@ -8192,16 +7925,16 @@
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <text
        id="text43707"
-       y="1624.6013"
+       y="1849.6013"
        x="64.10141"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
-         y="1624.6013"
+         y="1849.6013"
          x="64.10141"
          id="tspan43705">zCAIPlayer::IsSliding()</tspan></text>
     <g
-       transform="translate(-2.6282685,-483.6034)"
+       transform="translate(-2.6282685,-258.6034)"
        id="g43723">
       <text
          xml:space="preserve"
@@ -8237,7 +7970,7 @@
            id="tspan43719"> </tspan></text>
     </g>
     <rect
-       y="1649.3956"
+       y="1874.3956"
        x="68.129318"
        height="60.652641"
        width="317.33963"
@@ -8247,41 +7980,41 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="73.777069"
-       y="1666.7571"
+       y="1891.7571"
        id="text43729"><tspan
          x="73.777069"
-         y="1666.7571"
+         y="1891.7571"
          style="font-size:15px;line-height:1.25"
          id="tspan43727">true</tspan></text>
     <text
        id="text43733"
-       y="1661.9758"
+       y="1886.9758"
        x="443.90097"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="1661.9758"
+         y="1886.9758"
          x="443.90097"
          id="tspan43731">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker43739)"
-       d="m 385.20615,1683.8623 c 33.07682,0 73.37691,-75.8166 139.78699,-75.0859"
+       d="m 385.20615,1908.8623 c 33.07682,0 73.37691,-75.8166 139.78699,-75.0859"
        id="path43735" />
     <path
        id="path44935"
-       d="m 810.42628,1591.4327 c 978.82702,12.6019 805.00612,-519.6095 1092.77792,-564.1761"
+       d="m 810.42628,1816.4327 c 978.82702,12.6019 805.00612,-519.6095 1092.77792,-564.1761"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker44939)" />
     <path
        id="path46453"
-       d="m 810.91845,1600.7815 c 323.43845,-2.684 522.50255,419.0262 731.69615,527.8616"
+       d="m 810.91845,1825.7815 c 323.43845,-2.684 522.50255,419.0262 731.69615,527.8616"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker46457)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker47861)"
-       d="m 810.91845,1610.1565 c 214.72075,9.2484 519.30175,302.2594 536.25065,509.2058"
+       d="m 810.91845,1835.1565 c 214.72075,9.2484 519.30175,302.2594 536.25065,509.2058"
        id="path47857" />
     <g
        id="g49569"
-       transform="translate(-710.12967,1005.2947)">
+       transform="translate(-710.12967,1230.2947)">
       <rect
          style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect49561"
@@ -8305,7 +8038,7 @@
            id="tspan49565">Start movement on key presses</tspan></text>
     </g>
     <g
-       transform="translate(-710.12967,1080.2947)"
+       transform="translate(-710.12967,1305.2947)"
        id="g49579">
       <rect
          y="668.91205"
@@ -8331,54 +8064,54 @@
     </g>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker49591)"
-       d="m 757.21511,1725.0186 v 22.4431"
+       d="m 757.21511,1950.0186 v 22.4431"
        id="path49587" />
     <path
        id="path50979"
-       d="m 638.84845,1795.2574 c -39.8177,-0.474 -6.99044,53.6004 4.65705,6.6033"
+       d="m 638.84845,2020.2574 c -39.8177,-0.474 -6.99044,53.6004 4.65705,6.6033"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker50983)" />
     <path
        id="path54807"
-       d="m 858.12638,1709.9828 c 223.68522,3.9842 270.29612,159.1418 271.96152,320.9807"
+       d="m 858.12638,1934.9828 c 223.68522,3.9842 270.29612,159.1418 271.96152,320.9807"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker54811)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker56329)"
-       d="m 563.49017,1622.0567 c -1.54184,85.6224 3.51318,141.2145 73.47809,145.2354"
+       d="m 563.49017,1847.0567 c -1.54184,85.6224 3.51318,141.2145 73.47809,145.2354"
        id="path56325" />
     <path
        id="path58077"
-       d="m 793.25166,280.00739 c 57.65605,-0.3121 74.85043,30.9861 83.2064,262.59208 26.6038,737.38903 81.0119,1083.99433 -17.08631,1216.42033"
+       d="m 793.25166,280.00739 c 57.65605,-0.3121 74.85043,30.9861 83.2064,262.59208 26.6038,737.38903 81.0119,1308.99433 -17.08631,1441.42033"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker58081)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker60889)"
-       d="m 762.9202,239.81838 c 94.21855,8.1254 93.92308,116.93854 101.81911,300.90609 31.62323,736.78113 86.6369,998.68193 -11.46131,1131.10793"
+       d="m 762.9202,239.81838 c 94.21855,8.1254 93.92308,116.93854 101.81911,300.90609 31.62323,736.78113 86.6369,1223.68193 -11.46131,1356.10793"
        id="path60885" />
     <path
        id="path62253"
-       d="m 790.54499,2006.0257 c 150.28939,-2.3323 159.079,-299.9661 69.6218,-309.7997"
+       d="m 790.54499,2231.0257 c 150.28939,-2.3323 159.079,-299.9661 69.6218,-309.7997"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker62257)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker66853)"
-       d="m 790.41514,1995.6127 c 40.34919,2.5827 33.1841,-135.8238 30.44565,-193.9386"
+       d="m 790.41514,2220.6127 c 40.34919,2.5827 33.1841,-135.8238 30.44565,-193.9386"
        id="path66849" />
     <path
        id="path68577"
-       d="m 770.22558,1872.5258 c 34.72419,0 37.90491,-35.2369 35.63521,-70.8517"
+       d="m 770.22558,2097.5258 c 34.72419,0 37.90491,-35.2369 35.63521,-70.8517"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker68581)" />
     <path
        id="path72237"
-       d="m 762.9202,226.69338 c 94.21855,8.1254 116.30964,116.92363 123.85036,300.90609 30.21698,737.24983 83.59692,1119.34883 -27.62629,1244.27483"
+       d="m 762.9202,226.69338 c 94.21855,8.1254 116.30964,116.92363 123.85036,300.90609 30.21698,737.24983 83.59692,1344.34883 -27.62629,1469.27483"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker72241)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker73585)"
-       d="m 875.30744,-120.41774 c 2.73661,110.213941 10.95365,463.09725 18.49437,647.07971 30.21698,737.24983 87.34692,1140.44253 -34.65754,1256.46233"
+       d="m 875.30744,-77.292742 c 2.73661,110.213941 10.95365,419.972252 18.49437,603.954712 30.21698,737.24983 87.34692,1365.44253 -34.65754,1481.46233"
        id="path73581" />
     <path
        id="path2468"
-       d="m 950.0463,-157.97988 c 64.3252,2.4198 59.7035,-40.50711 125.6413,-38.96891"
+       d="m 950.0463,-114.85488 c 64.3252,2.4198 59.7035,-3.00711 125.6413,-1.46891"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker2472)" />
     <g
-       transform="translate(-2.6282685,-1421.1034)"
+       transform="translate(-2.6282685,-1184.8534)"
        id="g2486">
       <text
          xml:space="preserve"
@@ -8414,7 +8147,7 @@
            id="tspan2482"> </tspan></text>
     </g>
     <rect
-       y="711.89563"
+       y="948.14563"
        x="68.129318"
        height="60.652641"
        width="317.33963"
@@ -8424,68 +8157,39 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="73.777069"
-       y="729.25708"
+       y="965.50708"
        id="text2492"><tspan
          x="73.777069"
-         y="729.25708"
+         y="965.50708"
          style="font-size:15px;line-height:1.25"
          id="tspan2490">stumbleAniName</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker2498)"
-       d="m 385.20615,739.93779 c 56.10159,0.5998 88.97901,30.38999 139.78699,30.31718"
+       d="m 385.20615,976.18779 c 56.10159,0.5998 88.97901,30.39001 139.78699,30.31721"
        id="path2494" />
     <text
        id="text2502"
-       y="746.97583"
+       y="983.22583"
        x="442.02597"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="746.97583"
+         y="983.22583"
          x="442.02597"
          id="tspan2500">Hook</tspan></text>
     <text
        id="text2506"
-       y="729.47607"
+       y="965.72607"
        x="405.02597"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="729.47607"
+         y="965.72607"
          x="405.02597"
          id="tspan2504">Gothic 1 only</tspan></text>
-    <g
-       transform="translate(-419.25776,-1617.1544)"
-       id="g2516">
-      <rect
-         y="668.91504"
-         x="1349.3518"
-         height="48.603241"
-         width="293.41925"
-         id="rect2508"
-         style="fill:#000500;fill-opacity:0;stroke:#000000;stroke-width:0.88414103;stroke-opacity:1" />
-      <text
-         id="text2514"
-         y="687.07526"
-         x="1358.6418"
-         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         xml:space="preserve"><tspan
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
-           y="687.07526"
-           x="1358.6418"
-           id="tspan2510">GFA_InitFixOpenInventory()</tspan><tspan
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
-           y="703.61334"
-           x="1358.6418"
-           id="tspan2512">Hook for open inventory fix</tspan></text>
-    </g>
-    <path
-       id="path2518"
-       d="m 820.85777,-720.19439 c 102.1157,-1.4589 46.86657,-200.59271 106.56542,-200.12396"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker2522)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker2528)"
-       d="m 817.0258,769.97276 c 107.01261,-33.1389 329.9583,1099.15184 331.6237,1260.99074"
+       d="m 817.0258,1006.9052 c 107.01261,-33.13891 329.9583,1087.2194 331.6237,1249.0583"
        id="path2524" />
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -8493,20 +8197,20 @@
        width="338.57419"
        height="201.94714"
        x="57.299393"
-       y="2542.6611" />
+       y="2902.6611" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="64.10141"
-       y="2562.7266"
+       y="2922.7266"
        id="text2534"><tspan
          id="tspan2532"
          x="64.10141"
-         y="2562.7266"
+         y="2922.7266"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">oCGame::HandleEvent()</tspan></text>
     <g
        id="g2548"
-       transform="translate(-2.6282685,537.02159)">
+       transform="translate(-2.6282685,897.02159)">
       <text
          id="text2540"
          y="2167.9609"
@@ -8542,33 +8246,33 @@
        width="317.33963"
        height="60.652641"
        x="68.129318"
-       y="2670.0205" />
+       y="3030.0205" />
     <text
        id="text2554"
-       y="2687.3818"
+       y="3047.3818"
        x="73.777069"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          id="tspan2552"
          style="font-size:15px;line-height:1.25"
-         y="2687.3818"
+         y="3047.3818"
          x="73.777069">openInvCheck</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="442.02597"
-       y="2699.4756"
+       y="3059.4756"
        id="text2558"><tspan
          id="tspan2556"
          x="442.02597"
-         y="2699.4756"
+         y="3059.4756"
          style="font-size:15px;line-height:1.25">Hook</tspan></text>
     <path
        id="path2560"
-       d="m 385.20615,2704.4873 139.78699,-0.1768"
+       d="m 385.20615,3064.4873 139.78699,-0.1768"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker8113)" />
     <g
-       transform="translate(147.85233,2624.5393)"
+       transform="translate(147.85233,2984.5393)"
        id="g2570">
       <rect
          style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -8594,18 +8298,18 @@
     </g>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:8, 4;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker8698)"
-       d="m 834.19994,-641.0202 c 623.98986,-15.8758 356.36286,-454.329 512.78936,-465.8694"
+       d="m 821.25626,-742.91605 c 695.28404,0 355.24404,-505.24565 525.73304,-506.47355"
        id="path8694" />
     <path
        id="path9834"
-       d="m 834.19994,-645.77319 c 623.05236,-4.6258 348.86286,-518.01351 512.78936,-535.17891"
+       d="m 821.25626,-746.66218 c 696.17784,0 336.49404,-551.18702 525.73304,-576.78992"
        style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:8, 4;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker9838)" />
     <path
        id="path3546"
-       d="m 769.93628,1946.3325 c 177.9195,1.9759 197.67162,129.157 210.99222,172.8629"
+       d="m 769.93628,2171.3325 c 177.9195,1.9759 197.67162,129.157 210.99222,172.8629"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker3550)" />
     <g
-       transform="translate(-2.6282685,460.14659)"
+       transform="translate(-2.6282685,820.14659)"
        id="g6396">
       <text
          xml:space="preserve"
@@ -8637,7 +8341,7 @@
            id="tspan6392">0x6FC5C3</tspan></text>
     </g>
     <rect
-       y="2593.1455"
+       y="2953.1455"
        x="68.129318"
        height="60.652641"
        width="317.33963"
@@ -8647,29 +8351,29 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="73.777069"
-       y="2610.5068"
+       y="2970.5068"
        id="text6402"><tspan
          x="73.777069"
-         y="2610.5068"
+         y="2970.5068"
          style="font-size:15px;line-height:1.25"
          id="tspan6400">openInvCheck</tspan></text>
     <text
        id="text6406"
-       y="2622.6006"
+       y="2982.6006"
        x="442.02597"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="2622.6006"
+         y="2982.6006"
          x="442.02597"
          id="tspan6404">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker8113)"
-       d="m 385.20615,2627.6123 139.78699,-0.1768"
+       d="m 385.20615,2987.6123 139.78699,-0.1768"
        id="path6408" />
     <g
        id="g6418"
-       transform="translate(147.85233,2547.6643)">
+       transform="translate(147.85233,2907.6643)">
       <rect
          y="54.541069"
          x="378.78598"
@@ -8698,16 +8402,16 @@
     </g>
     <text
        id="text6422"
-       y="2645.177"
+       y="3005.177"
        x="405.02597"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="2645.177"
+         y="3005.177"
          x="405.02597"
          id="tspan6420">Gothic 2 only</tspan></text>
     <g
-       transform="translate(-2.6282685,177.02159)"
+       transform="translate(-2.6282685,388.89659)"
        id="g6454">
       <text
          xml:space="preserve"
@@ -8739,7 +8443,7 @@
            id="tspan6450">0x6842D9</tspan></text>
     </g>
     <rect
-       y="2310.0205"
+       y="2521.8955"
        x="68.129318"
        height="60.652641"
        width="317.33963"
@@ -8749,29 +8453,29 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="73.777069"
-       y="2327.3818"
+       y="2539.2568"
        id="text6460"><tspan
          x="73.777069"
-         y="2327.3818"
+         y="2539.2568"
          style="font-size:15px;line-height:1.25"
          id="tspan6458">g2ctrl</tspan></text>
     <text
        id="text6464"
-       y="2339.4756"
+       y="2551.3506"
        x="442.02597"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          style="font-size:15px;line-height:1.25"
-         y="2339.4756"
+         y="2551.3506"
          x="442.02597"
          id="tspan6462">Hook</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker8113)"
-       d="m 385.20615,2344.4873 139.78699,-0.1768"
+       d="m 385.20615,2556.3623 139.78699,-0.1768"
        id="path6466" />
     <g
        id="g6476"
-       transform="translate(147.85233,2264.5393)">
+       transform="translate(147.85233,2476.4143)">
       <rect
          y="54.541069"
          x="378.78598"
@@ -8790,27 +8494,27 @@
            y="72.785965"
            x="388.16058">GFA_SpellStrafeReticle()</tspan><tspan
            id="tspan9350"
-           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.49999946px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1;text-anchor:start;text-align:start;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal"
-           y="91.535965"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.49999905px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           y="89.324051"
            x="388.16058">Gothic 2 only</tspan><tspan
            id="tspan6472"
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
-           y="108.07405"
+           y="104.94905"
            x="388.16058">Update reticle during strafing</tspan></text>
     </g>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="405.02597"
-       y="2360.177"
+       y="2572.052"
        id="text6528"><tspan
          id="tspan6526"
          x="405.02597"
-         y="2360.177"
+         y="2572.052"
          style="font-size:15px;line-height:1.25">Gothic 2 only</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000012;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker6540)"
-       d="m 526.3874,2334.1836 c -27.57757,1.9652 -31.93945,-101.5754 -31.66575,-200.5673 0.46799,-169.2608 -7.13237,-196.7504 29.80188,-197.8051"
+       d="m 526.3874,2546.0586 c -27.57757,1.9652 -31.93945,-88.4504 -31.66575,-187.4423 0.46799,-169.2608 -7.13237,-196.7504 29.80188,-197.8051"
        id="path6536" />
     <rect
        style="fill:#3a4aa6;fill-opacity:0;stroke:#000000;stroke-width:1.00363207;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -9000,7 +8704,7 @@
        id="path10815" />
     <path
        id="path11201"
-       d="m 793.1428,294.19338 c 54.20247,14.52351 55.33145,94.306 62.69026,243.71859 36.31073,737.24983 86.16815,1001.49443 -11.93006,1133.92043"
+       d="m 793.1428,294.19338 c 54.20247,14.52351 55.33145,94.306 62.69026,243.71859 36.31073,737.24983 86.16815,1226.49443 -11.93006,1358.92043"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker11205)" />
     <g
        transform="translate(-822.61404,3706.8168)"
@@ -9129,7 +8833,7 @@
          id="tspan11827">Gothic 2 only</tspan></text>
     <g
        id="g3681"
-       transform="translate(1050.3383,1012.5922)">
+       transform="translate(1050.3383,1185.0922)">
       <rect
          y="54.644844"
          x="378.88977"
@@ -9154,11 +8858,486 @@
     </g>
     <path
        id="path3952"
-       d="m 1384.1098,1081.8456 c 16.0491,-0.056 32.7077,0.4687 43.8023,0.4687"
+       d="m 1384.1098,1318.0956 c 16.0491,-0.056 32.7077,0.4687 43.8023,0.4687"
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.9375;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker3956)" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5498)"
-       d="m 1428.0676,4585.4539 c 630.1238,-225.8495 607.8893,-3381.1506 272.9586,-3491.9744"
+       d="M 1428.0676,4576.836 C 2058.1914,4350.9865 2012.8557,1429.3033 1677.925,1318.4795"
        id="path5494" />
+    <g
+       id="g3704"
+       transform="translate(-0.1350002,-1416.4615)">
+      <rect
+         style="fill:#fffb7c;fill-opacity:1;stroke:#000000;stroke-width:0.7512728;stroke-opacity:1"
+         id="rect3692"
+         width="211.88908"
+         height="63.32016"
+         x="1349.2854"
+         y="668.84863" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="1358.6418"
+         y="687.07526"
+         id="text3702"><tspan
+           id="tspan3694"
+           x="1358.6418"
+           y="687.07526"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">GFA_DebugWeakspot()</tspan><tspan
+           x="1358.6418"
+           y="703.61334"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="tspan3696">ConsoleCommand</tspan><tspan
+           x="1358.6418"
+           y="719.23834"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="tspan3698">Enable weakspot visualization</tspan><tspan
+           x="1358.6418"
+           y="726.92096"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="tspan3700" /></text>
+    </g>
+    <path
+       id="path5014"
+       d="m 821.25626,-716.69312 c 182.79314,1.95907 257.45984,1.54915 525.42374,0.84207"
+       style="fill:none;fill-rule:evenodd;stroke:#787878;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:8, 4;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker5018)" />
+    <g
+       id="g9085"
+       transform="translate(-822.69055,22.850396)">
+      <rect
+         style="fill:#daeafb;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect9077"
+         width="293.06873"
+         height="51.045715"
+         x="1349.3289"
+         y="668.89209" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="1358.6418"
+         y="687.07526"
+         id="text9083"><tspan
+           id="tspan9079"
+           x="1358.6418"
+           y="687.07526"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">GFA_EnlargeHumanModelBBox()</tspan><tspan
+           x="1358.6418"
+           y="703.61334"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="tspan9081">Include head visual in model bounding box</tspan></text>
+    </g>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect9087"
+       width="338.57422"
+       height="118.42017"
+       x="57.299393"
+       y="635.78638" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="64.10141"
+       y="657.72662"
+       id="text9091"><tspan
+         id="tspan9089"
+         x="64.10141"
+         y="657.72662"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">zCModel::CalcModelBBox3DWorld()</tspan></text>
+    <g
+       id="g9107"
+       transform="translate(-2.6282685,-1452.3534)">
+      <text
+         id="text9097"
+         y="2167.9609"
+         x="75.989479"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           id="tspan9093"
+           style="font-size:15px;line-height:1.25"
+           y="2167.9609"
+           x="75.989479">G1</tspan><tspan
+           id="tspan9095"
+           style="font-size:15px;line-height:1.25"
+           y="2186.7109"
+           x="75.989479">G2</tspan></text>
+      <text
+         id="text9105"
+         y="2167.2578"
+         x="100.90789"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New'"
+           y="2167.2578"
+           x="100.90789"
+           id="tspan9099">0x55F9F4</tspan><tspan
+           id="tspan9101"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New'"
+           y="2186.0078"
+           x="100.90789">0x579298</tspan><tspan
+           id="tspan9103"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New'"
+           y="2204.7578"
+           x="100.90789"> </tspan></text>
+    </g>
+    <rect
+       style="fill:#3a4aa6;fill-opacity:0;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect9109"
+       width="317.33963"
+       height="60.652641"
+       x="68.129318"
+       y="682.52081" />
+    <text
+       id="text9113"
+       y="699.88208"
+       x="73.777069"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         id="tspan9111"
+         style="font-size:15px;line-height:1.25"
+         y="699.88208"
+         x="73.777069">rtn</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="442.02597"
+       y="711.97583"
+       id="text9117"><tspan
+         id="tspan9115"
+         x="442.02597"
+         y="711.97583"
+         style="font-size:15px;line-height:1.25">Hook</tspan></text>
+    <path
+       id="path9119"
+       d="m 385.20615,716.9873 139.78699,-0.1768"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker19105)" />
+    <g
+       id="g10405"
+       transform="translate(-214.67862,3547.185)">
+      <rect
+         style="fill:#fffb7c;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect10397"
+         width="346.37537"
+         height="50.967102"
+         x="1349.3682"
+         y="668.9314" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="1358.6418"
+         y="687.07526"
+         id="text10403"><tspan
+           id="tspan10399"
+           x="1358.6418"
+           y="687.07526"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">GFA_CH_DetectIntersectionWithNode()</tspan><tspan
+           x="1358.6418"
+           y="703.61334"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="tspan10401">Check which bone the projectile hit</tspan></text>
+    </g>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker10471)"
+       d="m 769.77635,4017.8117 c 226.03549,12.7511 216.46792,213.2536 363.07905,220.3871"
+       id="path10467" />
+    <g
+       transform="translate(1050.3383,1243.2172)"
+       id="g11957">
+      <rect
+         style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:0.92241812;stroke-opacity:1"
+         id="rect11949"
+         width="246.65588"
+         height="47.55191"
+         x="378.88977"
+         y="54.644844" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="388.16058"
+         y="72.785965"
+         id="text11955"><tspan
+           x="388.16058"
+           y="72.785965"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="tspan11951">GFA_AimRayHead()</tspan><tspan
+           x="388.16058"
+           y="89.324051"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="tspan11953">Check intersection with head model</tspan></text>
+    </g>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.9375;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker12005)"
+       d="m 1384.1098,1271.2206 c 16.0491,-0.056 32.7077,0.4687 43.8023,0.4687"
+       id="path12001" />
+    <path
+       id="path13141"
+       d="m 1428.0676,4595.3976 c 647.3595,-155.5808 608.055,-3212.0318 273.1243,-3322.8556"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker13145)" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect14893"
+       width="338.57422"
+       height="118.42017"
+       x="57.299393"
+       y="2741.4111" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="64.10141"
+       y="2761.4766"
+       id="text14897"><tspan
+         id="tspan14895"
+         x="64.10141"
+         y="2761.4766"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'">oCVisualFX__ProcessCollision()</tspan></text>
+    <g
+       id="g14911"
+       transform="translate(-2.6282685,653.27159)">
+      <text
+         id="text14903"
+         y="2167.9609"
+         x="75.989479"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           id="tspan14899"
+           style="font-size:15px;line-height:1.25"
+           y="2167.9609"
+           x="75.989479">G1</tspan><tspan
+           id="tspan14901"
+           style="font-size:15px;line-height:1.25"
+           y="2186.7109"
+           x="75.989479">G2</tspan></text>
+      <text
+         id="text14909"
+         y="2167.2578"
+         x="100.90789"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New'"
+           y="2167.2578"
+           x="100.90789"
+           id="tspan14905">-</tspan><tspan
+           id="tspan14907"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New'"
+           y="2186.0078"
+           x="100.90789">0x495B9A</tspan></text>
+    </g>
+    <rect
+       style="fill:#3a4aa6;fill-opacity:0;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect14913"
+       width="317.33963"
+       height="60.652641"
+       x="68.129318"
+       y="2786.2705" />
+    <text
+       id="text14917"
+       y="2803.6318"
+       x="73.777069"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         id="tspan14915"
+         style="font-size:15px;line-height:1.25"
+         y="2803.6318"
+         x="73.777069">checkTarget</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="442.02597"
+       y="2815.7256"
+       id="text14921"><tspan
+         id="tspan14919"
+         x="442.02597"
+         y="2815.7256"
+         style="font-size:15px;line-height:1.25">Hook</tspan></text>
+    <path
+       id="path14923"
+       d="m 385.20615,2820.7373 139.78699,-0.1768"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker8113)" />
+    <g
+       transform="translate(147.85233,2740.7893)"
+       id="g14933">
+      <rect
+         style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect14925"
+         width="251.34317"
+         height="49.356575"
+         x="378.78598"
+         y="54.541069" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#3a4a00;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="388.16058"
+         y="72.785965"
+         id="text14931"><tspan
+           x="388.16058"
+           y="72.785965"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="tspan14927">GFA_SpellFixTarget()</tspan><tspan
+           x="388.16058"
+           y="89.324051"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="tspan14929">Match collision NPC with spell target</tspan></text>
+    </g>
+    <text
+       id="text16147"
+       y="2836.427"
+       x="405.02597"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:15px;line-height:1.25"
+         y="2836.427"
+         x="405.02597"
+         id="tspan16145">Gothic 2 only</tspan></text>
+    <g
+       id="g17329"
+       transform="translate(-271.265,-1038.4327)">
+      <rect
+         style="fill:#eabfff;fill-opacity:1;stroke:#000000;stroke-width:0.82231742;stroke-opacity:1"
+         id="rect17319"
+         width="294.30701"
+         height="63.717896"
+         x="1349.3209"
+         y="668.88416" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="1358.6418"
+         y="687.07526"
+         id="text17327"><tspan
+           id="tspan17321"
+           x="1358.6418"
+           y="687.07526"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1">GFA_SetControlSchemeSpells()</tspan><tspan
+           x="1358.6418"
+           y="703.61334"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="tspan17323">Gothic 2 only</tspan><tspan
+           x="1358.6418"
+           y="719.23834"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="tspan17325">Turn Gothic 2 controls on/off</tspan></text>
+    </g>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker17449)"
+       d="m 999.96665,-347.98475 c 37.82525,-3.0802 17.70945,9.51989 75.64715,9.05809"
+       id="path17445" />
+    <g
+       transform="translate(-822.69055,157.85039)"
+       id="g19067">
+      <rect
+         y="668.89209"
+         x="1349.3289"
+         height="51.045715"
+         width="255.94562"
+         id="rect19059"
+         style="fill:#d1d1d1;fill-opacity:1;stroke:#000000;stroke-width:1.00000012;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <text
+         id="text19065"
+         y="687.07526"
+         x="1358.6418"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           y="687.07526"
+           x="1358.6418"
+           id="tspan19061">GFA_FixNpcAttackRun()</tspan><tspan
+           id="tspan19063"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.5px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           y="703.61334"
+           x="1358.6418">Register turning input for Player only</tspan></text>
+    </g>
+    <rect
+       y="770.78638"
+       x="57.299393"
+       height="118.42017"
+       width="338.57422"
+       id="rect19069"
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text19073"
+       y="792.72662"
+       x="64.10141"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold'"
+         y="792.72662"
+         x="64.10141"
+         id="tspan19071">oCNpc::EV_AttackRun()</tspan></text>
+    <g
+       transform="translate(-2.6282685,-1317.3534)"
+       id="g19089">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="75.989479"
+         y="2167.9609"
+         id="text19079"><tspan
+           x="75.989479"
+           y="2167.9609"
+           style="font-size:15px;line-height:1.25"
+           id="tspan19075">G1</tspan><tspan
+           x="75.989479"
+           y="2186.7109"
+           style="font-size:15px;line-height:1.25"
+           id="tspan19077">G2</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="100.90789"
+         y="2167.2578"
+         id="text19087"><tspan
+           id="tspan19081"
+           x="100.90789"
+           y="2167.2578"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New'">-</tspan><tspan
+           x="100.90789"
+           y="2186.0078"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New'"
+           id="tspan19083">0x751955</tspan><tspan
+           x="100.90789"
+           y="2204.7578"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New'"
+           id="tspan19085"> </tspan></text>
+    </g>
+    <rect
+       y="817.52081"
+       x="68.129318"
+       height="60.652641"
+       width="317.33963"
+       id="rect19091"
+       style="fill:#3a4aa6;fill-opacity:0;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="73.777069"
+       y="834.88208"
+       id="text19095"><tspan
+         x="73.777069"
+         y="834.88208"
+         style="font-size:15px;line-height:1.25"
+         id="tspan19093">playerTurn</tspan></text>
+    <text
+       id="text19099"
+       y="846.97583"
+       x="442.02597"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:15px;line-height:1.25"
+         y="846.97583"
+         x="442.02597"
+         id="tspan19097">Hook</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker9123)"
+       d="m 385.20615,851.9873 139.78699,-0.1768"
+       id="path19101" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="405.02597"
+       y="869.32446"
+       id="text20291"><tspan
+         id="tspan20289"
+         x="405.02597"
+         y="869.32446"
+         style="font-size:15px;line-height:1.25">Gothic 2 only</tspan></text>
   </g>
 </svg>
