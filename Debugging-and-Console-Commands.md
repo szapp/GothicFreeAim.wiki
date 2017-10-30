@@ -10,18 +10,18 @@ Command              | Description
 `GFA info`           | Displays the enabled features of GFA.
 `GFA stats`          | Displays the shooting statistics (shots, shots hit, personal accuracy, critical hits).
 `GFA stats reset`    | Reset the shooting statistics to zero.
-`debug GFA zSpy`     | Toggles debugging output in the zSpy, see [below](#output-to-zspy). It sets the constant [[`GFA_DEBUG_PRINT`|Free-Aiming#gfa_debug_print]]. This command requires [[`GFA_DEBUG_CONSOLE`|Free-Aiming#gfa_debug_console]] to be set to true.
-`debug GFA traceray` | Toggles the visualization of the aim ray and the determined nearest intersection. This should only be useful if the underlying GFA mechanics are modified (which is not recommended). This command requires [[`GFA_DEBUG_CONSOLE`|Free-Aiming#gfa_debug_console]] to be set to true.
-`debug GFA trajectory` | Toggles the visualization of the trajectory of the last shot projectile that had a collision candidate. This command requires [[`GFA_DEBUG_CONSOLE`|Free-Aiming#gfa_debug_console]] to be set to true.
-`debug GFA weakspot` | Toggles the visualization of the trajectory of the last shot projectile (same as `debug GFA trajectory` above) and the bounding box of the defined weak spot for the hit target (if any). This command requires [[`GFA_DEBUG_CONSOLE`|Free-Aiming#gfa_debug_console]] to be set to true.
+`debug GFA zSpy`     | Toggles debugging output in the zSpy, see [below](#output-to-zspy). It sets the constant [`GFA_DEBUG_PRINT`](Free-Aiming#gfa_debug_print). This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
+`debug GFA traceray` | Toggles the visualization of the aim ray and the determined nearest intersection. This should only be useful if the underlying GFA mechanics are modified (which is not recommended). This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
+`debug GFA trajectory` | Toggles the visualization of the trajectory of the last shot projectile that had a collision candidate. This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
+`debug GFA weakspot` | Toggles the visualization of the trajectory of the last shot projectile (same as `debug GFA trajectory` above) and the bounding box of the defined weak spot for the hit target (if any). This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
 
 
 ## Output to zSpy
-When the constant `GFA_DEBUG_PRINT` is true, or it is enabled by console command, see [above](#console-commands), additional information is printed to the zSpy for debugging.
+When the constant [[`GFA_DEBUG_PRINT`|Free-Aiming#gfa_debug_print]] is true, or it is enabled by console command, see [above](#console-commands), additional information is printed to the zSpy for debugging.
 - Information about shots from bows and crossbows at time of shooting, containing
     - Aiming distance (meters)
     - Draw force (percent)
-    - Accuracy (percent) and resulting scatter (degrees of deviation in visual angle) *OR* hit chance (depending on whether `GFA_TRUE_HITCHANCE` is enabled or disabled)
+    - Accuracy (percent) and resulting scatter (degrees of deviation in visual angle) *OR* hit chance (depending on whether [[`GFA_TRUE_HITCHANCE`|Free-Aiming#gfa_true_hitchance]] is enabled or disabled)
     - Recoil (percent)
     - Adjusted base damage and original base damage
 
@@ -31,10 +31,10 @@ When the constant `GFA_DEBUG_PRINT` is true, or it is enabled by console command
     - Original base damage
     - Critical hit base damage
     - Damage on target (damage by formula)
-    - Critical hit zone (body node/weak spot) and its dimensions
-    - Additional debugging information as set in the [[configuration|Critical-Hits#wiki-wrapper]].
+    - Critical hit zone (body node/weak spot)
+    - Additional debugging information as set in the [[configuration|Critical-Hits#gfa_getcriticalhitdefinitions]].
 
-  This output is only display if the feature critical hits is used.
+  This output is only displayed if the feature critical hits (`GFA_CRITICALHITS`) is used.
 - Information about damage behavior of shots from bows and crossbows at time of shooting, containing
     - Damage behavior (prevent knockout, prevent kill, instant knockout, instant kill)
     - Base damage (new/old)
