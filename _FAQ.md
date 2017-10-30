@@ -1,6 +1,6 @@
 [Do balancing issues arise from GFA?](#do-balancing-issues-arise-from-gfa)  
 [How can I try this script package?](#how-can-i-try-this-script-package)  
-[Which of the Gothic games does GFA support?](#which-of-the-gothic-games-does-gfa-support)
+[Which of the Gothic games does GFA support?](#which-of-the-gothic-games-does-gfa-support)  
 [How do I install GFA into my Gothic installation?](#how-do-i-install-gfa-into-my-gothic-installation)  
 [It does not work? What now?](#it-does-not-work-what-now)  
 [Why does my game crash?](#why-does-my-game-crash)  
