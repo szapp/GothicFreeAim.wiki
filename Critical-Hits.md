@@ -22,7 +22,7 @@ Ideas: incorporate weapon-specific stats, head shot talent, dependency on target
 Examples are given inside the function, but commented out to serve as inspiration of what is possible.  
 By default, weak spots for all Gothic 1 and Gothic 2 monsters are defined as head shots.
 ```C++
-func void GFA_GetCriticalHitDefinitions(C_Npc target, C_Item weapon, int talent, int damage, int damageType, ...)
+func void GFA_GetCriticalHitDefinitions(C_Npc target, C_Item weapon, int talent, int damage, int damageType, int returnPtr)
 ```
 | | |
 :----- | :-----
