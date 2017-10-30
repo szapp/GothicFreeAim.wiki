@@ -1,7 +1,10 @@
 The configuration of this feature is found in the file [config/collectable.d](../blob/master/_work/data/Scripts/Content/GFA/config/collectable.d).
 
-### List fonfig functions ###
-&nbsp;&nbsp;[GFA_GetUsedProjectileInstance](#GFA_GetUsedProjectileInstance)
+<table><td>
+
+**List config functions**
+
+[GFA_GetUsedProjectileInstance](#gfa_getusedprojectileinstance)</td></table>
 ____
 
 ## GFA_GetUsedProjectileInstance ##
