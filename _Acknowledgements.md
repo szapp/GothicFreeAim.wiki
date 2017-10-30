@@ -22,24 +22,19 @@ This project would not have been possible without the following people. Gratitud
 <br><br>
 
 Further, the following people provided great feedback and ideas in the beginnings of development.
-<table>
-<tbody align="center">
-<tr><td width="50%">
-Tyra<br>
-Gorilla<br>
-Milky-Way<br>
-Rayzer (Splash)<br>
-Simon<br>
-Neconspictor<br>
-TheBigLeBRUCEky<br>
-</td><td width="50%">
-BlackBat<br>
-MyGamingHD<br>
-Siemekk<br>
-Tyrus<br>
-königsgardist<br>
-Kardulor<br>
-Zaphod Beeblebrox</td></tr>
-</tbody>
-</table>
+
+Tyra
+Gorilla
+Milky-Way
+Rayzer (Splash)
+Simon
+Neconspictor
+TheBigLeBRUCEky
+BlackBat
+MyGamingHD
+Siemekk
+Tyrus
+königsgardist
+Kardulor
+Zaphod Beeblebrox
 </div>
