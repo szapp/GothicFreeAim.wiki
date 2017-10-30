@@ -35,12 +35,12 @@ Other settings are offered as constants that can simply be changed.
 
 The configuration is grouped by features.
 - [[Free aiming|Free-Aiming#wiki-wrapper]]
-    - [[Free aiming for ranged combat|Ranged-Combat#wiki-wrapper]]
-        - [[Draw force|Ranged-Combat#draw-force]]
-        - [[Recoil|Ranged-Combat#recoil]]
-        - [[Initial damage|Ranged-Combat#initial-damage]]
-        - [[Hit chance by scattering|Ranged-Combat#scattering]]
-    - [[Free aiming for spells|Spells#wiki-wrapper]]
+    - [[Free aiming for ranged combat|Free-Aiming-For-Ranged-Combat#wiki-wrapper]]
+        - [[Draw force|Free-Aiming-For-Ranged-Combat#draw-force]]
+        - [[Recoil|Free-Aiming-For-Ranged-Combat#recoil]]
+        - [[Initial damage|Free-Aiming-For-Ranged-Combat#initial-damage]]
+        - [[Hit chance by scattering|Free-Aiming-For-Ranged-Combat#scattering]]
+    - [[Free aiming for spells|Free-Aiming-For-Spells#wiki-wrapper]]
     - [[Reticle adjustments|Free-Aiming#reticle]]
     - [[Various settings|Free-Aiming#various-settings]]
 - [[Re-usable projectiles|Reusable-Projectiles#wiki-wrapper]]
