@@ -25,4 +25,5 @@ that enables free aiming for ranged weapons and spells.**
 [[Debugging & Console Commands|Debugging-and-Console-Commands#wiki-wrapper]]  
 [Download](../releases)  
 [[FAQ|FAQ#wiki-wrapper]]  
+[[Acknowledgements|Acknowledgements#wiki-wrapper]]  
 [[Contact & Discussion|Contact-and-Discussion#wiki-wrapper]]</td></table></div>
