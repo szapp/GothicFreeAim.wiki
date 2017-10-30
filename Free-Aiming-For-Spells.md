@@ -3,19 +3,16 @@ For adjustments to the reticle for spells, see [[reticle adjustments|Free-Aiming
 &nbsp;  
 <table><td>
 
-**List of config functions**
+**Contents**  
 
-[GFA_ShiftAimVob](#gfa_shiftaimvob)</td></table>
-The configuration of this feature is found in the file [config/spells.d](../blob/master/_work/data/Scripts/Content/GFA/config/spells.d).  
-&nbsp;  
-<table><td>
-
-**Related functions that can be used**
-
-[GFA_AimVobAttachFX](#gfa_aimvobattachfx)  
-[GFA_AimVobDetachFX](#gfa_aimvobdetachfx)</td></table>
+[1. &nbsp; Config Functions](#config-functions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. &nbsp; GFA_ShiftAimVob](#gfa_shiftaimvob)
+[2. &nbsp; Aim Vob Helper Functions](#aim-vob-helper-functions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1. &nbsp; GFA_AimVobAttachFX](#gfa_aimvobattachfx)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2. &nbsp; GFA_AimVobDetachFX](#gfa_aimvobdetachfx)</td></table>
 ___
-
+# Config Functions #
+The configuration of this feature is found in the file [config/spells.d](../blob/master/_work/data/Scripts/Content/GFA/config/spells.d).
 ## GFA_ShiftAimVob ##
 This function is called continuously while aiming with spells to correct the aim vob position.  
 It should never be of use and should be adjusted for individual spells only. Usually, no spell requires the aim vob to be shifted. Exceptions are spells that utilize the aim vob as target to spawn VFX on it with the functions [GFA_AimVobAttachFX](#gfa_aimvobattachfx) and [GFA_AimVobDetachFX](#gfa_aimvobdetachfx).
@@ -28,7 +25,8 @@ func int GFA_ShiftAimVob(var int spellID)
 | | |
 return | Distance in centimeters to shift the aim vob along the viewing angle of the camera.
 ___
-
+# Aim Vob Helper Functions #
+These functions are provided by GFA an aid in visualizing the aim vob. They may be used in the functions above documented.
 ## GFA_AimVobAttachFX ##
 *This is not a config function. It is a function provided by GFA and can be called from outside.*  
 Attach a visual FX to the aim vob. This function is never used internally, but is useful for spells that visualize the aim vob.  
