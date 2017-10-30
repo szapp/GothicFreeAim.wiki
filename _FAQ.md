@@ -1,32 +1,37 @@
 [Do balancing issues arise from GFA?](#do-balancing-issues-arise-from-gfa)  
-[Is there an easy way to try and get a feel for this script?](#is-there-an-easy-way-to-try-and-get-a-feel-for-this-script)  
-[How do I install GFA into my scripts?](#how-do-i-install-gfa-into-my-scripts)  
+[How can I try this script package?](#how-can-i-try-this-script-package)  
+[Which of the Gothic games does GFA support?](#which-of-the-gothic-games-does-gfa-support)
+[How do I install GFA into my Gothic installation?](#how-do-i-install-gfa-into-my-gothic-installation)  
 [It does not work? What now?](#it-does-not-work-what-now)  
 [Why does my game crash?](#why-does-my-game-crash)  
-[What is the deal with the license? May I use GFA in my modification?](#what-is-the-deal-with-the-license?-may-i-use-gfa-in-my-modification)  
+[What is the deal with the license? May I use GFA in my modification?](#what-is-the-deal-with-the-license-may-i-use-gfa-in-my-modification)  
 [Why do I have a rock-like texture instead of a reticle on my screen?](#why-do-i-have-a-rock-like-texture-instead-of-a-reticle-on-my-screen)  
-[Is this script still being developed?](#is-this-script-still-being-developed)  
-[I have a great idea for a feature! Could you implement it, please?](#i-have-a-great-idea-for-a-feature!-could-you-implement-it,-please)  
-[I have found a bug. How can I report it?](#i-have-found-a-bug.-how-can-i-report-it)  
+[I have a great idea for a feature! Could you implement it, please?](#i-have-a-great-idea-for-a-feature-could-you-implement-it-please)  
+[I have found a bug. How can I report it?](#i-have-found-a-bug-how-can-i-report-it)  
 
 ----
 
 ### Do balancing issues arise from GFA?
 
-No. The option, to collect/re-use projectiles, however, increases the amount of arrows/bolts (since the player will need
-less of them). This should be kept in mind. If you disable this features, there is absolutely no impact on balance.
+It is difficult to answer this question with a clear "yes". GFA with all its features has been carefully tested by a group of dedicated testers that contributed a lot to adjusting any aspect of it to match the Gothic games' defaults. Eventually, the hit chance by scattering was brought very close to what is found in Gothic. Difference is noticeable at larger distances (more difficult with free aiming), however this well compensated by the ability to walk backwards while aiming.
+
+The re-usable projectile feature (`GFA_REUSE_PROJECTILES`) is the remaining sub-feature that really has impact on balance. Since projectiles can be collected and re-used, the number of arrows and bolts in the world has to be adjusted. Read on [[here for more details and recommendations|Features-and-Configuration#recommended-initialization]].
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
-### Is there an easy way to try and get a feel for this script?
+### How can I try this script package?
 
-Anyone can try the free aiming by downloading the demo modification (see link above). This can be done without much
-effort. Note that this demo is in German.
+Anyone can try the free aiming by downloading the demo modifications. These extend the normal games of Gothic 1 and Gothic 2. So far these modifications are only available in German language, with English version on the way, to be released soon.  
+You can easily download and try out GFA in the modifications by following the links provided in the [project readme](../#selected-modifications-featuring-gfa).
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
-### How do I install GFA into my scripts?
+### Which of the Gothic games does GFA support? ###
 
-You can find the latest release [here](http://github.com/szapp/GothicFreeAim/releases/latest). Follow the instructions
-above.
+GFA is made for Gothic 1 and Gothic 2 - NotR.
+<div align="right"><a href="#wiki-wrapper">Back to top</a></div>
+
+### How do I install GFA into my Gothic installation?
+
+You can find the latest release [here](http://github.com/szapp/GothicFreeAim/releases/latest). Follow the installation instructions [[here|Installation-and-Requirements#wiki-wrapper]].
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### It does not work, what now?
