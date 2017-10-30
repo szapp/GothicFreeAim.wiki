@@ -1,5 +1,5 @@
-The configuration of this feature is found in the file [config/collectable.d](../blob/master/_work/data/Scripts/Content/GFA/config/collectable.d).
-
+The configuration of this feature is found in the file [config/collectable.d](../blob/master/_work/data/Scripts/Content/GFA/config/collectable.d).  
+&nbsp;  
 <table><td>
 
 **List config functions**
