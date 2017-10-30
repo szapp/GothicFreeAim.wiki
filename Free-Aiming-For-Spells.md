@@ -1,4 +1,6 @@
-The configuration of this feature is found in the file config/spells.d.
+The configuration of this feature is found in the file [config/spells.d](../blob/master/_work/data/Scripts/Content/GFA/config/spells.d).  
+Adjustments to the reticle for spells can be made in [config/reticle.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticle.d), see [wiki|Free-Aiming#reticle].
+
 
 ### List of config functions: ###
 &nbsp;&nbsp;[GFA_ShiftAimVob](#GFA_ShiftAimVob)
