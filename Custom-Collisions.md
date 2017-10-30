@@ -3,21 +3,33 @@ Furthermore the damage behavior of projectiles can be altered. For example, proj
 &nbsp;  
 <table><td>
 
-**List of config functions**
+**Contents**  
 
-[GFA_GetCollisionWithNpc](#gfa_getcollisionwithnpc)  
-[GFA_GetCollisionWithWorld](#gfa_getcollisionwithworld)  
-[GFA_GetDamageBehavior](#gfa_getdamagebehavior)</td></table>
-The configuration of this feature is found in the file [config/collisions.d](../blob/master/_work/data/Scripts/Content/GFA/config/collisions.d).  
-&nbsp;  
-<table><td>
-
-**List of setting constants**
-
-[GFA_COLL_PRIOR_NPC](#gfa_coll_prior_npc)  
-[GFA_TRIGGER_COLL_FIX](#gfa_trigger_coll_fix)</td></table>
-The constants can be found in the file [config/settings.d](../blob/master/_work/data/Scripts/Content/GFA/config/settings.d).
+[1. &nbsp; Constants](#constants)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. &nbsp; GFA_COLL_PRIOR_NPC](#gfa_coll_prior_npc)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2. &nbsp; GFA_TRIGGER_COLL_FIX](#gfa_trigger_coll_fix)  
+[2. &nbsp; Config Functions](#config-functions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1. &nbsp; GFA_GetCollisionWithNpc](#gfa_getcollisionwithnpc)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2. &nbsp; GFA_GetCollisionWithWorld](#gfa_getcollisionwithworld)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.3. &nbsp; GFA_GetDamageBehavior](#gfa_getdamagebehavior)</td></table>
 ___
+# Constants
+The constants can be found in the file [config/settings.d](../blob/master/_work/data/Scripts/Content/GFA/config/settings.d).
+## GFA_COLL_PRIOR_NPC ##
+Adjust the collision behavior on NPCs on rebound. That means when the projectile already collided with the world and is currently bouncing off. This constant can take values similar to [GFA_](#), plus one additional option :
+ - `-1` : No collision with NPCs after first collision (the projectile flies/falls through any NPC after collision).
+ - `0` : No hit registration (no damage), projectile vanishes when hitting an NPC.
+ - `1` : Positive hit registration. Gothic default.
+ - `2` : No hit registration (no damage), projectile bounces off.
+
+
+## GFA_TRIGGER_COLL_FIX ##
+When this constant is set to true, the trigger collision fix is applied.  
+This is a inherent bug in Gothic 2: When shooting a projectile inside a trigger with certain properties, the projectile collides continuously and causes a nerve wrecking sound. Any trigger colliding with a projectile is checked for certain properties to prevent the collision. Triggers that require projectile collision (like the levers on Irdorath) are unaffected and remain intact.  
+This constant is ignored when using GFA in in Gothic 1.
+___
+# Config Functions
+The configuration of this feature is found in the file [config/collisions.d](../blob/master/_work/data/Scripts/Content/GFA/config/collisions.d).
 
 ## GFA_GetCollisionWithNpc ##
 This function is called every time an NPC is hit (positive hit!) by a projectile (arrows and bolts). It can be used to define the **collision behavior** (or disabling hit registration and damage) on NPCs based on different criteria.
@@ -32,7 +44,6 @@ Examples are given inside the function, but commented out to serve as inspiratio
 ```C++
 func int GFA_GetCollisionWithNpc(C_Npc shooter, C_Npc target, C_Item weapon, int material)
 ```
-
 | | |
 :-- | :--
 `shooter`  | The NPC that shot the projectile.
@@ -59,7 +70,6 @@ Examples are given inside the function, but commented out to serve as inspiratio
 ```C++
 func int GFA_GetCollisionWithWorld(C_Npc shooter, C_Item weapon, int materials, string textures)
 ```
-
 | | |
 :-- | :--
 `shooter`   | The NPC that shot the projectile.
@@ -83,7 +93,6 @@ Examples are given inside the function, but commented out to serve as inspiratio
 ```C++
 func int GFA_GetDamageBehavior(C_Npc target, C_Item weapon, int talent, int isCritialHit)
 ```
-
 | | |
 :-- | :--
 `target`        | The NPC that is hit by the projectile
@@ -96,16 +105,3 @@ func int GFA_GetDamageBehavior(C_Npc target, C_Item weapon, int talent, int isCr
  - `DO_NOT_KILL` : Normal damage, projectiles knockout and never kill (HP > 0).
  - `INSTANT_KNOCKOUT` : One shot knockout (1 HP).
  - `INSTANT_KILL` : One shot kill (0 HP).
-___
-## GFA_COLL_PRIOR_NPC ##
-Adjust the collision behavior on NPCs on rebound. That means when the projectile already collided with the world and is currently bouncing off. This constant can take values similar to [GFA_](#), plus one additional option :
- - `-1` : No collision with NPCs after first collision (the projectile flies/falls through any NPC after collision).
- - `0` : No hit registration (no damage), projectile vanishes when hitting an NPC.
- - `1` : Positive hit registration. Gothic default.
- - `2` : No hit registration (no damage), projectile bounces off.
-
-&nbsp;  
-## GFA_TRIGGER_COLL_FIX ##
-When this constant is set to true, the trigger collision fix is applied.  
-This is a inherent bug in Gothic 2: When shooting a projectile inside a trigger with certain properties, the projectile collides continuously and causes a nerve wrecking sound. Any trigger colliding with a projectile is checked for certain properties to prevent the collision. Triggers that require projectile collision (like the levers on Irdorath) are unaffected and remain intact.  
-This constant is ignored when using GFA in in Gothic 1.
