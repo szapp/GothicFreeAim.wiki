@@ -3,7 +3,7 @@ This feature offers only one config-function. Yet this function is all that is n
 &nbsp;  
 <table><td>
 
-**List config functions**
+**List of config functions**
 
 [GFA_GetUsedProjectileInstance](#gfa_getusedprojectileinstance)</td></table>
 The configuration of this feature is found in the file [config/collectable.d](../blob/master/_work/data/Scripts/Content/GFA/config/collectable.d).
