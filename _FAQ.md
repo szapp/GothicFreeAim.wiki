@@ -1,5 +1,6 @@
 [What exactly is GFA?](#what-exactly-is-gfa)  
 [How can I try this script package?](#how-can-i-try-this-script-package)  
+[What modifications use GFA?](#what-modifications-use-gfa)
 [Which of the Gothic games does GFA support?](#which-of-the-gothic-games-does-gfa-support)  
 [Do balancing issues arise from GFA?](#do-balancing-issues-arise-from-gfa)  
 [Is GFA stable?](#is-gfa-stable)  
@@ -16,11 +17,22 @@
 ### What exactly is GFA?
 
 GFA stands for Gothic Free Aim. It is a script package (source code) for Gothic 1 and Gothic 2 developers to incorporate into their modifications. Aside free aiming for ranged combat and spells, GFA offers some further features listed [[here|Features#wiki-wrapper]]. A big strength of GFA is its [[high configurability|Features-and-Configuration#configuration]].
+<div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### How can I try this script package?
 
 Anyone can try the free aiming by downloading the demo modifications. These extend the normal games of Gothic 1 and Gothic 2. So far these modifications are only available in German language, with English version on the way, to be released soon.  
 You can easily download and try out GFA in the modifications by following the links provided in the [project readme](../#selected-modifications-featuring-gfa).
+<div align="right"><a href="#wiki-wrapper">Back to top</a></div>
+
+### What modifications use GFA?
+
+From the modifications known to use GFA so far, a selected few are listed in the [project readme](../#selected-modifications-featuring-gfa). If you want to add your modification to that list, don't hesitate to [[get in touch|Contact-and-Discussion#wiki-wrapper]].
+<div align="right"><a href="#wiki-wrapper">Back to top</a></div>
+
+### Which of the Gothic games does GFA support?
+
+GFA is made for Gothic 1 and Gothic 2 - NotR.
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### Do balancing issues arise from GFA?
@@ -30,9 +42,10 @@ It is difficult to answer this question with a clear "yes". GFA with all its fea
 The re-usable projectile feature (`GFA_REUSE_PROJECTILES`) is the remaining sub-feature that really has impact on balance. Since projectiles can be collected and re-used, the number of arrows and bolts in the world has to be adjusted. Read on [[here for more details and recommendations|Features-and-Configuration#recommended-initialization]].
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
-### Which of the Gothic games does GFA support? ###
+### Is GFA stable?
 
-GFA is made for Gothic 1 and Gothic 2 - NotR.
+It is always difficult if not dangerous to guaranty stability. However, there are no known issues with the current version: GFA has been tested thoroughly for a period of more than two months by a group of independent and dedicated testers. Gothic 1 and Gothic 2 have both been played through completely with GFA without any problems or crashes.  
+Consequently, it should be fair to claim that, in itself, GFA is stable; in conjunction with complex mods, however, full compatibility can of course not be guarantied.
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### How do I install GFA into my Gothic installation?
@@ -55,15 +68,15 @@ Should the installation of GFA fail, please make sure you followed the [[install
 See ["It does not work, what now?"](#it-does-not-work-what-now). Additionally, it will be essential to describe your configuration, ideally by attaching your files in `GFA\config\`.
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
-### What is the deal with the license? May I use GFA in my modification?
-
-There is a section in on the [[installation requirements wiki page|Installation-and-Requirements#usage-important]] with a description what the license implies. Please read it, keep it in mind and respect it. If you see a modification not mentioning their use of GFA anywhere, feel free to remind the creator of that mod of the license conditions or report them to me.
-<div align="right"><a href="#wiki-wrapper">Back to top</a></div>
-
 ### Why do I have a rock-like texture instead of a reticle on my screen?
 
 You seem to have missed the textures. You can download them
 [here](http://github.com/szapp/GothicFreeAim/releases/latest).
+<div align="right"><a href="#wiki-wrapper">Back to top</a></div>
+
+### What is the deal with the license? May I use GFA in my modification?
+
+There is a section in on the [[installation requirements wiki page|Installation-and-Requirements#usage-important]] with a description what the license implies. Please read it, keep it in mind and respect it. If you see a modification not mentioning their use of GFA anywhere, feel free to remind the creator of that mod of the license conditions or report them to me.
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### I have a great idea for a feature! Could you implement it, please?
