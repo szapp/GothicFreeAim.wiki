@@ -38,14 +38,16 @@ Enable [[console commands|Debugging-and-Console-Commands#wiki-wrapper]] (debuggi
 Disply [[output information to zSpy|Debugging-and-Console-Commands#output-to-zspy]] by default. This can also be enabled via console in a running game, if [GFA_DEBUG_CONSOLE](#gfa_debug_console) is enabled.
 ____
 # Reticle #
-The reticle is very dynamic as it may change with aiming distance, target focus and may be animated by time or external criteria. A reticle has the following properties kept in the `Reticle` class. You do not have to create or maintain this class in the configuration, but only fill or change its properties. Reticle size is represented as a percentage (100 is biggest size, 0 is smallest).
+The reticle is very dynamic as it may change with aiming distance, target focus and may be animated by time or external criteria. A reticle has the following properties kept in the `Reticle` class. You do not have to create or maintain this class in the configuration, but only fill or change its properties in the config functions below.
 ```C++
 class Reticle {
-    var string texture;
-    var int size;
-    var int color;
+    var string texture; // Texture file name
+    var int size;       // Size in percentage (100 is biggest size, 0 is smallest)
+    var int color;      // zCOLOR
 };
 ```
+GFA already comes with a collection of reticle texture files. Their names are defined as string constants in [config/reticleTextures.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticleTextures.d) for easy usage along with some recommendations. The reticle can be hidden by setting the texture to an empty string.  
+The color can be created with LeGo's [RGBA](http://lego.worldofplayers.de/?Interface#RGBA) function.
 
 ## GFA_GetRangedReticle ##
 This function is called continuously while aiming with a ranged weapon (bows and crossbows). It allows defining the  reticle texture, size and color at any point in time while aiming, based on a variety of properties.
@@ -59,9 +61,9 @@ func void GFA_GetRangedReticle(C_Npc target, C_Item weapon, int talent, int dist
 ```
 | | |
 :-- | :--
-`target`    | The NPC that is hit by the projectile.
-`weapon`    | The ranged weapon that the shooter used (might be empty if unequipped immediately!).
-`talent`    | The talent value of the shooter depending on the ranged weapon.
+`target`    | The NPC that is in focus (if any).
+`weapon`    | The ranged weapon in use.
+`talent`    | The talent value depending on the ranged weapon.
 `dist`      | Aiming distance to the next obstacle.
 `returnPtr` | Instance pointer to the reticle definition.
 
@@ -78,15 +80,43 @@ By default, for example, the size is scaled by aiming distance. As indicated by 
 ```C++
 func void GFA_GetSpellReticle(C_Npc target, int spellID, C_Spell spellInst, int spellLevel, int isScroll, int manaInvested, int dist, int returnPtr)
 ```
+| | |
+:-- | :--
+`target`       | The NPC that is in focus (if any).
+`spellID`      | The current spell ID (e.g. `SPL_Firebolt`).
+`spellInst`    | The C_Spell instance of the current spell.
+`spellLevel`   | The spell level as defined by the `Spell_Logic_*` function.
+`isScroll`     | Is the spell a scroll (true/false).
+`manaInvested` | How much many was invested up to this point.
+`dist`         | Aiming distance to the next obstacle.
+`returnPtr`    | Instance pointer to the reticle definition.
 ____
 ## GFA_AnimateReticleByTime ##
-*This is not a config function. It is a function provided by GFA and can be called from outside.*
+*This is not a config function. It is a function provided by GFA and can be called from outside.*  
+This function allows animated reticle textures dependent on time.
 ```C++
 func string GFA_AnimateReticleByTime(string textureFileName, int framesPerSecond, int numberOfFrames)
 ```
+| | |
+:-- | :--
+`textureFileName` | The base file name for which the several textures exist with the postfix `textureFileName_00.tga`, ..., `textureFileName_numFrames-1.tga`.
+`framesPerSecond` | FPS of the animation.
+`numFrames`       | The number of texture files belonging to the animation.
+| | |
+returns    | The texture file name depending on the current frame time.
 
+&nbsp;
 ## GFA_AnimateReticleByPercent ##
-*This is not a config function. It is a function provided by GFA and can be called from outside.*
+*This is not a config function. It is a function provided by GFA and can be called from outside.*  
+This function allows animated reticle textures dependent on a given percentage. This is useful to indicate progress of draw force or distance to target or any other gradual property.
 ```C++
 func string GFA_AnimateReticleByPercent(string textureFileName, int percent, int numberOfFrames)
 ```
+
+| | |
+:-- | :--
+`textureFileName` | The base file name for which the several textures exist with the postfix `textureFileName_00.tga`, ..., `textureFileName_numFrames-1.tga`.
+`percent`         | Percentage along 0 and `numFrames`-1.
+`numFrames`       | The number of texture files belonging to the animation.
+| | |
+returns           | The texture file name depending on `percent`.
