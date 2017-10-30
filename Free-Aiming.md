@@ -35,7 +35,7 @@ Set to true, if the free aiming camera (CCamSys_Def script instance) is modified
 ## GFA_DEBUG_CONSOLE ##
 Enable [[console commands|Debugging-and-Console-Commands#wiki-wrapper]] (debugging). It is recommended to disable in this in a final mod release.
 ## GFA_DEBUG_PRINT ##
-Disply [[output information to zSpy|Debugging-and-Console-Commands#output-to-zspy]] by default. This can also be enabled via console in a running game, if [GFA_DEBUG_CONSOLE](#gfa_debug_console) is enabled.
+Disply [[output information to zSpy|Debugging-and-Console-Commands#output-to-zspy]] by default. This can also be enabled via console in a running game, if [`GFA_DEBUG_CONSOLE`](#gfa_debug_console) is enabled.
 ____
 # Reticle #
 The reticle is very dynamic as it may change with aiming distance, target focus and may be animated by time or external criteria. A reticle has the following properties kept in the `Reticle` class. You do not have to create or maintain this class in the configuration, but only fill or change its properties in the config functions below.
@@ -103,7 +103,7 @@ func string GFA_AnimateReticleByTime(string textureFileName, int framesPerSecond
 `framesPerSecond` | FPS of the animation.
 `numFrames`       | The number of texture files belonging to the animation.
 | | |
-returns    | The texture file name depending on the current frame time.
+returns           | The texture file name depending on the current frame time.
 
 &nbsp;
 ## GFA_AnimateReticleByPercent ##
@@ -116,7 +116,7 @@ func string GFA_AnimateReticleByPercent(string textureFileName, int percent, int
 | | |
 :-- | :--
 `textureFileName` | The base file name for which the several textures exist with the postfix `textureFileName_00.tga`, ..., `textureFileName_numFrames-1.tga`.
-`percent`         | Percentage along 0 and `numFrames`-1.
+`percent`         | Percentage along `0` and `numFrames-1`.
 `numFrames`       | The number of texture files belonging to the animation.
 | | |
 returns           | The texture file name depending on `percent`.
