@@ -6,7 +6,7 @@ For adjustments to the reticle for spells, see [[reticle adjustments|Free-Aiming
 **Contents**  
 
 [1. &nbsp; Config Functions](#config-functions)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1. &nbsp; GFA_ShiftAimVob](#gfa_shiftaimvob)
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. &nbsp; GFA_ShiftAimVob](#gfa_shiftaimvob)  
 [2. &nbsp; Aim Vob Helper Functions](#aim-vob-helper-functions)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.1. &nbsp; GFA_AimVobAttachFX](#gfa_aimvobattachfx)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.2. &nbsp; GFA_AimVobDetachFX](#gfa_aimvobdetachfx)</td></table>
