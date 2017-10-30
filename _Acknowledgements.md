@@ -22,7 +22,7 @@ This project would not have been possible without the following people. Gratitud
 <br><br>
 
 <table>
-<tbody align="left">
+<tbody align="center">
 <tr><td colspan="2" align="center" width="100%">Further, the following people provided great feedback and ideas in the beginnings of development</td></tr>
 <tr><td width="50%">
 Tyra<br>
