@@ -30,12 +30,12 @@ Also update the reticle while the shooting/reloading animation plays. If set to 
 ## GFA_TRAJECTORY_ARC_MAX ##
 Maximum time (ms) after which a projectile trajectory drops off with gravity.
 ## GFA_PROJECTILE_GRAVITY ##
-Amount of gravity to apply to a projectile after `[GFA_TRAJECTORY_ARC_MAX](#gfa_trajectory_arc_max)` ms.
+Amount of gravity to apply to a projectile after [`GFA_TRAJECTORY_ARC_MAX`](#gfa_trajectory_arc_max) ms.
 ## GFA_MAX_RECOIL ##
 Visual angle (in degrees) of maximum recoil (when is recoil = 100%).
 ___
 ## GFA_GetDrawForce ##
-This function is called at the point of shooting a bow or a crossbow. The return value scales the gravity of the projectile in percent, where 0 is fast gravity drop-off and 100 is the straightest shot possible. Regardless of the percentage, however, all shots are impacted by gravity at the latest after `GFA_TRAJECTORY_ARC_MAX` milliseconds.
+This function is called at the point of shooting a bow or a crossbow. The return value scales the gravity of the projectile in percent, where 0 is fast gravity drop-off and 100 is the straightest shot possible. Regardless of the percentage, however, all shots are impacted by gravity at the latest after [`GFA_TRAJECTORY_ARC_MAX`](#gfa_trajectory_arc_max) milliseconds.
 
 This function is also well-suited to be called by the other functions below.
 
@@ -56,7 +56,7 @@ returns  | Draw force in percent (0 = no drop, 100 = maximum drop in gravity).
 ## GFA_GetAccuracy ##
 This function is called at the point of shooting a bow or a crossbow. The return value scales the accuracy of the projectile in percent, where 0 is maximum scattering and 100 is precisely on target.
 
-**Note:** This function is only used, if `[GFA_TRUE_HITCHANCE](#gfa_true_hitchance) == true`. Otherwise, Gothic's default hit chance calculation (based on skill and distance from target) is used and the accuracy defined here does not take effect!
+**Note:** This function is only used, if [`GFA_TRUE_HITCHANCE`](#gfa_true_hitchance) is set to true. Otherwise, Gothic's default hit chance calculation (based on skill and distance from target) is used and the accuracy defined here does not take effect!
 
 Ideas: incorporate factors like e.g. weapon-specific accuracy stats, weapon spread, accuracy talent, ...
 
