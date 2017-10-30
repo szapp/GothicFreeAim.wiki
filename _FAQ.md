@@ -1,6 +1,6 @@
 [What exactly is GFA?](#what-exactly-is-gfa)  
 [How can I try this script package?](#how-can-i-try-this-script-package)  
-[What modifications use GFA?](#what-modifications-use-gfa)
+[What modifications use GFA?](#what-modifications-use-gfa)  
 [Which of the Gothic games does GFA support?](#which-of-the-gothic-games-does-gfa-support)  
 [Do balancing issues arise from GFA?](#do-balancing-issues-arise-from-gfa)  
 [Is GFA stable?](#is-gfa-stable)  
