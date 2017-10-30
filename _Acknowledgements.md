@@ -15,12 +15,11 @@ This project would not have been possible without the following people. Sincere 
         Tandrael<br>
         Tyra<br>
         Fisk2033<br>
-        ErzSchmuggler       </td><td>For their unmatched work, great feedback, untiring bug search, wise suggestions, fruitful discussions and the enduring participation in the beta test.<br><br><br><br><br>
+        ErzSchmuggler       </td><td>For their unmatched work, great feedback, untiring bug search, wise suggestions, fruitful discussions and the enduring participation in the beta test.<br><br><br><br>
 </td></tr>
 </tbody>
 </table>
 
-<br>
 
 Further, the following people provided great feedback and ideas in the beginnings of development.
 
