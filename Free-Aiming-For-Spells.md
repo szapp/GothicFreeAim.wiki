@@ -1,0 +1,39 @@
+The configuration of this feature is found in the file config/spells.d.
+
+### List of config functions: ###
+&nbsp;&nbsp;[GFA_ShiftAimVob](#GFA_ShiftAimVob)
+### Related functions that can be used ###
+&nbsp;&nbsp;[GFA_AimVobAttachFX](#GFA_AimVobAttachFX)  
+&nbsp;&nbsp;[GFA_AimVobDetachFX](#GFA_AimVobDetachFX)
+___
+
+## GFA_ShiftAimVob ##
+This function is called continuously while aiming with spells to correct the aim vob position.  
+It should never be of use and should be adjusted for individual spells only. Usually, no spell requires the aim vob to be shifted. Exceptions are spells that utilize the aim vob as target to spawn VFX on it with the functions [GFA_AimVobAttachFX](#GFA_AimVobAttachFX) and [GFA_AimVobDetachFX](#GFA_AimVobDetachFX).
+```C++
+func int GFA_ShiftAimVob(var int spellID)
+```
+| | |
+:-- | :--
+`spellID` | Active spell ID (e.g. `SPL_Sleep`)
+| | |
+return | Distance in centimeters to shift the aim vob along the viewing angle of the camera.
+___
+
+## AimVobAttachFX ##
+*This is not a config function. It is a function provided by GFA and can be called from outside.*  
+Attach a visual FX to the aim vob. This function is never used internally, but is useful for spells that visualize the aim vob.  
+This function should go hand in hand with attaching a visual FX: If you attach an FX, you should make sure to remove the FX, when it is no longer needed.
+```C++
+func void GFA_AimVobAttachFX(string effectInst)
+```
+| | |
+:-- | :--
+`effectInst` | VisualFX instance to attach (e.g. `"spellFX_LIGHTSTAR_WHITE"`)
+
+## GFA_AimVobDetachFX ##
+*This is not a config function. It is a function provided by GFA and can be called from outside.*  
+Detach the visual FX from the aim vob, that was previously spawned with [AimVobAttachFX](#AimVobAttachFX).
+```C++
+func void GFA_AimVobDetachFX()
+```
