@@ -1,4 +1,4 @@
-The feature **Free Aiming for Ranged Combat** (`GFA_RANGED`) offers quite some configuration regarding damage and accuracy adjustments.
+The feature **Free Aiming for Ranged Combat** (`GFA_RANGED`) offers quite some configurations regarding damage, recoil, projectile gravity and accuracy adjustments.
 
 For adjustments to the reticle, see [[reticle adjustments|Free-Aiming#reticle]].  
 &nbsp;  
