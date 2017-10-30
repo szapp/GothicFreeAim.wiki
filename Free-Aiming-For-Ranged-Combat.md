@@ -4,25 +4,25 @@ For adjustments to the reticle, see [[reticle adjustments|Free-Aiming#reticle]].
 &nbsp;  
 <table><td>
 
-**List of setting constants**
+**Contents**  
 
-[GFA_TRUE_HITCHANCE](#gfa_true_hitchance)  
-[GFA_UPDATE_RET_SHOOT](#gfa_update_ret_shoot)  
-[GFA_TRAJECTORY_ARC_MAX](#gfa_trajectory_arc_max)  
-[GFA_PROJECTILE_GRAVITY](#gfa_projectile_gravity)  
-[GFA_MAX_RECOIL](#gfa_max_recoil)</td></table>
-The constants can be found in the file [config/settings.d](../blob/master/_work/data/Scripts/Content/GFA/config/settings.d).  
-&nbsp;  
-<table><td>
-
-**List of config functions**
-
-[GFA_GetDrawForce](#gfa_getdrawforce)  
-[GFA_GetAccuracy](#gfa_getaccuracy)  
-[GFA_GetRecoil](#gfa_getrecoil)  
-[GFA_GetInitialBaseDamage](#gfa_getinitialbasedamage)</td></table>
-The configuration of this feature is found in the file [config/ranged.d](../blob/master/_work/data/Scripts/Content/GFA/config/ranged.d).
+[1. &nbsp; Constants](#constants)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. &nbsp; GFA_TRUE_HITCHANCE](#gfa_true_hitchance)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2. &nbsp; GFA_UPDATE_RET_SHOOT](#gfa_update_ret_shoot)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.3. &nbsp; GFA_TRAJECTORY_ARC_MAX](#gfa_trajectory_arc_max)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.4. &nbsp; GFA_PROJECTILE_GRAVITY](#gfa_projectile_gravity)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.5. &nbsp; GFA_MAX_RECOIL](#gfa_max_recoil)  
+[2. &nbsp; Config Functions](#config-functions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1. &nbsp; GFA_GetDrawForce](#gfa_getdrawforce)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2. &nbsp; GFA_GetAccuracy](#gfa_getaccuracy)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.3. &nbsp; GFA_GetRecoil](#gfa_getrecoil)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.4. &nbsp; GFA_GetInitialBaseDamage](#gfa_getinitialbasedamage)</td></table>
 ___
+# Constants #
+These settings are static (constants). They are and under no circumstances should be changed during the game.
+
+The constants can be found in the file [config/settings.d](../blob/master/_work/data/Scripts/Content/GFA/config/settings.d).
+
 ## GFA_TRUE_HITCHANCE ##
 Enable hit chance by accuracy and physical scattering of shots (true), or disable to use Gothic's default hit chance calculated by hitchance and distance (Gothic 2) or dexterity and distance (Gothic 1).
 ## GFA_UPDATE_RET_SHOOT ##
@@ -34,6 +34,9 @@ Amount of gravity to apply to a projectile after [`GFA_TRAJECTORY_ARC_MAX`](#gfa
 ## GFA_MAX_RECOIL ##
 Visual angle (in degrees) of maximum recoil (when is recoil = 100%).
 ___
+# Config Functions #
+The configuration of this feature is found in the file [config/ranged.d](../blob/master/_work/data/Scripts/Content/GFA/config/ranged.d).
+
 ## GFA_GetDrawForce ##
 This function is called at the point of shooting a bow or a crossbow. The return value scales the gravity of the projectile in percent, where 0 is fast gravity drop-off and 100 is the straightest shot possible. Regardless of the percentage, however, all shots are impacted by gravity at the latest after [`GFA_TRAJECTORY_ARC_MAX`](#gfa_trajectory_arc_max) milliseconds.
 
