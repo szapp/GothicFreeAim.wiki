@@ -1,11 +1,6 @@
 The feature **Re-usable Projectiles** (`GFA_REUSE_PROJECTILES`) will make shot projectiles (arrows and bolts) collectable and re-usable. Projectiles will remain in the world and may be picked up. Projectiles may also be collected from shot NPCs' inventories.  
 This feature offers only one config-function. Yet this function is all that is needed.   
-&nbsp;  
-<table><td>
 
-**List of config functions**
-
-[GFA_GetUsedProjectileInstance](#gfa_getusedprojectileinstance)</td></table>
 The configuration of this feature is found in the file [config/collectable.d](../blob/master/_work/data/Scripts/Content/GFA/config/collectable.d).
 ____
 
