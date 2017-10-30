@@ -2,13 +2,16 @@ The feature **Critical Hits** (`GFA_CRITICALHITS`) implements critical hits for 
 &nbsp;  
 <table><td>
 
-**List of config functions**
+**Contents**  
 
-[GFA_GetCriticalHitDefinitions](#gfa_getcriticalhitdefinitions)  
-[GFA_GetCriticalHitAutoAim](#gfa_getcriticalhitautoaim)  
-[GFA_StartCriticalHitEvent](#gfa_startcriticalhitevent)</td></table>
-The configuration of this feature is found in the file [config/criticalHit.d](../blob/master/_work/data/Scripts/Content/GFA/config/criticalHit.d).
+[1. &nbsp; Config Functions](#config-functions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. &nbsp; GFA_GetCriticalHitDefinitions](#gfa_getcriticalhitdefinitions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2. &nbsp; GFA_GetCriticalHitAutoAim](#gfa_getcriticalhitautoaim)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.3. &nbsp; GFA_StartCriticalHitEvent](#gfa_startcriticalhitevent)</td></table>
 ____
+# Config Functions #
+The configuration of this feature is found in the file [config/criticalHit.d](../blob/master/_work/data/Scripts/Content/GFA/config/criticalHit.d).
+
 ## GFA_GetCriticalHitDefinitions ##
 This function is called every time (any kind of) NPC is hit by a projectile (arrows and bolts) to determine, whether a critical hit occurred; but only if free aiming is enabled and `GFA_TRUE_HITCHANCE == true`. For critical hits without free aiming (or scattering) see [GFA_GetCriticalHitAutoAim](#gfa_getcriticalhitautoaim) below.
 
