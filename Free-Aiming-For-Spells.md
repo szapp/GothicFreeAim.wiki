@@ -3,11 +3,21 @@ The configuration of this feature is found in the file [config/spells.d](../blob
 Adjustments to the reticle for spells can be made in [config/reticle.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticle.d), see [[wiki|Free-Aiming#reticle]].
 
 
-### List of config functions: ###
-&nbsp;&nbsp;[GFA_ShiftAimVob](#GFA_ShiftAimVob)
-### Related functions that can be used ###
-&nbsp;&nbsp;[GFA_AimVobAttachFX](#GFA_AimVobAttachFX)  
-&nbsp;&nbsp;[GFA_AimVobDetachFX](#GFA_AimVobDetachFX)
+
+<table width="100%">
+<td align="left">
+
+**List of config functions**
+
+[GFA_ShiftAimVob](#GFA_ShiftAimVob)</td></table>
+
+<table width="100%">
+<td align="left">
+
+**Related functions that can be used**
+
+[GFA_AimVobAttachFX](#GFA_AimVobAttachFX)  
+[GFA_AimVobDetachFX](#GFA_AimVobDetachFX)</td></table>
 ___
 
 ## GFA_ShiftAimVob ##
