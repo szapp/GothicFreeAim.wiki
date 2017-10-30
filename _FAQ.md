@@ -1,7 +1,7 @@
 [Do balancing issues arise from GFA?](#do-balancing-issues-arise-from-gfa)  
 [Is there an easy way to try and get a feel for this script?](#is-there-an-easy-way-to-try-and-get-a-feel-for-this-script)  
 [How do I install GFA into my scripts?](#how-do-i-install-gfa-into-my-scripts)  
-[It does not work? What now?](#it-does-not-work?-what-now)  
+[It does not work? What now?](#it-does-not-work-what-now)  
 [Why does my game crash?](#why-does-my-game-crash)  
 [What is the deal with the license? May I use GFA in my modification?](#what-is-the-deal-with-the-license?-may-i-use-gfa-in-my-modification)  
 [Why do I have a rock-like texture instead of a reticle on my screen?](#why-do-i-have-a-rock-like-texture-instead-of-a-reticle-on-my-screen)  
