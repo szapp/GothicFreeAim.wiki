@@ -1,6 +1,5 @@
-The configuration of this feature is found in the file [config/spells.d](../blob/master/_work/data/Scripts/Content/GFA/config/spells.d).
-
-Adjustments to the reticle for spells can be made in [config/reticle.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticle.d), see [[wiki|Free-Aiming#reticle]].  
+The feature **Free Aiming for Spells** (`GFA_SPELLS`) implements free aiming for spell combat. There is not much room for configuration.
+For adjustments to the reticle for spells, see [[reticle adjustments|Free-Aiming#reticle]].  
 &nbsp;  
 <table><td>
 
@@ -14,7 +13,7 @@ Adjustments to the reticle for spells can be made in [config/reticle.d](../blob/
 
 [GFA_AimVobAttachFX](#gfa_aimvobattachfx)  
 [GFA_AimVobDetachFX](#gfa_aimvobdetachfx)</td></table>
-
+The configuration of this feature is found in the file [config/spells.d](../blob/master/_work/data/Scripts/Content/GFA/config/spells.d).
 ___
 
 ## GFA_ShiftAimVob ##
@@ -41,6 +40,7 @@ func void GFA_AimVobAttachFX(string effectInst)
 :-- | :--
 `effectInst` | VisualFX instance to attach (e.g. `"spellFX_LIGHTSTAR_WHITE"`)
 
+&nbsp;  
 ## GFA_AimVobDetachFX ##
 *This is not a config function. It is a function provided by GFA and can be called from outside.*  
 Detach the visual FX from the aim vob, that was previously spawned with [GFA_AimVobAttachFX](#gfa_aimvobattachfx).
