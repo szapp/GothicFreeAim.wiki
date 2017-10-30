@@ -35,7 +35,7 @@ Free aiming for ranged weapons includes the most sub-features. Here is an unsort
   hit chance is implemented by scattering the shots. This accuracy is scaled with the weapon hit chance in Gothic 2
   and with dexterity in Gothic 1, where a value 100 corresponds to 100% accuracy, which is 0% scattering of shots.
 
-These sub-features are highly [[customizable|Ranged-Combat#wiki-wrapper]]. The above details show the example configuration that is set by default.
+These sub-features are highly [[customizable|Free-Aiming-For-Ranged-Combat#wiki-wrapper]]. The above details show the example configuration that is set by default.
 
 ### Spells
 
@@ -43,13 +43,13 @@ Free aiming for spells allows casting a spells in any direction the reticle is p
 
 Not all spells allow free aiming and hence the display of a reticle and moving while investing or casting. Only spells that affect a focus, but do not require a focus to be cast, support free aiming. Sleep, for example, requires a focus and thus is not supported. Similarly summoning spells, teleport spells, healing spells, light spells and area of effect spells are not supported. Their mechanics remain largely untouched. However, spells like fireball, destroy undead, ice block and a wide range of other spells use free aiming.
 
-There are no further customization options for free aiming with spells, aside from reticle adjustments.
+There are close to no further customization options for [[free aiming with spells|Free-Aiming-For-Ranged-Combat#wiki-wrapper]], aside from [[reticle adjustments|Free-Aiming#reticle]].
 
 ## Re-usable Projectiles
 
 By default, arrows and bolts vanish upon hitting a surface in both Gothic 1 and Gothic 2. Here, however, whether they get stuck in wooden surfaces or bounce off of stone, they remain in the world and can be collected and reused. Additionally, the can be retrieved from the inventories of shot NPCs.
 
-The details of this feature are [[customizable|Re-usable-Projectiles#wiki-wrapper]], e.g. when is a projectile collectable, is it replaced by a "used" projectile.
+The details of this feature are [[customizable|Reusable-Projectiles#wiki-wrapper]], e.g. when is a projectile collectable, is it replaced by a "used" projectile.
 
 > Note, that this feature requires re-balancing the amount of projectiles present in the world. By default, there would be too many, as a large number can be re-used.
 
