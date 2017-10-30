@@ -24,7 +24,7 @@ func int GFA_ShiftAimVob(var int spellID)
 ```
 | | |
 :-- | :--
-`spellID` | Active spell ID (e.g. `SPL_Sleep`)
+`spellID` | Active spell ID (e.g. `SPL_Firebolt`)
 | | |
 return | Distance in centimeters to shift the aim vob along the viewing angle of the camera.
 ___
