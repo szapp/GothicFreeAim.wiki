@@ -19,7 +19,7 @@ The Feature **Free Aiming** (`GFA_RANGED` and/or `GFA_SPELLS`) offers some funda
 &nbsp;&nbsp;&nbsp;&nbsp;[3.2. &nbsp; GFA_AnimateReticleByPercent](#gfa_animatereticlebypercent)</td></table>
 ____
 # Fundamental Settings #
-These settings are static (constants). They are and under no circumstances should be changes during the game. They are general free aiming settings and affect free aiming for both ranged combat and spells.
+These settings are static (constants). They are and under no circumstances should be changed during the game. They are general free aiming settings and affect free aiming for both ranged combat and spells.
 
 The constants can be found in the file [config/settings.d](../blob/master/_work/data/Scripts/Content/GFA/config/settings.d).
 ## GFA_STRAFING ##
