@@ -15,7 +15,8 @@ This project would not have been possible without the following people. Gratitud
         Tandrael<br>
         Tyra<br>
         Fisk2033<br>
-        ErzSchmuggler       </td><td>For their unmatched work, great feedback and enduring participation in the beta test</td></tr>
+        ErzSchmuggler       </td><td>For their unmatched work, great feedback and enduring participation in the beta test<br><br><br><br><br>
+</td></tr>
 </tbody>
 </table>
 
