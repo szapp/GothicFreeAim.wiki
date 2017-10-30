@@ -1,18 +1,14 @@
 The configuration of this feature is found in the file [config/spells.d](../blob/master/_work/data/Scripts/Content/GFA/config/spells.d).
 
-Adjustments to the reticle for spells can be made in [config/reticle.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticle.d), see [[wiki|Free-Aiming#reticle]].
-
-
-
-<table width="100%">
-<td align="left">
+Adjustments to the reticle for spells can be made in [config/reticle.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticle.d), see [[wiki|Free-Aiming#reticle]].  
+&nbsp;  
+<table><td>
 
 **List of config functions**
 
 [GFA_ShiftAimVob](#gfa_shiftaimvob)</td></table>
 
-<table width="100%">
-<td align="left">
+<table><td>
 
 **Related functions that can be used**
 
