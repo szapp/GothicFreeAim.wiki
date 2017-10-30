@@ -36,27 +36,22 @@ You can find the latest release [here](http://github.com/szapp/GothicFreeAim/rel
 
 ### It does not work, what now?
 
-Should the installation of GFA fail, please read through this README.md first. If this does not help, post your
-problem into the mentioned forum thread (see **Contact and Discussion** below) with the following information:
+Should the installation of GFA fail, please make sure you followed the [[installation instructions|Installation-and-Requirements#wiki-wrapper]] correctly. If this does not help, [[share|Contact-and-Discussion#wiki-wrapper]] your problem with the following information:
 
-  - What exaclty is not working: Is the game not launching (list possible parser errors)? Is nothing happing in the game
-    (as if GFA was not installed)? Does the game crash (when and how)?
-  - Attach possible error messages/codes
-  - Attach the zSpy log
+  - What exactly is not working: Is the game not launching (list possible parser errors)? Is nothing happening in the game (as if GFA was not installed)? Does the game crash (when and how)?
+  - Attach possible error messages/codes.
+  - Attach the zSpy log.
   - If possible, please post the output when entering `GFA info` into the F2-ingame-console.
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### Why does my game crash?
 
-See **"It does not work? What now?"**. Additionally, it will be essential to describe your configuration, ideally by
-attaching your files in `freeAim\config\`.
+See ["It does not work, what now?"](#it-does-not-work-what-now). Additionally, it will be essential to describe your configuration, ideally by attaching your files in `GFA\config\`.
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### What is the deal with the license? May I use GFA in my modification?
 
-In the section **Installation** above, I have written what the license implies. Please read it, keep it in mind and
-respect it. If you see a modification making use of this script and not mentioning it in the credits, feel free to
-remind the creator of that mod of the license conditions or report them to me.
+There is a section in on the [[installation requirements wiki page|Installation-and-Requirements#usage-important]] with a description what the license implies. Please read it, keep it in mind and respect it. If you see a modification not mentioning their use of GFA anywhere, feel free to remind the creator of that mod of the license conditions or report them to me.
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### Why do I have a rock-like texture instead of a reticle on my screen?
@@ -67,24 +62,21 @@ You seem to have missed the textures. You can download them
 
 ### I have a great idea for a feature! Could you implement it, please?
 
-See **Future** and **Contact and Discussion** below for more information.
+Your idea might already be possible with the [[extensive configuration|Features-and-Configuration#configuration]] of GFA. If not please [[share|Contact-and-Discussion#wiki-wrapper]] your thoughts and ideas!
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### I have found a bug. How can I report it?
 
-You can report bugs either in the forum thread or to me directly via the information in the section
-**Contact and Discussion** or create a ticket directly here in the Github Issue Tracker. A good bug report should
-include the following information:
+You can report bugs via any of the listed [[contact information|Contact and Discussion#wiki-wrapper]] or create a ticket directly here in the Github Issue Tracker. A good bug report should include the following information:
 
  - Detailed description of what happened.
  - Detailed description of how it happened.
  - Output when entering `GFA info` into the F2-ingame-console.
  - zSpy Log.
  - The Access Violation message (if applicable).
- - Your configuration (attach the files in `freeAim\config\`).
+ - Your configuration (attach the files in `GFA\config\`).
  - Used versions of Ikarus/LeGo.
  - If possible: Your own attempts to isolate and reproduce the bug.
 
 
-If your question is not listed here, please read through this README.md first, before posting into the forum thread or
-asking for help (see **Contact and Discussion**).
+If your question is not listed here, please do not hesitate to [[ask for help|Contact-and-Discussion#wiki-wrapper]]!
