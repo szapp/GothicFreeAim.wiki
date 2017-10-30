@@ -3,7 +3,7 @@ Furthermore the damage behavior of projectiles can be altered. For example, proj
 &nbsp;  
 <table><td>
 
-**List config functions**
+**List of config functions**
 
 [GFA_GetCollisionWithNpc](#gfa_getcollisionwithnpc)  
 [GFA_GetCollisionWithWorld](#gfa_getcollisionwithworld)  
