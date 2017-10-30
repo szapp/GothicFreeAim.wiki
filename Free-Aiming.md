@@ -91,6 +91,9 @@ func void GFA_GetSpellReticle(C_Npc target, int spellID, C_Spell spellInst, int 
 `dist`         | Aiming distance to the next obstacle.
 `returnPtr`    | Instance pointer to the reticle definition.
 ____
+# Reticle Helper Functions #
+These functions are provided by GFA an aid in visualizing the reticle. They may be used in the functions above documented.
+
 ## GFA_AnimateReticleByTime ##
 *This is not a config function. It is a function provided by GFA and can be called from outside.*  
 This function allows animated reticle textures dependent on time.
