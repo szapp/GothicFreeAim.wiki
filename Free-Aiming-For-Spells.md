@@ -33,10 +33,10 @@ func int GFA_ShiftAimVob(var int spellID)
 return | Distance in centimeters to shift the aim vob along the viewing angle of the camera.
 ___
 
-## AimVobAttachFX ##
+## GFA_AimVobAttachFX ##
 *This is not a config function. It is a function provided by GFA and can be called from outside.*  
 Attach a visual FX to the aim vob. This function is never used internally, but is useful for spells that visualize the aim vob.  
-This function should go hand in hand with attaching a visual FX: If you attach an FX, you should make sure to remove the FX, when it is no longer needed.
+This function should go hand in hand with detaching the visual FX ([GFA_AimVobDetachFX](#gfa_detachfx)): If you attach an FX, you should make sure to remove the FX, when it is no longer needed.
 ```C++
 func void GFA_AimVobAttachFX(string effectInst)
 ```
