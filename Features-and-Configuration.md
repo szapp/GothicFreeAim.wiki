@@ -49,4 +49,3 @@ The configuration is grouped by features.
     - [[Collision with World|Custom-Collisions#gfa_getcollisionwithworld]]
     - [[Damage behaviors|Custom-Collisions#gfa_getdamagebehavior]]
 - [[Critical hits|Critical-Hits#wiki-wrapper]]
-- [[Additional settings|Additional-Settings#wiki-wrapper]]
