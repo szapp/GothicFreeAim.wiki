@@ -9,20 +9,20 @@ Adjustments to the reticle for spells can be made in [config/reticle.d](../blob/
 
 **List of config functions**
 
-[GFA_ShiftAimVob](#GFA_ShiftAimVob)</td></table>
+[GFA_ShiftAimVob](#gfa_shiftaimvob)</td></table>
 
 <table width="100%">
 <td align="left">
 
 **Related functions that can be used**
 
-[GFA_AimVobAttachFX](#GFA_AimVobAttachFX)  
-[GFA_AimVobDetachFX](#GFA_AimVobDetachFX)</td></table>
+[GFA_AimVobAttachFX](#gfa_aimvobattachfx)  
+[GFA_AimVobDetachFX](#gfa_aimvobdetachfx)</td></table>
 ___
 
 ## GFA_ShiftAimVob ##
 This function is called continuously while aiming with spells to correct the aim vob position.  
-It should never be of use and should be adjusted for individual spells only. Usually, no spell requires the aim vob to be shifted. Exceptions are spells that utilize the aim vob as target to spawn VFX on it with the functions [GFA_AimVobAttachFX](#GFA_AimVobAttachFX) and [GFA_AimVobDetachFX](#GFA_AimVobDetachFX).
+It should never be of use and should be adjusted for individual spells only. Usually, no spell requires the aim vob to be shifted. Exceptions are spells that utilize the aim vob as target to spawn VFX on it with the functions [GFA_AimVobAttachFX](#gfa_aimvobattachfx) and [GFA_AimVobDetachFX](#gfa_aimvobdetachfx).
 ```C++
 func int GFA_ShiftAimVob(var int spellID)
 ```
@@ -46,7 +46,7 @@ func void GFA_AimVobAttachFX(string effectInst)
 
 ## GFA_AimVobDetachFX ##
 *This is not a config function. It is a function provided by GFA and can be called from outside.*  
-Detach the visual FX from the aim vob, that was previously spawned with [AimVobAttachFX](#AimVobAttachFX).
+Detach the visual FX from the aim vob, that was previously spawned with [GFA_AimVobAttachFX](#gfa_aimvobattachfx).
 ```C++
 func void GFA_AimVobDetachFX()
 ```
