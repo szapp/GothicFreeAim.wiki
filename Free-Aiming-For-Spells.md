@@ -18,6 +18,7 @@ Adjustments to the reticle for spells can be made in [config/reticle.d](../blob/
 
 [GFA_AimVobAttachFX](#gfa_aimvobattachfx)  
 [GFA_AimVobDetachFX](#gfa_aimvobdetachfx)</td></table>
+
 ___
 
 ## GFA_ShiftAimVob ##
@@ -36,7 +37,7 @@ ___
 ## GFA_AimVobAttachFX ##
 *This is not a config function. It is a function provided by GFA and can be called from outside.*  
 Attach a visual FX to the aim vob. This function is never used internally, but is useful for spells that visualize the aim vob.  
-This function should go hand in hand with detaching the visual FX ([GFA_AimVobDetachFX](#gfa_detachfx)): If you attach an FX, you should make sure to remove the FX, when it is no longer needed.
+This function should go hand in hand with detaching the visual FX ([GFA_AimVobDetachFX](#gfa_aimvobdetachfx)): If you attach an FX, you should make sure to remove the FX, when it is no longer needed.
 ```C++
 func void GFA_AimVobAttachFX(string effectInst)
 ```
