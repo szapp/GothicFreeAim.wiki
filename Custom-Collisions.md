@@ -1,4 +1,5 @@
-The configuration of this feature is found in the file [config/collisions.d](../blob/master/_work/data/Scripts/Content/GFA/config/collisions.d).  
+The feature **Custom Collisions** (`GFA_CUSTOM_COLLISIONS`) allows to manipulate the collision behavior of projectiles (arrows and bolts) in ranged combat. It can be customized under what circumstances a projectiles bounces off of a surface, gets stuck in it or breaks on impact. Likewise the hit registration on NPCs can be customized to have projectile vanish or bounce off of an NPC armor instead of causing damage and eliciting an AI reaction.  
+Furthermore the damage behavior of projectiles can be altered. For example, projectiles can be set to never kill, but always only knockout a certain enemy.  
 &nbsp;  
 <table><td>
 
@@ -7,6 +8,7 @@ The configuration of this feature is found in the file [config/collisions.d](../
 [GFA_GetCollisionWithNpc](#gfa_getcollisionwithnpc)  
 [GFA_GetCollisionWithWorld](#gfa_getcollisionwithworld)  
 [GFA_GetDamageBehavior](#gfa_getdamagebehavior)</td></table>
+The configuration of this feature is found in the file [config/collisions.d](../blob/master/_work/data/Scripts/Content/GFA/config/collisions.d).
 ___
 
 ## GFA_GetCollisionWithNpc ##
