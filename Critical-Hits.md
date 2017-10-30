@@ -2,7 +2,7 @@ The feature **Critical Hits** (`GFA_CRITICALHITS`) implements critical hits for 
 &nbsp;  
 <table><td>
 
-**List config functions**
+**List of config functions**
 
 [GFA_GetCriticalHitDefinitions](#gfa_getcriticalhitdefinitions)  
 [GFA_GetCriticalHitAutoAim](#gfa_getcriticalhitautoaim)  
