@@ -2,28 +2,26 @@ The Feature **Free Aiming** (`GFA_RANGED` and/or `GFA_SPELLS`) offers some funda
 &nbsp;  
 <table><td>
 
-**List of setting constants**
+**Contents**  
 
-[GFA_STRAFING](#gfa_strafing)  
-[GFA_NO_AIM_NO_FOCUS](#gfa_no_aim_no_focus)  
-[GFA_ROTATION_SCALE](#gfa_rotation_scale)  
-[GFA_CAMERA_X_SHIFT](#gfa_camera_x_shift)  
-[GFA_DEBUG_CONSOLE](#gfa_debug_console)  
-[GFA_DEBUG_PRINT](#gfa_debug_print)</td></table>
-The constants can be found in the file [config/settings.d](../blob/master/_work/data/Scripts/Content/GFA/config/settings.d).  
-&nbsp;  
-<table><td>
-
-**Reticle Adjustments**
-
-[GFA_GetRangedReticle](#gfa_getrangedreticle)  
-[GFA_GetSpellReticle](#gfa_getspellreticle)  
-&nbsp;  
-[GFA_AnimateReticleByTime](gfa_animatereticlebytime)  
-[GFA_AnimateReticleByPercent](#gfa_animatereticlebypercent)</td></table>
-The configuration of the reticle is found in the file [config/reticle.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticle.d).
+[1. &nbsp; Fundamental Settings](#fundamental-settings)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. &nbsp; GFA_STRAFING](#gfa_strafing)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2. &nbsp; GFA_NO_AIM_NO_FOCUS](#gfa_no_aim_no_focus)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.3. &nbsp; GFA_ROTATION_SCALE](#gfa_rotation_scale)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.4. &nbsp; GFA_CAMERA_X_SHIFT](#gfa_camera_x_shift)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.5. &nbsp; GFA_DEBUG_CONSOLE](#gfa_debug_console)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.6. &nbsp; GFA_DEBUG_PRINT](#gfa_debug_print)  
+[2. &nbsp; Reticle Configuration](#reticle)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1. &nbsp; GFA_GetRangedReticle](#gfa_getrangedreticle)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2. &nbsp; GFA_GetSpellReticle](#gfa_getspellreticle)  
+[3. &nbsp; Reticle Helper Functions](#reticle-helper-functions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[3.1. &nbsp; GFA_AnimateReticleByTime](gfa_animatereticlebytime)  
+&nbsp;&nbsp;&nbsp;&nbsp;[3.2. &nbsp; GFA_AnimateReticleByPercent](#gfa_animatereticlebypercent)</td></table>
 ____
 # Fundamental Settings #
+These settings are static (constants). They are and under no circumstances should be changes during the game. They are general free aiming settings and affect free aiming for both ranged combat and spells.
+
+The constants can be found in the file [config/settings.d](../blob/master/_work/data/Scripts/Content/GFA/config/settings.d).
 ## GFA_STRAFING ##
 Enable/Disable the movement while aiming. This affects both ranged and spell combat, but is only applied to either if free aiming for them is initialized (`GFA_RANGED` and/or `GFA_SPELLS`).
 ## GFA_NO_AIM_NO_FOCUS ##
@@ -48,6 +46,8 @@ class Reticle {
 ```
 GFA already comes with a collection of reticle texture files. Their names are defined as string constants in [config/reticleTextures.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticleTextures.d) for easy usage along with some recommendations. The reticle can be hidden by setting the texture to an empty string.  
 The color can be created with LeGo's [RGBA](http://lego.worldofplayers.de/?Interface#RGBA) function.
+
+The configuration of the reticle is found in the file [config/reticle.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticle.d).
 
 ## GFA_GetRangedReticle ##
 This function is called continuously while aiming with a ranged weapon (bows and crossbows). It allows defining the  reticle texture, size and color at any point in time while aiming, based on a variety of properties.
