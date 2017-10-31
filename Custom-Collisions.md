@@ -19,7 +19,7 @@ The constants can be found in the file [config/settings.d](../blob/master/_work/
 Adjust the collision behavior on NPCs on rebound. That means when the projectile already collided with the world and is currently bouncing off. This constant can take values similar to [GFA_GetCollisionWithNpc](#gfa_getcollisionwithnpc), plus one additional option :
  - `-1` : No collision with NPCs after first collision (the projectile flies/falls through any NPC after collision).
  - `0` : No hit registration (no damage), projectile vanishes when hitting an NPC.
- - `1` : Positive hit registration. Gothic default.
+ - `1` : Positive hit registration. Gothic default, but awkward and can be abused.
  - `2` : No hit registration (no damage), projectile bounces off.
 
 
