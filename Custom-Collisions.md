@@ -1,5 +1,8 @@
 The feature **Custom Collisions** (`GFA_CUSTOM_COLLISIONS`) allows to manipulate the collision behavior of projectiles (arrows and bolts) in ranged combat. It can be customized under what circumstances a projectiles bounces off of a surface, gets stuck in it or breaks on impact. Likewise the hit registration on NPCs can be customized to have projectile vanish or bounce off of an NPC armor instead of causing damage and eliciting an AI reaction.  
-Furthermore the damage behavior of projectiles can be altered. For example, projectiles can be set to never kill, but always only knockout a certain enemy.  
+Furthermore the damage behavior of projectiles can be altered. For example, projectiles can be set to never kill, but always only knockout a certain enemy.
+
+On projectile collision with an NPC or the world, a [["config function"|Features-and-Configuration#configuration]] is called ([GFA_GetCollisionWithNpc](#gfa_getcollisionwithnpc) or [GFA_GetCollisionWithWorld](#gfa_getcollisionwithworld)). Based on the arguments passed to the function, you can return one of several possible collision behaviors. In the case of NPCs this will also allow to remove the projectile on impact to prevent damage (e.g. to disable friendly fire).  
+Additionally, a second config function is called when a projectile collides with an NPC ([GFA_GetDamageBehavior](#gfa_getdamagebehavior)). Again, with the aid of function arguments describing the context, you can return a damage behavior. As described above, this damage behavior may prevent killing a target or perform instant (one-shot) kills or knockouts and allow for interesting weapon features (e.g. a "knockout bow" for thieves).  
 &nbsp;  
 <table><td>
 
@@ -36,8 +39,8 @@ This function is called every time an NPC is hit (positive hit!) by a projectile
 
 **Note:** Unlike most other config functions, this function is also called for NPC shooters!
 
-**Note:** If `GFA_TRUE_HITCHANCE == true`, this function is called for ALL hits (all hits are positive hits).  
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;If `GFA_TRUE_HITCHANCE == false`, this function is called for POSITIVE hits only.
+**Note:** If [`GFA_TRUE_HITCHANCE`](Free-Aiming-For-Ranged-Combat#gfa_true_hitchance) is true, this function is called for ALL hits (all hits are positive hits).  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;If [`GFA_TRUE_HITCHANCE`](Free-Aiming-For-Ranged-Combat#gfa_true_hitchance) is false, this function is called for POSITIVE hits only.
 
 Ideas: 'ineffective' ranged weapons, armor materials immune to arrows, disable friendly-fire, maximum range, ...  
 Examples are given inside the function, but commented out to serve as inspiration of what is possible.
