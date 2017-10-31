@@ -21,10 +21,13 @@ This project would not have been possible without the following people. Sincere 
 </table>
 
 
-Further, the following people provided great feedback and ideas in the beginnings of development.
+Further, the following people provided great feedback and ideas in the beginnings of development or helped somewhere along the way.
 
-Tyra&nbsp; &nbsp;Gorilla&nbsp; &nbsp;Milky-Way&nbsp; &nbsp;Rayzer (Splash)&nbsp; &nbsp;Simon&nbsp; &nbsp;Neconspictor&nbsp; &nbsp;TheBigLeBRUCEky&nbsp; &nbsp;BlackBat&nbsp; &nbsp;MyGamingHD&nbsp; &nbsp;Siemekk&nbsp; &nbsp;Tyrus&nbsp; &nbsp;königsgardist&nbsp; &nbsp;Kardulor&nbsp; &nbsp;Zaphod Beeblebrox
+Tyra &nbsp; &nbsp; Gorilla &nbsp; &nbsp; Milky-Way &nbsp; &nbsp; Rayzer (Splash) &nbsp; &nbsp; Simon &nbsp; &nbsp; gladi1994 &nbsp; &nbsp; Draxes &nbsp; &nbsp; Ska-Ara &nbsp; &nbsp; multichaos &nbsp; &nbsp; TazmanDevil &nbsp; &nbsp; Bonne6 &nbsp; &nbsp; Dada &nbsp; &nbsp; Neconspictor &nbsp; &nbsp; TheBigLeBRUCEky &nbsp; &nbsp; BlackBat &nbsp; &nbsp; MyGamingHD &nbsp; &nbsp; Siemekk &nbsp; &nbsp; Tyrus &nbsp; &nbsp; königsgardist &nbsp; &nbsp; Kardulor &nbsp; &nbsp; Zaphod Beeblebrox
 
 Finally, a big thanks to the lively World of Gothic Community,  
 the mod-teams considering to use of GFA in their projects and anyone playing Gothic with GFA.
 </div>
+
+<br>
+Since not all of the people mentioned here gave their full name, all of them are listed with their alias from the <a href="https://forum.worldofplayers.de/forum/forums/104">World of Gothic DE Forum</a>. Everyone on that list can be found with the provided search function.
