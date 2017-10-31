@@ -1,4 +1,11 @@
-The feature **Critical Hits** (`GFA_CRITICALHITS`) implements critical hits for ranged weapons. The customization allows to define which body parts are weak spots and what happens when a critical hit occurs (event like screen print, sound jingle, additional XP, ...).  
+The feature **Critical Hits** (`GFA_CRITICALHITS`) implements critical hits for ranged weapons. The customization allows to define which body parts are weak spots and what happens when a critical hit occurs (event like screen print, sound jingle, additional XP, ...).
+
+On projectile collision and positive hit registration with an NPC, a [["config function"|Features-and-Configuration#configuration]] is called ([GFA_GetCriticalHitDefinitions](#gfa_getcriticalhitdefinitions)). In this function, based on the hit NPC, the weapon used, the damage, etc., you define a weak spot. This weak spot is defined by the name of the bone of the NPC model (e.g. "Bip01 Head") and a new base damage value (the damage of the weapon, not the final, applied damage).  
+After this function returns the weak spot definition (this can be different every time), the collision with the NPC is checked for the bone ("Was the NPC hit in Bip01 Head?"). If so, the damage will be overwritten with the newly defined damage value and another config function is called ([GFA_StartCriticalHitEvent](#gfa_startcriticalhitevent)). This second function allows to start an event. By default a sound jingle is played and a hit marker is shown briefly to signal the critical hit. If the projectile did not hit the defined bone, the damage will of course not be adjusted and the event function will not be called.
+
+The first part of this implementation differs, if free aiming for ranged weapons is not activated (e.g. disabled in the game menu, or when playing with keyboard controls only) or if the setting constant [`GFA_TRUE_HITCHANCE`](Free-Aiming-For-Ranged-Combat#gfa_true_hitchance) is set to false. If that is the case, the shot cannot be checked for a specific bone of the model and a different config function is called instead ([GFA_GetCriticalHitAutoAim](#gfa_getcriticalhitautoaim)). In this function you can return a critical hit probability, which will be used instead. The event function will be called on positive critical hit.
+
+Keep in mind, that you should always adjust both of these alternatives, because there are players that prefer to play the game keyboard-only or others who might not like free aiming (boring!).  
 &nbsp;  
 <table><td>
 
@@ -13,7 +20,7 @@ ____
 The configuration of this feature is found in the file [config/criticalHit.d](../blob/master/_work/data/Scripts/Content/GFA/config/criticalHit.d).
 
 ## GFA_GetCriticalHitDefinitions ##
-This function is called every time (any kind of) NPC is hit by a projectile (arrows and bolts) to determine, whether a critical hit occurred; but only if free aiming is enabled and `GFA_TRUE_HITCHANCE == true`. For critical hits without free aiming (or scattering) see [GFA_GetCriticalHitAutoAim](#gfa_getcriticalhitautoaim) below.
+This function is called every time (any kind of) NPC is hit by a projectile (arrows and bolts) to determine, whether a critical hit occurred; but only if free aiming is enabled and if [`GFA_TRUE_HITCHANCE`](Free-Aiming-For-Ranged-Combat#gfa_true_hitchance) is set to true. For critical hits without free aiming (or scattering) see [GFA_GetCriticalHitAutoAim](#gfa_getcriticalhitautoaim) below.
 
 This function here defines the critical hit zone (weak spot) based on the NPC that it hit or the weapon used. A weak spot is defined by the name of a bone of the model and modified damage. This function is dynamic: It is called on every hit and the weak spot and damage can be calculated individually differently every time.
 
@@ -38,7 +45,7 @@ func void GFA_GetCriticalHitDefinitions(C_Npc target, C_Item weapon, int talent,
 
 &nbsp;  
 ## GFA_GetCriticalHitAutoAim ##
-This function is called every time (any kind of) NPC is hit by a projectile (arrows and bolts) to determine, whether a critical hit occurred; **but only if free aiming is disabled, not active (game settings) or** `GFA_TRUE_HITCHANCE == false`. For critical hits with free aiming see [GFA_GetCriticalHitDefinitions](#gfa_getcriticalhitdefinitions) above.
+This function is called every time (any kind of) NPC is hit by a projectile (arrows and bolts) to determine, whether a critical hit occurred; **but only if free aiming is disabled, not active (game settings) or** [`GFA_TRUE_HITCHANCE`](Free-Aiming-For-Ranged-Combat#gfa_true_hitchance) is set to false. For critical hits with free aiming see [GFA_GetCriticalHitDefinitions](#gfa_getcriticalhitdefinitions) above.
 
 This function here allows to define a critical hit chance even for the standard auto aiming. Although not existing in the original Gothic 2, this is important here to balance the damage output between free aiming and auto aiming, as the player can switch between them anytime during a running game in the game menu.
 
