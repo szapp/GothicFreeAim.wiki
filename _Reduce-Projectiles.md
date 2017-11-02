@@ -30,6 +30,7 @@ The only thing left to do is to adjust the trade inventories if your mod has the
 To use this script you will need the **Broadcast** scripts written by Sektenspinner available [here](https://forum.worldofplayers.de/forum/threads/775333?p=17232705).
 
 ### The Script
+Explanation on how to use the function is below.
 ```D
 /* Fraction of remaining projectiles, e.g 0.2 to remove 80% of the projectiles  */
 var float _projectileReduceToFraction;
@@ -114,7 +115,30 @@ func void reduceItemsInInventory(var C_Npc slf) {
     };
 };
 ```
-Additionally, it is recommended to remove any trace of the projectiles from the NPC instance scripts. The engine automatically creates the respective munition for an NPC if they have a ranged weapon the first time they are initialized. In the scope of the **Re-usable Projectile** feature this number of automatically created projectiles has been adjusted to five (by default 50).
+The function `reduceItemsInInventory` will be called for all NPCs including the player when called with
+```D
+_projectileReduceToFraction = 0.2;
+DoForAll(reduceItemsInInventory);
+```
+The variable `_projectileReduceToFraction` should be set to the desired fraction of remaining projectiles. Recommended is `0.2` (20% of the projectiles will remain). This might sound like it is way too little, but this value was tested thoroughly.
+
+This call should be performed at the end of the initialization of each world - **only once** for each world:
+```D
+func void Init_World1 ()
+{
+    // ...
+
+    var int reduceOnce;
+    if (!reduceOnce) {
+        _projectileReduceToFraction = 0.2;
+        DoForAll(reduceItemsInInventory);
+
+        reduceOnce = TRUE;
+    };
+};
+```
+
+Additionally, it is recommended to remove any trace of the projectiles from the NPC instance scripts. The engine automatically creates the respective munition for an NPC the first time they are initialized if they have a ranged weapon. In the scope of the **Re-usable Projectile** feature this number of automatically created projectiles has been adjusted to five (by default 50).
 
 Nevertheless, the above script should still be used, as it also adjusts the already spawned trading inventories in game saves (should this change come in a patch to an already released modification).
 
