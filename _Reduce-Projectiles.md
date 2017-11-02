@@ -124,7 +124,7 @@ The variable `_projectileReduceToFraction` should be set to the desired fraction
 
 This call should be performed at the end of the initialization of each world - **only once** for each world:
 ```D
-func void Init_World1 ()
+func void Init_World1()
 {
     // ...
 
