@@ -17,11 +17,11 @@ Command              | Description
 
 
 ## Output to zSpy
-When the constant [[`GFA_DEBUG_PRINT`|Free-Aiming#gfa_debug_print]] is true, or it is enabled by console command, see [above](#console-commands), additional information is printed to the zSpy for debugging.
+When the constant [`GFA_DEBUG_PRINT`](Free-Aiming#gfa_debug_print) is true, or it is enabled by console command, see [above](#console-commands), additional information is printed to the zSpy for debugging.
 - Information about shots from bows and crossbows at time of shooting, containing
     - Aiming distance (meters)
     - Draw force (percent)
-    - Accuracy (percent) and resulting scatter (degrees of deviation in visual angle) *OR* hit chance (depending on whether [[`GFA_TRUE_HITCHANCE`|Free-Aiming#gfa_true_hitchance]] is enabled or disabled)
+    - Accuracy (percent) and resulting scatter (degrees of deviation in visual angle) *OR* hit chance (depending on whether [`GFA_TRUE_HITCHANCE`](Free-Aiming#gfa_true_hitchance) is enabled or disabled)
     - Recoil (percent)
     - Adjusted base damage and original base damage
 
