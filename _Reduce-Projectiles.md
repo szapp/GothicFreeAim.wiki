@@ -438,8 +438,6 @@ You can download the complete script [here](scripts/reduceItems.d).
 
 Have it parsed before the `Startup.d` and add the code below at the end of __each__ `Init_*`-function (except for the sub functions!) in the `Startup.d`.
 ```D
-func void Init_World1()
-{
     // ...
 
     var int reduceOnce;
@@ -458,5 +456,4 @@ func void Init_World1()
 
         reduceOnce = TRUE;
     };
-};
 ```
