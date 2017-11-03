@@ -442,7 +442,7 @@ func void Init_World1()
 # Complete Script
 You can download the complete script [here](scripts/reduceItems.d).
 
-Have it parsed before the `Startup.d` and add the code below at the end of __each__ `Init_*`-function (except for the sub functions!) in the `Startup.d`.
+Have it parsed before the `Startup.d` and add the code below at the end of **each** `Init_*`-function (except the `Init_Global` and the `Init_Sub_*`-functions!) in the `Startup.d`.
 ```D
     // ...
 
