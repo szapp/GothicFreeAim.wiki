@@ -150,8 +150,6 @@ While the contents of chests and containers is typically set in the Spacer, it c
  * Remove instances from containers (chests)
  */
 func void reduceItemsInContainers(var int itemInst, var int minimumAmount, var float keepFraction) {
-    var string itemStr; itemStr = MEM_ReadString(MEM_GetSymbolByIndex(itemInst));
-
     // Gothic 1
     const int zCWorld__SearchVobListByBaseClass_G1 =  6250016; //0x5F5E20
     const int oCMobContainer__classDef_G1          =  9285504; //0x8DAF80
@@ -161,6 +159,9 @@ func void reduceItemsInContainers(var int itemInst, var int minimumAmount, var f
     const int zCWorld__SearchVobListByBaseClass_G2 =  6439712; //0x624320
     const int oCMobContainer__classDef_G2          = 11212976; //0xAB18B0
     const int oCMobContainer__Remove_G2            =  7495664; //0x725FF0
+
+    // Item instance name
+    var string itemStr; itemStr = MEM_ReadString(MEM_GetSymbolByIndex(itemInst));
 
     // Create array that will contain all containers in the current world
     var int vobListPtr;  vobListPtr = MEM_ArrayCreate();
@@ -284,7 +285,7 @@ func void Init_World1()
 
         // Containers
         reduceItemsInContainers(ItRw_Arrow, 2, 0.2); // ItAmArrow for Gothic 1
-        reduceItemsInContainers(ItRw_Bolt,  2, 0.2);  // ItAmBolt for Gothic 1
+        reduceItemsInContainers(ItRw_Bolt,  2, 0.2); // ItAmBolt for Gothic 1
 
         reduceOnce = TRUE;
     };
@@ -292,10 +293,169 @@ func void Init_World1()
 ```
 
 # World
+For removing the projectiles that are lying in the world, the script below does not allow much adjustment regarding the number of kept instances. It merely leaves one instance in proximity of a certain way point. This means that if five projectiles are placed near a way point "WP_XYZ" all but one of them will be removed.
+```D
+/*
+ * Remove instances from world (all but one per way point)
+ */
+func void reduceItemsInWorld(var int itemInst) {
+    // Addresses
+    const int zCWayNet__GetNearestWaypoint_G1 = 7354960; //0x703A50
+    const int zCWayNet__GetNearestWaypoint_G2 = 8050272; //0x7AD660
 
-ToDo
+    // Item instance name
+    var string itemStr; itemStr = MEM_ReadString(MEM_GetSymbolByIndex(itemInst));
+
+    // Get array of instance that are lying in the world
+    var int itemArrayPtr; itemArrayPtr = MEM_SearchAllVobsByName(itemStr);
+    var zCArray itemArray; itemArray = _^(itemArrayPtr);
+
+    // Print some info to the zSpy
+    var int s; s = SB_New();
+    SB("Found ");
+    SBi(itemArray.numInArray);
+    SB(" ");
+    SB(itemStr);
+    SB(" instances.");
+    MEM_Info(SB_ToString());
+    SB_Clear();
+
+    // Create array to remember number of instances near each way point
+    var int wpArrayPtr; wpArrayPtr = MEM_ArrayCreate();
+    var zCArray wpArray; wpArray = _^(wpArrayPtr);
+    wpArray.numAlloc = itemArray.numInArray; // Worst case scenario
+    wpArray.array = MEM_Alloc(wpArray.numAlloc * sizeof_zString);
+
+    // Iterate over found instances
+    repeat(i, itemArray.numInArray); var int i;
+        var int vobPtr; vobPtr = MEM_ReadIntArray(itemArray.array, i);
+        if (!vobPtr) {
+            continue;
+        };
+        var zCVob vob; vob = _^(vobPtr);
+
+        // Get position of instance
+        var int pos[3];
+        pos[0] = vob.trafoObjToWorld[3];
+        pos[1] = vob.trafoObjToWorld[7];
+        pos[2] = vob.trafoObjToWorld[11];
+        
+        // Retrieve nearest way point
+        var int posPtr; posPtr = _@(pos);
+        var int wayNetPtr; wayNetPtr = MEM_World.wayNet;
+        const int call = 0;
+        if (CALL_Begin(call)) {
+            CALL_PutRetValTo(_@(wpPtr));
+            CALL__fastcall(_@(wayNetPtr), _@(posPtr), MEMINT_SwitchG1G2(zCWayNet__GetNearestWaypoint_G1,
+                                                                        zCWayNet__GetNearestWaypoint_G2));
+            call = CALL_End();
+        };
+
+        // Get way point name
+        var int wpPtr;
+        var string nearestWp;
+        if (wpPtr) {
+            var zCWaypoint wp; wp = _^(wpPtr);
+            nearestWp = wp.name;
+        } else {
+            nearestWp = "";
+        };
+
+        // Decide which items to delete
+        var int matchedWp; matchedWp = FALSE;
+
+        // Iterate over all previously collected way points
+        repeat(j, wpArray.numInArray); var int j;
+            // If there is already an instance near that way point, remove it
+            if (Hlp_StrCmp(MEM_ReadStringArray(wpArray.array, j), nearestWp)) {
+                matchedWp = TRUE;
+                Wld_RemoveItem(vob);
+                break;
+            };
+        end;
+
+        // If this is the first instance near that way point, remember the way point
+        if (!matchedWp) {
+            MEM_WriteStringArray(wpArray.array, wpArray.numInArray, nearestWp);
+            wpArray.numInArray += 1;
+
+            // Output some info
+            SB("  (");
+            SBi(wpArray.numInArray);
+            SB(") Remove all but one instance in proximity of ");
+            SB(nearestWp);
+            SB(".");
+            MEM_Info(SB_ToString());
+            SB_Clear();
+        };
+    end;
+
+    // Output summary
+    SB("Removed ");
+    SBi(itemArray.numInArray-wpArray.numInArray-rescued);
+    SB(" out of ");
+    SBi(itemArray.numInArray);
+    SB(" ");
+    SB(itemStr);
+    SB(" instances, kept ");
+    SBi(wpArray.numInArray+rescued);
+    SB(".");
+    MEM_Info(SB_ToString());
+    SB_Destroy();
+
+    // Free item arrays
+    MEM_ArrayFree(wpArrayPtr);
+    MEM_ArrayFree(itemArrayPtr);
+};
+```
+As for the NPC inventories and containers, this script should be called at the end of the initialization of each world - **only once** for each world:
+```D
+func void Init_World1()
+{
+    // ...
+
+    var int reduceOnce;
+    if (!reduceOnce) {
+        // NPC inventories
+        _projectileReduceToFraction = 0.2;
+        DoForAll(reduceItemsInInventory);
+
+        // Containers
+        reduceItemsInContainers(ItRw_Arrow, 2, 0.2); // ItAmArrow for Gothic 1
+        reduceItemsInContainers(ItRw_Bolt,  2, 0.2); // ItAmBolt for Gothic 1
+
+        // Loose items in the world
+        reduceItemsInWorld(ItRw_Arrow); // ItAmArrow for Gothic 1
+        reduceItemsInWorld(ItRw_Bolt);  // ItAmBolt for Gothic 1
+
+        reduceOnce = TRUE;
+    };
+};
+```
 
 # Complete Script
+You can download the complete script [here](scripts/reduceItems.d).
+Have it parsed before the `Startup.d` and add the code below at the end of each `Init_*`-function (except for the sub functions!).
+```D
+func void Init_World1()
+{
+    // ...
 
-ToDo
+    var int reduceOnce;
+    if (!reduceOnce) {
+        // NPC inventories
+        _projectileReduceToFraction = 0.2;
+        DoForAll(reduceItemsInInventory);
 
+        // Containers
+        reduceItemsInContainers(ItRw_Arrow, 2, 0.2); // ItAmArrow for Gothic 1
+        reduceItemsInContainers(ItRw_Bolt,  2, 0.2); // ItAmBolt for Gothic 1
+
+        // Loose items in the world
+        reduceItemsInWorld(ItRw_Arrow); // ItAmArrow for Gothic 1
+        reduceItemsInWorld(ItRw_Bolt);  // ItAmBolt for Gothic 1
+
+        reduceOnce = TRUE;
+    };
+};
+```
