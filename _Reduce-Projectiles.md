@@ -130,6 +130,8 @@ func void Init_World1()
 
     var int reduceOnce;
     if (!reduceOnce) {
+        MEM_Info("Reduce the number of projectiles in this world (once).");
+
         // NPC inventories
         _projectileReduceToFraction = 0.2;
         DoForAll(reduceItemsInInventory);
@@ -279,6 +281,8 @@ func void Init_World1()
 
     var int reduceOnce;
     if (!reduceOnce) {
+        MEM_Info("Reduce the number of projectiles in this world (once).");
+
         // NPC inventories
         _projectileReduceToFraction = 0.2;
         DoForAll(reduceItemsInInventory);
@@ -416,6 +420,8 @@ func void Init_World1()
 
     var int reduceOnce;
     if (!reduceOnce) {
+        MEM_Info("Reduce the number of projectiles in this world (once).");
+
         // NPC inventories
         _projectileReduceToFraction = 0.2;
         DoForAll(reduceItemsInInventory);
@@ -442,6 +448,8 @@ Have it parsed before the `Startup.d` and add the code below at the end of __eac
 
     var int reduceOnce;
     if (!reduceOnce) {
+        MEM_Info("Reduce the number of projectiles in this world (once).");
+
         // NPC inventories
         _projectileReduceToFraction = 0.2;
         DoForAll(reduceItemsInInventory);
