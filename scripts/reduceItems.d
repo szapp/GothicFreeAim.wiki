@@ -35,6 +35,7 @@ func void reduceItemsInInventory(var C_Npc slf) {
     var int numArrows; numArrows = Npc_HasItems(slf, arrowInst);
     var int numBolts;  numBolts  = Npc_HasItems(slf, boltInst);
     var int reduceTo;
+    var int s;
 
     // Reduce for player only once ever!
     var int gotPlayer;
@@ -134,7 +135,7 @@ func void reduceItemsInContainers(var int itemInst, var int minimumAmount, var f
     var int s; s = SB_New();
     SB("Number of chests in this world: ");
     SBi(vobList.numInArray);
-    SB(", keep");
+    SB(", keep ");
     SBf(mulf(castToIntf(keepFraction), mkf(100)));
     SB("% of all contained ");
     SB(itemStr);
@@ -318,13 +319,13 @@ func void reduceItemsInWorld(var int itemInst) {
 
     // Output summary
     SB("Removed ");
-    SBi(itemArray.numInArray-wpArray.numInArray-rescued);
+    SBi(itemArray.numInArray-wpArray.numInArray);
     SB(" out of ");
     SBi(itemArray.numInArray);
     SB(" ");
     SB(itemStr);
     SB(" instances, kept ");
-    SBi(wpArray.numInArray+rescued);
+    SBi(wpArray.numInArray);
     SB(".");
     MEM_Info(SB_ToString());
     SB_Destroy();
