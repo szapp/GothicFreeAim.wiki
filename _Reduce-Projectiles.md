@@ -130,6 +130,7 @@ func void Init_World1()
 
     var int reduceOnce;
     if (!reduceOnce) {
+        // NPC inventories
         _projectileReduceToFraction = 0.2;
         DoForAll(reduceItemsInInventory);
 
@@ -143,8 +144,152 @@ Additionally, it is recommended to remove any trace of the projectiles from the 
 Nevertheless, the above script should still be used, as it also adjusts the already spawned trading inventories in game saves (should this change come in a patch to an already released modification).
 
 # Chests and Containers
+While the contents of chests and containers is typically set in the Spacer, it can be manipulated from the script. Much like the above script of NPC inventories, the script below iterates over all containers in the current world and removes a fraction of items of a given instance.
+```D
+/*
+ * Remove instances from containers (chests)
+ */
+func void reduceItemsInContainers(var int itemInst, var int minimumAmount, var float keepFraction) {
+    var string itemStr; itemStr = MEM_ReadString(MEM_GetSymbolByIndex(itemInst));
 
-ToDo
+    // Gothic 1
+    const int zCWorld__SearchVobListByBaseClass_G1 =  6250016; //0x5F5E20
+    const int oCMobContainer__classDef_G1          =  9285504; //0x8DAF80
+    const int oCMobContainer__Remove_G1            =  6831792; //0x683EB0
+
+    // Gothic 2
+    const int zCWorld__SearchVobListByBaseClass_G2 =  6439712; //0x624320
+    const int oCMobContainer__classDef_G2          = 11212976; //0xAB18B0
+    const int oCMobContainer__Remove_G2            =  7495664; //0x725FF0
+
+    // Create array that will contain all containers in the current world
+    var int vobListPtr;  vobListPtr = MEM_ArrayCreate();
+    var zCArray vobList; vobList    = _^(vobListPtr);
+
+    // Search containers and fill the array
+    var int vobTreePtr; vobTreePtr = _@(MEM_Vobtree);
+    var int worldPtr;   worldPtr   = _@(MEM_World);
+    var int classDef;   classDef   = MEMINT_SwitchG1G2(oCMobContainer__classDef_G1, oCMobContainer__classDef_G2);
+    const int call = 0;
+    if (CALL_Begin(call)) {
+        CALL_PtrParam(_@(vobTreePtr));
+        CALL_PtrParam(_@(vobListPtr));
+        CALL_PtrParam(_@(classDef));
+        CALL__thiscall(_@(worldPtr), MEMINT_SwitchG1G2(zCWorld__SearchVobListByBaseClass_G1,
+                                                       zCWorld__SearchVobListByBaseClass_G2));
+        call = CALL_End();
+    };
+
+    // Print some info to the zSpy
+    var int s; s = SB_New();
+    SB("Number of chests in this world: ");
+    SBi(vobList.numInArray);
+    SB(", keep");
+    SBf(mulf(castToIntf(keepFraction), mkf(100)));
+    SB("% of all contained ");
+    SB(itemStr);
+    SB(" instances.");
+    MEM_Info(SB_ToString());
+    SB_Clear();
+
+    // Reset counters
+    var int totalInstances; totalInstances = 0;
+    var int totalRemoved;   totalRemoved   = 0;
+
+    // Iterate over all containers
+    repeat(i, vobList.numInArray); var int i;
+        var int containerPtr; containerPtr = MEM_ReadIntArray(vobList.array, i);
+        var oCMobContainer container; container = _^(containerPtr);
+        var int containerListPtr; containerListPtr = container.containList_next;
+
+        // Reset counters
+        var int keep;       keep       = 0;
+        var int removed;    removed    = 0;
+        var int origAmount; origAmount = 0;
+
+        // Iterate over contents of this container
+        while(containerListPtr);
+            var zCListSort containerList; containerList = _^(containerListPtr);
+            containerListPtr = containerList.next;
+
+            // Get next item
+            var int itemPtr; itemPtr = containerList.data;
+            var oCItem item; item = _^(itemPtr);
+
+            // Compare item instance
+            if (item.instanz == itemInst) {
+                origAmount = item.amount;
+                keep = roundf(mulf(mkf(item.amount), castToIntf(keepFraction)));
+                
+                // Keep at least minimumAmount instances
+                if (keep < minimumAmount) {
+                    keep = minimumAmount;
+                };
+                item.amount = keep;
+
+                // If none are left, remove all
+                if (item.amount < 1) {
+                    const int call2 = 0;
+                    if (CALL_Begin(call2)) {
+                        CALL_PtrParam(_@(itemPtr));
+                        CALL__thiscall(_@(containerPtr), MEMINT_SwitchG1G2(oCMobContainer__Remove_G1,
+                                                                           oCMobContainer__Remove_G2));
+                        call2 = CALL_End();
+                    };
+
+                    // Update the number of removed instances
+                    removed = origAmount;
+                } else {
+                    removed = origAmount - keep;
+                };
+                break;
+            };
+        end;
+
+        // Update counters
+        if (origAmount) {
+            totalInstances += origAmount;
+            totalRemoved   += removed;
+        };
+    end;
+
+    // Free container array
+    MEM_ArrayFree(vobListPtr);
+
+    // Output summary
+    SB("Removed ");
+    SBi(totalRemoved);
+    SB(" out of ");
+    SBi(totalInstances);
+    SB(" ");
+    SB(itemStr);
+    SB(" instances, kept ");
+    SBi(totalInstances-totalRemoved);
+    SB(".");
+    MEM_Info(SB_ToString());
+    SB_Destroy();
+};
+```
+As for the NPC inventories, this script should be called at the end of the initialization of each world - **only once** for each world:
+```D
+func void Init_World1()
+{
+    // ...
+
+    var int reduceOnce;
+    if (!reduceOnce) {
+        // NPC inventories
+        _projectileReduceToFraction = 0.2;
+        DoForAll(reduceItemsInInventory);
+
+        // Containers
+        reduceItemsInContainers(ItRw_Arrow, 2, 0.2); // ItAmArrow for Gothic 1
+        reduceItemsInContainers(ItRw_Bolt,  2, 0.2);  // ItAmBolt for Gothic 1
+
+        reduceOnce = TRUE;
+    };
+};
+```
 
 # World
 
