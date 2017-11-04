@@ -39,31 +39,31 @@ These sub-features are highly [[customizable|Free-Aiming-For-Ranged-Combat#wiki-
 
 ### Spells
 
-Free aiming for spells allows casting a spells in any direction the reticle is pointing into. Spells travel directly towards the reticle without gravity or varying accuracy (like it is found in [free aiming for ranged weapons](#ranged-combat)).
+Free aiming for spells allows casting a spells in any direction the reticle is pointing into. Spells travel directly towards the reticle without gravity or varying accuracy (like it is found in [free aiming for ranged weapons](#ranged-combat)). While aiming or investing a spell, the player is free to move.
 
-Not all spells allow free aiming and hence the display of a reticle and moving while investing or casting. Only spells that affect a focus, but do not require a focus to be cast, support free aiming. Sleep, for example, requires a focus and thus is not supported. Similarly summoning spells, teleport spells, healing spells, light spells and area of effect spells are not supported. Their mechanics remain largely untouched. However, spells like fireball, destroy undead, ice block and a wide range of other spells use free aiming.
+Not all spells allow free aiming and hence the display of a reticle and moving while investing or casting. Only spells that affect a focus, but do not require a focus to be cast, support free aiming. Sleep, for example, requires a focus and thus is not supported. Similarly summoning spells, teleport spells, healing spells, light spells and area of effect spells are not supported; yet they allow free movement while investing or casting. Otherwise their mechanics remain largely untouched. However, spells like fireball, destroy undead, ice block and a wide range of other spells use free aiming.
 
 There are close to no further customization options for [[free aiming with spells|Free-Aiming-For-Ranged-Combat#wiki-wrapper]], aside from [[reticle adjustments|Free-Aiming#reticle]].
 
 ## Re-usable Projectiles
 
-By default, arrows and bolts vanish upon hitting a surface in both Gothic 1 and Gothic 2. Here, however, whether they get stuck in wooden surfaces or bounce off of stone, they remain in the world and can be collected and reused. Additionally, the can be retrieved from the inventories of shot NPCs.
+In both Gothic 1 and Gothic 2, arrows and bolts vanish upon hitting a surface by default. Here, however, whether they get stuck in wooden surfaces or bounce off of stone, they remain in the world and can be collected and reused. Additionally, the can be retrieved from the inventories of shot NPCs.
 
-The details of this feature are [[customizable|Reusable-Projectiles#wiki-wrapper]], e.g. when is a projectile collectable, is it replaced by a "used" projectile.
+The details of this feature are [[customizable|Reusable-Projectiles#wiki-wrapper]], e.g. conditions under which a projectile is collectable or it may be replaced by a "used" or broken projectile.
 
-> Note, that this feature requires re-balancing the amount of projectiles present in the world. By default, there would be too many, as a large number can be re-used. More information and a script that re-balances this easily is provided [[here|Reduce-Projectiles#wiki-wrapper]].
+> Note that this feature requires re-balancing the amount of projectiles present in the world. By default, there would be too many, as a large number can be re-used. More information and a script that re-balances this easily is provided [[here|Reduce-Projectiles#wiki-wrapper]].
 
 ## Custom Collisions
 
-By default, arrows and bolts always vanish on impact in Gothic 1. In Gothic 2, they additionally bounce off of certain surfaces or may get stuck in wooden surfaces. The feature here in itself essentially only implements this behavior for Gothic 1.
+In Gothic 1 arrows and bolts always vanish on impact. In Gothic 2 they additionally bounce off of certain surfaces or may get stuck in wooden surfaces. This feature implements this behavior for Gothic 1, alongside collision sounds.  Furthermore, this feature allows to define the damage behavior of projectiles. With this it is, for example, possible to design arrows that cause a one-shot knockout or one-shot kill.
 
-The real power of the feature (for both Gothic 1 and Gothic 2), however, lies in its [[customization|Custom-Collisions#wiki-wrapper]]. It is possible to design collision behavior rules by surface material and texture and to alter hit registration on NPCs.
+The power of the feature lies in its [[customization|Custom-Collisions#wiki-wrapper]]. It is possible to design collision behavior rules by surface material and texture and to alter hit registration on NPCs.
 
 ## Critical Hits
 
-By default critical hits in ranged combat are scaled with the weapon talent in Gothic 1, whereas there are no critical hits for ranged combat in Gothic 2 at all.
+In Gothic 1 critical hits in ranged combat are scaled with the weapon talent, whereas there are no critical hits for ranged combat in Gothic 2 at all by default.
 
-With the ability of free aiming, it is possible to detect critical hits by hitting body parts. In its default configuration, this feature gives a damage multiplier for head shots.  
+With the ability of free aiming and this feature, it is possible to detect critical hits by hitting body parts. In its default configuration, this feature gives a damage multiplier for head shots.  
 In Gothic 2, a critical hit only depends on hitting the weak spot, whereas in Gothic 1 critical hits have to be learned first (weapon skill). For skill level 0, there are no critical hits, for skill level 1 only 50% of the positive hits on a weak spot are registered as critical hits, and for skill level 2 all shots on a weak spot are considered critical hits (as in Gothic 2). This is to keep the incentive to learn the ranged weapon skills.
 
-These critical hit zones (or weak spots) can be individually [[configured|Critical-Hits#wiki-wrapper]] for all NPCs.
+The critical hit zones (or weak spots) can be individually [[configured|Critical-Hits#wiki-wrapper]] for all NPCs.
