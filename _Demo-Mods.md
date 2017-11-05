@@ -5,7 +5,7 @@ It is worth mentioning, that the feature to collect and re-use shot projectiles 
 <table><tbody align="center"><tr><td>
 <img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_DE_600width.png" alt="Gothic - Freies Zielen" /><br>Coming soon!
 </td><td>
-<a href="https://forum.worldofplayers.de/forum/threads/1482039?p=25197786"><img src="https://upload.worldofplayers.de/files10/MqgV4yAImz8UcqB0GFA_TITLE_LARGE_G2_trans___Copy.png" alt="Gothic II - Freies Zielen" /></a>
+<a href="https://forum.worldofplayers.de/forum/threads/1482039?p=25197786"><img src="https://upload.worldofplayers.de/files10/MqgV4yAImz8UcqB0GFA_TITLE_LARGE_G2_trans___Copy.png" alt="Gothic II - Freies Zielen" /></a><br>Coming soon!
 </td></tr></tbody></table>
 
 ## English
