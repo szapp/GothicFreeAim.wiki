@@ -53,3 +53,24 @@ The configuration is grouped by features.
     - [[Collision with World|Custom-Collisions#gfa_getcollisionwithworld]]
     - [[Damage behaviors|Custom-Collisions#gfa_getdamagebehavior]]
 - [[Critical hits|Critical-Hits#wiki-wrapper]]
+
+### Configuration Ideas
+
+Here are a few examples/ideas of what is possible with the configuration.
+- Changing the trajectory of projectiles based on weapon stats, skill level, ...
+- Implementing a learn-able "quick-draw" talent
+- Changing the accuracy based on weapon stats, skill level, draw force, ...
+- Changing the base damage based on accuracy, draw force, skill level, ...
+- Changing the reticle based on draw force, accuracy, aiming distance, opponent, ...
+- Defining individual critical hit zones (body parts as weak spots) based on opponent
+- Changing the damage multiplicator for critical hits based on opponent, weapon, ...
+- Defining events for critical hits, like sound jingles, screen print, hit marker, ...
+- Implementing a head shot counter that gives XP after a certain number of hits
+- Manipulation of friendly-fire for quest party members
+- Defining rules to render certain ranged weapons ineffective for some opponents
+- Defining rules of collision behavior with surface materials
+- Removing or replacing of shot projectiles (to pick up used/broken projectiles)
+- Implementing the need to learn how to regain projectiles from shot NPCs
+- And much more...
+
+Furthermore, GFA can also be used as basis for new features. An example is the spell [blink](https://www.worldofgothic.de/?go=moddb&action=view&fileID=1331) that demonstrates that quite nicely.
