@@ -1,5 +1,6 @@
-The feature **Re-usable Projectiles** (`GFA_REUSE_PROJECTILES`) will make shot projectiles (arrows and bolts) collectable and re-usable. Projectiles will remain in the world and may be picked up. Projectiles may also be collected from shot NPCs' inventories.  
-This feature offers only one config-function. Yet this function is all that is needed.   
+The feature **Re-usable Projectiles** (`GFA_REUSE_PROJECTILES`) will make shot projectiles (arrows and bolts) collectable and re-usable. Projectiles will remain in the world and may be picked up. Projectiles may also be collected from shot NPCs' inventories. For this feature, the number of projectiles available in the world need to be reduced, otherwise this will result in a balancing issue. You can find details and a solution to this issue [[here|Reduce-Projectiles#wiki-wrapper]].
+
+Once a projectile stops moving in the world or an NPC is positively hit, a [["config function"|Features-and-Configuration#configuration]] is called ([GFA_GetUsedProjectileInstance](#gfa_getusedprojectileinstance)). In this function, based on the projectile, the shooter and the NPC that was hit (if any), you can define whether the projectile is removed, exchanged for another or kept as is. This is useful to control the amount of special ammunition (e.g. magical arrows should vanish on impact and should not be re-usable) or to implement a feature about used/broken projectiles that first need to be repaired.
 
 The configuration of this feature is found in the file [config/collectable.d](../blob/master/_work/data/Scripts/Content/GFA/config/collectable.d).
 ____
