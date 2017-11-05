@@ -15,7 +15,7 @@ The features are highly configurable and can be individually enabled or disabled
 
 ## Free Aiming
 
-The core mechanics allows free mouse movement while aiming and shooting in the direction of a displayed reticle. While doing so it is possible for the player to move.
+The core mechanics allows free mouse movement while aiming and shooting in the direction of a displayed reticle with both Gothic-1-controls and Gothic-2-controls. While doing so it is possible for the player to move.
 
 By default, free aiming can be disabled in the game menu at any time. When disabled, Gothic's normal auto aiming takes effect again. This also enables players that prefer to play with keyboard only to keep playing without using free aiming.
 
