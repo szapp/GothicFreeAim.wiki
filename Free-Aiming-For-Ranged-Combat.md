@@ -1,6 +1,11 @@
 The feature **Free Aiming for Ranged Combat** (`GFA_RANGED`) offers quite some configurations regarding damage, recoil, projectile gravity and accuracy adjustments.
 
-For adjustments to the reticle, see [[reticle adjustments|Free-Aiming#reticle]].  
+For adjustments to the reticle, see [[reticle adjustments|Free-Aiming#reticle]].
+
+At time of shooting a ranged weapon, the projectile trajectory is manipulated to fly into the direction of the reticle. Before this takes place, several [["config functions"|Features-and-Configuration#configuration]] are called to aid in this manipulation.  
+The trajectory of the projectile may be influenced by gravity ([GFA_GetDrawForce](#gfa_getdrawforce)) and accuracy ([GFA_GetAccuracy](#gfa_getaccuracy)). These functions are provided with the used weapon and the associated skill value to return suitable values.  
+The damage of the projectile may also be altered ([GFA_GetInitialBaseDamage](#gfa_getinitialbasedamage)). For that the previous two functions may be used to influence the damage.  
+Lastly, the shot may introduce a weapon recoil on the player ([GFA_GetRecoil](#gfa_getrecoil)), which is a vertical rotation of the camera to increase difficulty for rapid aiming and shooting.  
 &nbsp;  
 <table><td>
 
