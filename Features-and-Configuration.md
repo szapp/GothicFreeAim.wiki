@@ -62,6 +62,7 @@ The configuration is grouped by features.
 ### Configuration Ideas
 
 Here are a few examples/ideas of what is possible with the configuration.
+- Implementing ranged weapons that do one-shot kills or one-shot knockouts
 - Changing the trajectory of projectiles based on weapon stats, skill level, ...
 - Implementing a learn-able "quick-draw" talent
 - Changing the accuracy based on weapon stats, skill level, draw force, ...
