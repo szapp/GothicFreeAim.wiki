@@ -24,6 +24,8 @@ ____
 This variable stores the number of critical hits for a game. It is internally increased and should not be modified. Its use should be purely read-only and may aid in features like critical hit counters.  
 This variable is primarily used to view the shooting statistics in a running game via the console command [`GFA STATS`](Debugging-and-Console-Commands#console-commands).
 
+____
+
 # Config Functions #
 The configuration of this feature is found in the file [config/criticalHit.d](../blob/master/_work/data/Scripts/Content/GFA/config/criticalHit.d).
 
