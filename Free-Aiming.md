@@ -40,12 +40,16 @@ ____
 Some settings have been outsourced into the `Gothic.ini`-file to be made adjustable by the players. They are grouped under the section `[GFA]`. The INI-section and INI-entries are auto generated with their default values when GFA is first used (or if they are missing).
 ```INI
 [GFA]
-freeAimingEnabled=1
-focusUpdateIntervalMS=0
-overwriteControlSchemeRanged=0
-overwriteControlSchemeSpells=0
-```
+freeAimingEnabled=1            ; Equivalent to the menu setting (on/off)
+focusUpdateIntervalMS=0        ; Increase to up to 500 for higher performance (not recommended)
+overwriteControlSchemeRanged=0 ; Override ranged combat controls *)
+overwriteControlSchemeSpells=0 ; Override spell combat controls  *)
 
+; *)
+; 0 = Automatic/default: Follow the general control scheme setting from the menu
+; 1 = Override with Gothic 1 controls
+; 2 = Override with Gothic 2 controls
+```
 ____
 # Reticle #
 The reticle is very dynamic as it may change with aiming distance, target focus and may be animated by time or external criteria. A reticle has the following properties kept in the `Reticle` class. You do not have to create or maintain this class in the configuration, but only fill or change its properties in the config functions below.
