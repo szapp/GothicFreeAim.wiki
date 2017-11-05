@@ -1,4 +1,5 @@
-The feature **Free Aiming for Spells** (`GFA_SPELLS`) implements free aiming for spell combat. There is not much room for configuration.  
+The feature **Free Aiming for Spells** (`GFA_SPELLS`) implements free aiming for spell combat. There is not much room for configuration.
+
 For adjustments to the reticle for spells, see [[reticle adjustments|Free-Aiming#reticle]].  
 &nbsp;  
 <table><td>
