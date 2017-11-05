@@ -10,5 +10,6 @@ It is worth mentioning, that the feature to collect and re-use shot projectiles 
 <div align="center">
 <img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_EN_600width.png" alt="Gothic - Freies Zielen" width="40%" /> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 <img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_EN_600width.png" alt="Gothic II - Freies Zielen" width="40%" /></div>
+<br>
 
 The links lead to the release threads in the World of Gothic Forum, where they can be downloaded. All modifications are also available in the [Spine Mod-Manager](https://forum.worldofplayers.de/forum/threads/1499872).
