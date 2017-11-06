@@ -2,6 +2,13 @@ Gothic Free Aim is highly configurable. This wiki page gives an outline of all c
 
 These sub-features can be individually enabled or disabled by [selective initialization](#initialization-by-features) or [extensively configured](#configuration). At the bottom of this page, there are is a [list of configuration examples](#configuration-ideas) to give you some ideas what is possible.
 
+## Required LeGo Packages
+
+Gothic Free Aim will initialize Ikarus and LeGo with the required packages automatically, if they are not already initialized.  
+Alternatively, if you initialize LeGo beforehand, append the initialization with `GFA_LEGO_FLAGS`, like so:
+```D
+LeGo_Init(/* your desired packages */ | GFA_LEGO_FLAGS);
+```
 
 ## Initialization by Features
 
