@@ -27,7 +27,7 @@ func int GFA_ShiftAimVob(var int spellID)
 return | Distance in centimeters to shift the aim vob along the viewing angle of the camera.
 ___
 # Aim Vob Helper Functions #
-These functions are provided by GFA an aid in visualizing the aim vob. They may be used in the functions above documented.
+These functions are provided by GFA and aid in visualizing the aim vob. They may be used in the function documented above.
 ## GFA_AimVobAttachFX ##
 *This is not a config function. It is a function provided by GFA and can be called from outside.*  
 Attach a visual FX to the aim vob. This function is never used internally, but is useful for spells that visualize the aim vob.  
