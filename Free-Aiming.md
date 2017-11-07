@@ -50,7 +50,7 @@ overwriteControlSchemeSpells=0 ; Override spell combat controls  *)
 ; 1 = Override with Gothic 1 controls
 ; 2 = Override with Gothic 2 controls
 ```
-The entries about the control scheme overrides, only take effect in Gothic 2. The differences between the control schemes are explained on the wiki pages for [[ranged combat|Free-Aiming-For-Ranged-Combat#controls]] and [[spells|Free-Aiming-For-Spells#controls]].
+The entries about the control scheme overrides, only take effect in Gothic 2. The differences between the control schemes are explained on the wiki pages for [[ranged combat|Features#ranged-combat]] and [[spells|Features#spells]].
 ____
 # Reticle #
 The reticle is very dynamic as it may change with aiming distance, target focus and may be animated by time or external criteria. A reticle has the following properties kept in the `Reticle` class. You do not have to create or maintain this class in the configuration, but only fill or change its properties in the config functions below.
