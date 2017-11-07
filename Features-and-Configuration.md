@@ -34,10 +34,13 @@ GFA_Init(GFA_RANGED | GFA_CRITICALHITS);                  // Initialize free aim
 
 ### Recommended Initialization
 If you want to implement GFA into your modification without any additional work, it is recommended to initialize it without re-usable projectiles. This feature would require additional tweaking, because you would need to reduce the numbers of arrows and bolts in the world. Otherwise there would be too many (since the player can pick them up again). For more information about the problem and tips and tricks on how to easily re-balance your mod-project including a provided script to use, read on [[here|Reduce-Projectiles#wiki-wrapper]].
-
-Aside from that feature, GFA is well-balanced and does not require any changes on the rest of your mod-project.
 ```D
 GFA_Init(GFA_ALL & ~GFA_REUSE_PROJECTILES);
+```
+Aside from that feature, GFA is well-balanced and does not require any changes on the rest of your mod-project.  
+If you are only interested in free aiming and want no extra features, the recommended initialization is
+```D
+GFA_Init(GFA_RANGED | GFA_SPELLS | GFA_CRITICALHITS);
 ```
 
 ## Configuration
