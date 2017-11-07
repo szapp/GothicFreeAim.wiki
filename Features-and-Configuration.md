@@ -37,7 +37,8 @@ If you want to implement GFA into your modification without any additional work,
 ```D
 GFA_Init(GFA_ALL & ~GFA_REUSE_PROJECTILES);
 ```
-Aside from that feature, GFA is well-balanced and does not require any changes on the rest of your mod-project.  
+Aside from that feature, GFA is well-balanced and does not require any changes on the rest of your mod-project.
+
 If you are only interested in free aiming and want no extra features, the recommended initialization is
 ```D
 GFA_Init(GFA_RANGED | GFA_SPELLS | GFA_CRITICALHITS);
