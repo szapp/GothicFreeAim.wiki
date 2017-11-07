@@ -12,7 +12,7 @@ LeGo_Init(/* your desired packages */ | GFA_LEGO_FLAGS);
 
 ## Initialization by Features
 
-Gothic Free Aim comes various features (besides free aiming itself). These features can be used completely independently, even without using free aiming itself.
+Gothic Free Aim comes with various features (besides free aiming itself). These features can be used completely independently, even without using free aiming itself.
 To use GFA with a selected set of features only, GFA can be initialized with different flags.
 
 Flag                    | Feature
