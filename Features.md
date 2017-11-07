@@ -21,7 +21,8 @@ By default, free aiming can be disabled in the game menu at any time. When disab
 
 ### Ranged Combat
 
-Free aiming in ranged combat works for both Gothic-1-controls and Gothic-2-controls. With the former, the action key is pressed and held to aim and the forward key is used to shoot (as is default). With the later (only available in Gothic 2), the parade key is pressed and held to aim and the action key is used to shoot, usually this comes down to the right and left mouse buttons. The active control scheme for ranged free aiming can be set by the player independent from the global control scheme via [[settings|Free-Aiming#ini-settings]] in the `Gothic.ini`-file.
+Free aiming in ranged combat works for both Gothic-1-controls and Gothic-2-controls. With the former, the action key is pressed and held to aim and the forward key is used to shoot (as is default). With the later (only available in Gothic 2), the parade key is pressed and held to aim and the action key is used to shoot, usually this comes down to the right and left mouse buttons. Based on these key bindings, it is not possible to move forwards while aiming when using the Gothic 1 controls.  
+The active control scheme for ranged free aiming can be set by the player independent from the global control scheme via [[settings|Free-Aiming#ini-settings]] in the `Gothic.ini`-file.  
 
 Free aiming for ranged weapons includes the most sub-features. Here is an unsorted list.
 - **Varying projectile gravity and damage**  
@@ -45,7 +46,8 @@ These sub-features are highly [[customizable|Free-Aiming-For-Ranged-Combat#wiki-
 
 Free aiming with spells allows casting a spells in any direction the reticle is pointing into. Spells travel directly towards the reticle without gravity or varying accuracy (like it is found in [free aiming for ranged weapons](#ranged-combat)). While aiming or investing a spell, the player is free to move.
 
-Free aiming with spells works for both Gothic-1-controls and Gothic-2-controls. With the former, the action key is pressed and held to aim and the forward key is used to shoot (as is default). With the later (only available in Gothic 2), the reticle is shown continuously and the action key is used to shoot. The active control scheme for spells can be set by the player independent from the global control scheme via [[settings|Free-Aiming#ini-settings]] in the `Gothic.ini`-file.
+Free aiming with spells works for both Gothic-1-controls and Gothic-2-controls. With the former, the action key is pressed and held to aim and the forward key is used to shoot (as is default). With the later (only available in Gothic 2), the reticle is shown continuously and the action key is used to shoot. Based on these key bindings, it is not possible to move forwards while aiming when using the Gothic 1 controls. Because there is no segregation of aiming and shooting with the Gothic 2 controls, there, this "aim movement" is active while investing or casting a spell allowing to cast spells while continuing to walk backwards (or any other direction).  
+The active control scheme for spells can be set by the player independent from the global control scheme via [[settings|Free-Aiming#ini-settings]] in the `Gothic.ini`-file.
 
 Not all spells allow free aiming and hence the display of a reticle and moving while investing or casting. Only spells that affect a focus, but do not require a focus to be cast, support free aiming. Sleep, for example, requires a focus and thus is not supported. Similarly summoning spells, teleport spells, healing spells, light spells and area of effect spells are not supported; yet they allow free movement while investing or casting. Otherwise their mechanics remain largely untouched. However, spells like fireball, destroy undead, ice block and a wide range of other spells use free aiming.
 
