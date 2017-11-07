@@ -11,7 +11,7 @@ Keep in mind, that you should always adjust both of these alternatives, because 
 
 **Contents**  
 
-[1. &nbsp; Variables](#config-functions)  
+[1. &nbsp; Variables](#variables)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1. &nbsp; GFA_StatsCriticalHits](#gfa_statscriticalhits)  
 [2. &nbsp; Config Functions](#config-functions)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.1. &nbsp; GFA_GetCriticalHitDefinitions](#gfa_getcriticalhitdefinitions)  
