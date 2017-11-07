@@ -1,6 +1,6 @@
 Gothic Free Aim is highly configurable. This wiki page gives an outline of all configurable sub-features.
 
-These sub-features can be individually enabled or disabled by [selective initialization](#initialization-by-features) or [extensively configured](#configuration). At the bottom of this page, there are is a [list of configuration examples](#configuration-ideas) to give you some ideas what is possible.
+These sub-features can be individually enabled or disabled by [selective initialization](#initialization-by-features) or [extensively configured](#configuration). At the bottom of this page, there is a [list of configuration examples](#configuration-ideas) to give you some ideas what is possible.
 
 ## Required LeGo Packages
 
