@@ -48,7 +48,7 @@ GFA_Init(GFA_RANGED | GFA_SPELLS | GFA_CRITICALHITS);
 
 GFA is compartmentalized into internal mechanics and configuration. These are cleanly separated into two directories ([GFA/_intern/](../blob/master/_work/data/Scripts/Content/GFA/_intern) and [GFA/config/](../blob/master/_work/data/Scripts/Content/GFA/config)). This was done to allow high customizability for mod-teams, while at the same time ensuring stability of the core mechanics.
 
-The way the configuration is incorporated is by designing it as "config functions". These config functions are called from the internal mechanics. The content of these config functions and what they return to the internal mechanics can be freely adjusted. The only restrictions are the function signature and the type of return value. What happens inside the functions is fully up to you and makes up the "configuration".  
+The way the configuration is incorporated is by designing it as "config functions". These config functions are called from the internal mechanics to apply the configuration. The content of these config functions and what they return to the internal mechanics can be freely adjusted. The only restrictions are the function signature and the type of return value. What happens inside the functions is fully up to you and makes up the "configuration".  
 Other settings are offered as constants that can simply be changed.
 
 > To understand more about the internal mechanics of GFA, all functions and their relation to each other have been visualized in a [[project architecture diagram|Project-Architecture#wiki-wrapper]].
