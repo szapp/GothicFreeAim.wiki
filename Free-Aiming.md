@@ -11,12 +11,13 @@ The Feature **Free Aiming** (`GFA_RANGED` and/or `GFA_SPELLS`) offers some funda
 &nbsp;&nbsp;&nbsp;&nbsp;[1.4. &nbsp; GFA_CAMERA_X_SHIFT](#gfa_camera_x_shift)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.5. &nbsp; GFA_DEBUG_CONSOLE](#gfa_debug_console)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.6. &nbsp; GFA_DEBUG_PRINT](#gfa_debug_print)  
-[2. &nbsp; Reticle Configuration](#reticle)  
-&nbsp;&nbsp;&nbsp;&nbsp;[2.1. &nbsp; GFA_GetRangedReticle](#gfa_getrangedreticle)  
-&nbsp;&nbsp;&nbsp;&nbsp;[2.2. &nbsp; GFA_GetSpellReticle](#gfa_getspellreticle)  
-[3. &nbsp; Reticle Helper Functions](#reticle-helper-functions)  
-&nbsp;&nbsp;&nbsp;&nbsp;[3.1. &nbsp; GFA_AnimateReticleByTime](gfa_animatereticlebytime)  
-&nbsp;&nbsp;&nbsp;&nbsp;[3.2. &nbsp; GFA_AnimateReticleByPercent](#gfa_animatereticlebypercent)</td></table>
+[2. &nbsp; INI Settings](#ini-settings)  
+[3. &nbsp; Reticle Configuration](#reticle)  
+&nbsp;&nbsp;&nbsp;&nbsp;[3.1. &nbsp; GFA_GetRangedReticle](#gfa_getrangedreticle)  
+&nbsp;&nbsp;&nbsp;&nbsp;[3.2. &nbsp; GFA_GetSpellReticle](#gfa_getspellreticle)  
+[4. &nbsp; Reticle Helper Functions](#reticle-helper-functions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[4.1. &nbsp; GFA_AnimateReticleByTime](gfa_animatereticlebytime)  
+&nbsp;&nbsp;&nbsp;&nbsp;[4.2. &nbsp; GFA_AnimateReticleByPercent](#gfa_animatereticlebypercent)</td></table>
 ____
 # Fundamental Settings #
 These settings are static (constants). They are and under no circumstances should be changed during the game. They are general free aiming settings and affect free aiming for both ranged combat and spells.
@@ -34,6 +35,22 @@ Set to true, if the free aiming camera (CCamSys_Def script instance) is modified
 Enable [[console commands|Debugging-and-Console-Commands#wiki-wrapper]] (debugging). It is recommended to disable in this in a final mod release.
 ## GFA_DEBUG_PRINT ##
 Disply [[output information to zSpy|Debugging-and-Console-Commands#output-to-zspy]] by default. This can also be enabled via console in a running game, if [`GFA_DEBUG_CONSOLE`](#gfa_debug_console) is enabled.
+____
+# INI Settings #
+Some settings have been outsourced into the `Gothic.ini`-file to be made adjustable by the players. They are grouped under the section `[GFA]`. The INI-section and INI-entries are auto generated with their default values when GFA is first used (or if they are missing).
+```INI
+[GFA]
+freeAimingEnabled=1            ; Equivalent to the menu setting (on/off)
+focusUpdateIntervalMS=0        ; Increase to up to 500 for higher performance (not recommended)
+overwriteControlSchemeRanged=0 ; Override ranged combat controls *)
+overwriteControlSchemeSpells=0 ; Override spell combat controls  *)
+
+; *)
+; 0 = Automatic/default: Follow the general control scheme setting from the menu
+; 1 = Override with Gothic 1 controls
+; 2 = Override with Gothic 2 controls
+```
+The entries about the control scheme overrides, only take effect in Gothic 2. The differences between the control schemes are explained on the wiki pages for [[ranged combat|Features#ranged-combat]] and [[spells|Features#spells]].
 ____
 # Reticle #
 The reticle is very dynamic as it may change with aiming distance, target focus and may be animated by time or external criteria. A reticle has the following properties kept in the `Reticle` class. You do not have to create or maintain this class in the configuration, but only fill or change its properties in the config functions below.

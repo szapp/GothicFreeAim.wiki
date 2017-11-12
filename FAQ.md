@@ -1,6 +1,5 @@
 [What exactly is GFA?](#what-exactly-is-gfa)  
 [How can I try this script package?](#how-can-i-try-this-script-package)  
-[What modifications use GFA?](#what-modifications-use-gfa)  
 [Which of the Gothic games does GFA support?](#which-of-the-gothic-games-does-gfa-support)  
 [Do balancing issues arise from GFA?](#do-balancing-issues-arise-from-gfa)  
 [Is GFA stable?](#is-gfa-stable)  
@@ -21,13 +20,8 @@ GFA stands for Gothic Free Aim. It is a script package (source code) for Gothic 
 
 ### How can I try this script package?
 
-Anyone can try the free aiming by downloading the demo modifications. These extend the normal games of Gothic 1 and Gothic 2. So far these modifications are only available in German language, with English version on the way, to be released soon.  
-You can easily download and try out GFA in the modifications by following the links provided in the [project readme](../#selected-modifications-featuring-gfa).
-<div align="right"><a href="#wiki-wrapper">Back to top</a></div>
-
-### What modifications use GFA?
-
-From the modifications known to use GFA so far, a selected few are listed in the [project readme](../#selected-modifications-featuring-gfa). If you want to add your modification to that list, don't hesitate to [[get in touch|Contact-and-Discussion#wiki-wrapper]].
+Anyone can try the free aiming by downloading the demo modifications. These extend the normal games of Gothic 1 and Gothic 2. So far these modifications are available in German and English language.  
+You can easily download and try out GFA in the modifications by following the [[links|Demo-Mods#wiki-wrapper]] provided.
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### Which of the Gothic games does GFA support?

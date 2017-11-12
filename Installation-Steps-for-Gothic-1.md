@@ -78,7 +78,7 @@ If you omit this, you are stating this was your own work which is effectively vi
     ```
     `GFA_ALL` will enable all features that come with this script package. You can disable features like so
     ```D
-    GFA_Init(GFA_ALL & ~GFA_CRITICALHIT);
+    GFA_Init(GFA_ALL & ~GFA_REUSE_PROJECTILES);
     ```
     Read on [[here|Features-and-Configuration#initialization-by-features]] to find out more about the different
     features.

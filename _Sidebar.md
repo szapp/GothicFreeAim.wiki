@@ -1,6 +1,7 @@
 [[Table of Contents|Home#wiki-content]]  
 [[Features|Features#wiki-wrapper]]  
 [Youtube Trailer](http://www.youtube.com/watch?v=9CrFlxo21Qw)  
+[[Demo Modifications|Demo-Mods#wiki-wrapper]]  
 [[Installation & Requirements|Installation-and-Requirements#wiki-wrapper]]  
  &nbsp; &nbsp; [[Gothic 1|Installation-Steps-for-Gothic-1#wiki-wrapper]]  
  &nbsp; &nbsp; [[Gothic 2|Installation-Steps-for-Gothic-2#wiki-wrapper]]  

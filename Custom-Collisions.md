@@ -104,7 +104,8 @@ func int GFA_GetDamageBehavior(C_Npc target, C_Item weapon, int talent, int isCr
 `isCriticalHit` | States whether the active shit is a critical hit (true/false).
 | | |
 | returns       | The damage behavior, see below.
- - `DO_NOT_KNOCKOUT` : Gothic default: Normal damage, projectiles kill and never knockout (HP != 1).
+ - `DO_NOT_KNOCKOUT` : Normal damage, projectiles kill and never knockout (HP &ne; 1). *default*
  - `DO_NOT_KILL` : Normal damage, projectiles knockout and never kill (HP > 0).
  - `INSTANT_KNOCKOUT` : One shot knockout (1 HP).
  - `INSTANT_KILL` : One shot kill (0 HP).
+ - `NO_CHANGE` : Do not change anything.
