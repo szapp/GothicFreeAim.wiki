@@ -3,18 +3,18 @@ It is worth mentioning, that the feature to collect and re-use shot projectiles 
 
 ## German&nbsp;![](media/flagDE.png)
 <div align="center">
-<img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_DE_600width.png" alt="Gothic - Freies Zielen" width="40%" /> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+<a href="_Release-pending#wiki-wrapper"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_DE_600width.png" alt="Gothic - Freies Zielen" width="40%" /></a> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 <a href="https://forum.worldofplayers.de/forum/threads/1482039?p=25197786"><img src="https://upload.worldofplayers.de/files10/MqgV4yAImz8UcqB0GFA_TITLE_LARGE_G2_trans___Copy.png" alt="Gothic II - Freies Zielen" width="40%" /></a></div>
 
 ## English&nbsp;![](media/flagEN.png)
 <div align="center">
-<img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_EN_600width.png" alt="Gothic - Free Aiming" width="40%" /> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
-<img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_EN_600width.png" alt="Gothic II - Free Aiming" width="40%" /></div>
+<a href="_Release-pending#wiki-wrapper"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_EN_600width.png" alt="Gothic - Free Aiming" width="40%" /></a> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+<a href="_Release-pending#wiki-wrapper"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_EN_600width.png" alt="Gothic II - Free Aiming" width="40%" /></a></div>
 
 ## Polish&nbsp;![](media/flagPL.png)
 <div align="center">
-<img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_PL_600width.png" alt="Gothic - Wolne Celowanie" width="40%" /> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
-<img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_PL_600width.png" alt="Gothic II - Wolne Celowanie" width="40%" /></div>
+<a href="_Release-pending#wiki-wrapper"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_PL_600width.png" alt="Gothic - Wolne Celowanie" width="40%" /></a> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+<a href="_Release-pending#wiki-wrapper"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_PL_600width.png" alt="Gothic II - Wolne Celowanie" width="40%" /></a></div>
 <br>
 
 The links lead to the release threads in the World of Gothic Forum, where they can be downloaded. All modifications are also available in the [Spine Mod-Manager](https://forum.worldofplayers.de/forum/threads/1499872).
