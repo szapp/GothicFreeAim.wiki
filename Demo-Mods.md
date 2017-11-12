@@ -1,4 +1,4 @@
-To get a feel for GFA and its features, it is available as enhancement to original Gothic games. These demo modifications incorporate GFA with its standard configuration and are available with German and English localization.  
+To get a feel for GFA and its features, it is available as enhancement to original Gothic games. These demo modifications incorporate GFA with its standard configuration and are available with German, English and Polish localization.  
 It is worth mentioning, that the feature to collect and re-use shot projectiles introduces a balancing issue ([[details|Reduce-Projectiles#wiki-wrapper]]). This issue has been completely fixed in the demo mods. The script, that fixes this issue in the demo mods can be found [[here|Reduce-Projectiles#wiki-wrapper]] and may be used freely.  
 
 ## German&nbsp;![](media/flagDE.png)
