@@ -8,8 +8,13 @@ It is worth mentioning, that the feature to collect and re-use shot projectiles 
 
 ## English&nbsp;![](https://forum.worldofplayers.de/layouts/gothicneu/flag_eng.gif)
 <div align="center">
-<img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_EN_600width.png" alt="Gothic - Freies Zielen" width="40%" /> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
-<img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_EN_600width.png" alt="Gothic II - Freies Zielen" width="40%" /></div>
+<img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_EN_600width.png" alt="Gothic - Free Aiming" width="40%" /> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+<img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_EN_600width.png" alt="Gothic II - Free Aiming" width="40%" /></div>
+
+## Polish&nbsp;![](https://forum.worldofplayers.de/layouts/gothicneu/flag_pol.gif)
+<div align="center">
+<img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_PL_600width.png" alt="Gothic - Wolne Celowanie" width="40%" /> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+<img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_PL_600width.png" alt="Gothic II - Wolne Celowanie" width="40%" /></div>
 <br>
 
 The links lead to the release threads in the World of Gothic Forum, where they can be downloaded. All modifications are also available in the [Spine Mod-Manager](https://forum.worldofplayers.de/forum/threads/1499872).
