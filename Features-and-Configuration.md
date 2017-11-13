@@ -31,6 +31,7 @@ GFA_Init(GFA_ALL);                                        // Initialize all feat
 GFA_Init(GFA_ALL & ~GFA_REUSE_PROJECTILES & ~GFA_SPELLS); // Initialize all but re-using of projectiles and free aiming for spells
 GFA_Init(GFA_RANGED | GFA_CRITICALHITS);                  // Initialize free aiming for ranged combat and critical hits only
 ```
+If you have features in your mod that require GFA to be properly initialized, you can check if `GFA_Init` was successful with `GFA_INITIALIZED` (true/false).
 
 ### Recommended Initialization
 If you want to implement GFA into your modification without any additional work, it is recommended to initialize it without re-usable projectiles. This feature would require additional tweaking, because you would need to reduce the numbers of arrows and bolts in the world. Otherwise there would be too many (since the player can pick them up again). For more information about the problem and tips and tricks on how to easily re-balance your mod-project including a provided script to use, read on [[here|Reduce-Projectiles#wiki-wrapper]].
