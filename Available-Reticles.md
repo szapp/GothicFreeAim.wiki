@@ -2,8 +2,11 @@ Gothic Free Aim comes with a collection of reticle textures. Some of the reticle
 
 Hovering over the reticles below with your mouse will show their string constant (as defined in [config/reticleTextures.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticleTextures.d)), by which they are identified in the GFA scripts.
 
-&nbsp;
+&nbsp;  
+<div align="center">
 
 ![RETICLE_DOT](http://upload.worldofplayers.de/files10/reticleDot.png) ![RETICLE_CROSSTWO](http://upload.worldofplayers.de/files10/reticleCrossTwo.png) ![RETICLE_CROSSTHREE](http://upload.worldofplayers.de/files10/reticleCrossThree.png) ![RETICLE_CROSSFOUR](http://upload.worldofplayers.de/files10/reticleCrossFour.png) ![RETICLE_X](http://upload.worldofplayers.de/files10/reticleX.png) ![RETICLE_CIRCLE](http://upload.worldofplayers.de/files10/reticleCircle.png) ![RETICLE_CIRCLECROSS](http://upload.worldofplayers.de/files10/reticleCircleCross.png) ![RETICLE_DOUBLECIRCLE](http://upload.worldofplayers.de/files10/reticleDoubleCircle_A.gif)  
 ![RETICLE_PEAK](https://upload.worldofplayers.de/files10/reticlePeak_A1.gif) ![RETICLE_NOTCH](http://upload.worldofplayers.de/files10/reticleNotch_A.gif) ![RETICLE_TRI_IN](http://upload.worldofplayers.de/files10/reticleTriIn_A.gif) ![RETICLE_TRI_IN_DOT](http://upload.worldofplayers.de/files10/reticleTriInDot_A.gif) ![RETICLE_TRI_OUT_DOT](http://upload.worldofplayers.de/files10/reticleTriOutDot_A.gif) ![RETICLE_DROP](http://upload.worldofplayers.de/files10/reticleDrop_A.gif) ![RETICLE_FRAME](http://upload.worldofplayers.de/files10/reticleFrame.png) ![RETICLE_EDGES](http://upload.worldofplayers.de/files10/reticleEdges.png)  
 ![RETICLE_BOWL](http://upload.worldofplayers.de/files10/reticleBowl.png) ![RETICLE_HORNS](http://upload.worldofplayers.de/files10/reticleHorns.png) ![RETICLE_BOLTS](http://upload.worldofplayers.de/files10/reticleBolts.png) ![RETICLE_BLAZE](http://upload.worldofplayers.de/files10/reticleBlaze_.gif) ![RETICLE_WHIRL](http://upload.worldofplayers.de/files10/reticleWhirl_A.gif) ![RETICLE_BRUSH](http://upload.worldofplayers.de/files10/reticleBrush.png) ![RETICLE_SPADES](http://upload.worldofplayers.de/files10/reticleSpades.png) ![RETICLE_SQUIGGLE](http://upload.worldofplayers.de/files10/reticleSquiggle.png)
+
+</div>
