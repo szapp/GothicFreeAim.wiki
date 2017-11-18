@@ -2,7 +2,9 @@ The feature **Custom Collisions** (`GFA_CUSTOM_COLLISIONS`) allows to manipulate
 Furthermore the damage behavior of projectiles can be altered. For example, projectiles can be set to never kill, but always only knockout a certain enemy.
 
 On projectile collision with an NPC or the world, a [["config function"|Features-and-Configuration#configuration]] is called ([GFA_GetCollisionWithNpc](#gfa_getcollisionwithnpc) or [GFA_GetCollisionWithWorld](#gfa_getcollisionwithworld)). Based on the arguments passed to the function, you can return one of several possible collision behaviors. In the case of NPCs this will also allow to remove the projectile on impact to prevent damage (e.g. to disable friendly fire).  
-Additionally, a second config function is called when a projectile collides with an NPC ([GFA_GetDamageBehavior](#gfa_getdamagebehavior)). Again, with the aid of function arguments describing the context, you can return a damage behavior. As described above, this damage behavior may prevent killing a target or perform instant (one-shot) kills or knockouts and allow for interesting weapon features (e.g. a "knockout bow" for thieves).  
+Additionally, a second config function is called when a projectile collides with an NPC ([GFA_GetDamageBehavior](#gfa_getdamagebehavior)). Again, with the aid of function arguments describing the context, you can return a damage behavior. As described above, this damage behavior may prevent killing a target or perform instant (one-shot) kills or knockouts and allow for interesting weapon features (e.g. a "knockout bow" for thieves).
+> Note, that the damage behavior is not compatible with custom damage calculation, like [this](https://forum.worldofplayers.de/forum/threads/1149697?p=19002341). If using different damage calculation, you should have the config function always return `NO_CHANGE`, otherwise strange side-effects may occur.
+
 &nbsp;  
 <table><td>
 
