@@ -100,10 +100,10 @@ func int GFA_GetDamageBehavior(C_Npc target, C_Item weapon, int talent, int isCr
 ```
 | | |
 :-- | :--
-`target`        | The NPC that is hit by the projectile
-`weapon`        | The ranged weapon that the shooter used (might be empty if unequipped immediately!).
-`talent`        | The talent value of the shooter depending on the ranged weapon.
-`isCriticalHit` | States whether the active shit is a critical hit (true/false).
+`target`        | The NPC that is hit by the projectile.
+`weapon`        | The ranged weapon of the player (might be empty if unequipped immediately!).
+`talent`        | The talent value of the player depending on the ranged weapon.
+`isCriticalHit` | States whether the active hit is a critical hit (true/false).
 | | |
 | returns       | The damage behavior, see below.
  - `DO_NOT_KNOCKOUT` : Normal damage, projectiles kill and never knockout (HP &ne; 1). *default*
