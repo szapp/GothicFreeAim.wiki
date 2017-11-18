@@ -4,7 +4,7 @@ Some steps have been taken to make debugging GFA easier and to help with customi
 The below commands can be entered into the in-game console. It is opened in marvin mode (`b` `marvin` `b`) by pressing `F2`.
 
 <table><tbody><th align="left">Command</th><th align="left">Description</th>
-<tr><td width="28%"><a name="cc-gfa-version" /><code>GFA version</code></td><td>Displays the current version of GFA, e.g. "Gothic Free Aim v1.0.0".</td></tr>
+<tr><td width="30%"><a name="cc-gfa-version" /><code>GFA version</code></td><td>Displays the current version of GFA, e.g. "Gothic Free Aim v1.0.0".</td></tr>
 <tr><td><a name="cc-gfa-license" /><code>GFA license</code></td><td>Displays the license information of GFA.</td></tr>
 <tr><td><a name="cc-gfa-info" /><code>GFA info</code></td><td>Displays the enabled features of GFA.</td></tr>
 <tr><td><a name="cc-gfa-stats" /><code>GFA stats</code></td><td>Displays the shooting statistics (shots, shots hit, personal accuracy, critical hits).</td></tr>
