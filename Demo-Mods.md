@@ -3,7 +3,7 @@ To get a feel for GFA and its features, it is available as enhancement to origin
 ## German&nbsp;![](media/flagDE.png)
 <div align="center">
 <a href="_Release-pending#wiki-wrapper"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_DE_600width.png" alt="Gothic - Freies Zielen" width="35%" /></a> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
-<a href="https://forum.worldofplayers.de/forum/threads/?p=25197786"><img src="https://upload.worldofplayers.de/files10/MqgV4yAImz8UcqB0GFA_TITLE_LARGE_G2_trans___Copy.png" alt="Gothic II - Freies Zielen" width="35%" /></a></div>
+<a href="https://forum.worldofplayers.de/forum/threads/?p=25643777"><img src="https://upload.worldofplayers.de/files10/MqgV4yAImz8UcqB0GFA_TITLE_LARGE_G2_trans___Copy.png" alt="Gothic II - Freies Zielen" width="35%" /></a></div>
 
 ## English&nbsp;![](media/flagEN.png)
 <div align="center">
