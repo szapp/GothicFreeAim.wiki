@@ -45,8 +45,8 @@ func void GFA_GetCriticalHitDefinitions(C_Npc target, C_Item weapon, int talent,
 | | |
 :----- | :-----
 `target`     | The NPC that is hit by the projectile.
-`weapon`     | The ranged weapon that the shooter used (might be empty if unequipped immediately!).
-`talent`     | The talent value of the shooter depending on the ranged weapon.
+`weapon`     | The ranged weapon of the player (might be empty if unequipped immediately!).
+`talent`     | The talent value of the player depending on the ranged weapon.
 `damage`     | Base damage (damage of the ranged weapon), not the final damage! This value is an integer float.
 `damageType` | Damage type of the projectile.
 `returnPtr`  | Instance pointer to the weak spot definition.
@@ -67,8 +67,8 @@ func int GFA_GetCriticalHitAutoAim(C_Npc target, C_Item weapon, int talent)
 | | |
 :----- | :-----
 `target` | The NPC that is hit by the projectile.
-`weapon` | The ranged weapon that the shooter used (might be empty if unequipped immediately!).
-`talent` | The talent value of the shooter depending on the ranged weapon.
+`weapon` | The ranged weapon of the player (might be empty if unequipped immediately!).
+`talent` | The talent value of the player depending on the ranged weapon.
 | | |
 returns | Percentage (chance level or hit chance), where 0 is no critical hit ever and and 100 always causes a critical hit. Everything in between is dependent on a respective probability. To disable this feature, simply have the function always return 0.
 
@@ -85,5 +85,5 @@ func void GFA_StartCriticalHitEvent(C_Npc target, C_Item weapon, int freeAimingI
 | | |
 :----- | :-----
 `target`              | The NPC that is hit by the projectile.
-`weapon`              | The ranged weapon that the shooter used (might be empty if unequipped immediately!).
+`weapon`              | The ranged weapon of the player (might be empty if unequipped immediately!).
 `freeAimingIsEnabled` | Indicator whether free aiming is currently active.
