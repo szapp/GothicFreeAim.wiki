@@ -5,15 +5,15 @@ The below commands can be entered into the in-game console. It is opened in marv
 
 Command              | Description
 :------------------- | :----------
-`GFA version`        | Displays the current version of GFA, e.g. "Gothic Free Aim v1.0.0".
-`GFA license`        | Displays the license information of GFA.
-`GFA info`           | Displays the enabled features of GFA.
-`GFA stats`          | Displays the shooting statistics (shots, shots hit, personal accuracy, critical hits).
-`GFA stats reset`    | Reset the shooting statistics to zero.
-`debug GFA zSpy`     | Toggles debugging output in the zSpy, see [below](#output-to-zspy). It sets the constant [`GFA_DEBUG_PRINT`](Free-Aiming#gfa_debug_print). This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
-`debug GFA traceray` | Toggles the visualization of the aim ray and the determined nearest intersection. This should only be useful if the underlying GFA mechanics are modified (which is not recommended). This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
-`debug GFA trajectory` | Toggles the visualization of the trajectory of the last shot projectile that had a collision candidate. This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
-`debug GFA weakspot` | Toggles the visualization of the trajectory of the last shot projectile (same as `debug GFA trajectory` above) and the bounding box of the defined weak spot for the hit target (if any). This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
+<a name="cc-gfa-version" />`GFA version`        | Displays the current version of GFA, e.g. "Gothic Free Aim v1.0.0".
+<a name="cc-gfa-license" />`GFA license`        | Displays the license information of GFA.
+<a name="cc-gfa-info" />`GFA info`           | Displays the enabled features of GFA.
+<a name="cc-gfa-stats" />`GFA stats`          | Displays the shooting statistics (shots, shots hit, personal accuracy, critical hits).
+<a name="cc-gfa-stats-reset" />`GFA stats reset`    | Reset the shooting statistics to zero.
+<a name="cc-debug-gfa-zspy" />`debug GFA zSpy`     | Toggles debugging output in the zSpy, see [below](#output-to-zspy). It sets the constant [`GFA_DEBUG_PRINT`](Free-Aiming#gfa_debug_print). This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
+<a name="cc-debug-gfa-traceray" />`debug GFA traceray` | Toggles the visualization of the aim ray and the determined nearest intersection. This should only be useful if the underlying GFA mechanics are modified (which is not recommended). This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
+<a name="cc-debug-gfa-trajectory" />`debug GFA trajectory` | Toggles the visualization of the trajectory of the last shot projectile that had a collision candidate. This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
+<a name="cc-debug-gfa-weakspot" />`debug GFA weakspot` | Toggles the visualization of the trajectory of the last shot projectile (same as `debug GFA trajectory` above) and the bounding box of the defined weak spot for the hit target (if any). This command requires [`GFA_DEBUG_CONSOLE`](Free-Aiming#gfa_debug_console) to be set to true.
 
 
 ## Output to zSpy
