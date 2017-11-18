@@ -61,7 +61,7 @@ class Reticle {
     var int color;      // zCOLOR
 };
 ```
-GFA already comes with a collection of reticle texture files. Their names are defined as string constants in [config/reticleTextures.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticleTextures.d) for easy usage along with some recommendations. The reticle can be hidden by setting the texture to an empty string.  
+GFA already comes with a [[collection of reticle texture files|Available Reticles#wiki-wrapper]]. The reticle can be hidden by setting the texture to an empty string.  
 The color can be created with LeGo's [RGBA](http://lego.worldofplayers.de/?Interface#RGBA) function.
 
 The configuration of the reticle is found in the file [config/reticle.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticle.d).
