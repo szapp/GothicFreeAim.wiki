@@ -63,15 +63,16 @@ The details of this feature are [[customizable|Reusable-Projectiles#wiki-wrapper
 
 ## Custom Collisions
 
-In Gothic 1 arrows and bolts always vanish on impact. In Gothic 2 they additionally bounce off of certain surfaces or may get stuck in wooden surfaces. This feature implements this behavior for Gothic 1, alongside collision sounds.  Furthermore, this feature allows to define the damage behavior of projectiles. With this it is, for example, possible to design arrows that cause a one-shot knockout or one-shot kill.
+In Gothic 1 arrows and bolts always vanish on impact. In Gothic 2 they additionally bounce off of certain surfaces or may get stuck in wooden surfaces. This feature implements this behavior for Gothic 1, alongside collision sounds.
 
-The power of the feature lies in its [[customization|Custom-Collisions#wiki-wrapper]]. It is possible to design collision behavior rules by surface material and texture and to alter hit registration on NPCs.
+The real power of the feature (for both Gothic 1 and Gothic 2), however, lies in its [[customization|Custom-Collisions#wiki-wrapper]]. It is possible to design collision rules by surface material and texture and to alter hit registration on NPCs.
 
 ## Critical Hits
 
 In Gothic 1 critical hits in ranged combat are scaled with the weapon talent, whereas there are no critical hits for ranged combat in Gothic 2 at all by default.
 
-With the ability of free aiming and this feature, it is possible to detect critical hits by hitting body parts. In its default configuration, this feature gives a damage multiplier for head shots.  
-In Gothic 2, a critical hit only depends on hitting the weak spot, whereas in Gothic 1 critical hits have to be learned first (weapon skill). For skill level 0, there are no critical hits, for skill level 1 only 50% of the positive hits on a weak spot are registered as critical hits, and for skill level 2 all shots on a weak spot are considered critical hits (as in Gothic 2). This is to keep the incentive to learn the ranged weapon skills.
+With the ability of free aiming and this feature, it is possible to change the damage output depending on the body part that was hit. Furthermore, this feature allows to define the damage behavior of projectiles. With this it is, for example, possible to design arrows that cause a one-shot knockout or one-shot kill.  
+In its default configuration, this feature gives a damage multiplier for head shots:  
+In Gothic 2, a critical hit only depends on hitting the head, whereas in Gothic 1 critical hits have to be learned first (weapon skill). For skill level 0, there are no critical hits, for skill level 1 only 50% of the positive hits on a weak spot are registered as critical hits, and for skill level 2 all shots on a weak spot are considered critical hits (as in Gothic 2). This is to keep the incentive to learn the ranged weapon skills in Gothic 1.
 
-The critical hit zones (or weak spots) can be individually [[configured|Critical-Hits#wiki-wrapper]] for all NPCs.
+The body parts for critical hits can be individually [[configured|Critical-Hits#wiki-wrapper]] for all NPCs.
