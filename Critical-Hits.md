@@ -27,7 +27,7 @@ To alter the damage of a shot an instance of the class `DmgMsg` is provided to t
 class DmgMsg {
     var int value;      // Base damage (float)
     var int type;       // Damage type (read-only)
-    var int protection; // Protection of target to DmgMsg.type (read-only)
+    var int protection; // Protection of target NPC against DmgMsg.type (read-only)
     var int behavior;   // Damage behavior as defined below (DMG_*)
     var string info;    // Optional debug information
 };
