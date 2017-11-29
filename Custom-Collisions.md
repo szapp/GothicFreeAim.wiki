@@ -1,9 +1,6 @@
-The feature **Custom Collisions** (`GFA_CUSTOM_COLLISIONS`) allows to manipulate the collision behavior of projectiles (arrows and bolts) in ranged combat. It can be customized under what circumstances a projectiles bounces off of a surface, gets stuck in it or breaks on impact. Likewise the hit registration on NPCs can be customized to have projectile vanish or bounce off of an NPC armor instead of causing damage and eliciting an AI reaction.  
-Furthermore the damage behavior of projectiles can be altered. For example, projectiles can be set to never kill, but always only knockout a certain enemy.
+The feature **Custom Collisions** (`GFA_CUSTOM_COLLISIONS`) allows to manipulate the collision behavior of projectiles (arrows and bolts) in ranged combat. It can be customized under what circumstances a projectiles bounces off of a surface, gets stuck in it or breaks on impact. Likewise the hit registration on NPCs can be customized to have projectile vanish or bounce off of an NPC armor instead of causing damage and eliciting an AI reaction.
 
-On projectile collision with an NPC or the world, a [["config function"|Features-and-Configuration#configuration]] is called ([GFA_GetCollisionWithNpc](#gfa_getcollisionwithnpc) or [GFA_GetCollisionWithWorld](#gfa_getcollisionwithworld)). Based on the arguments passed to the function, you can return one of several possible collision behaviors. In the case of NPCs this will also allow to remove the projectile on impact to prevent damage (e.g. to disable friendly fire).  
-Additionally, a second config function is called when a projectile collides with an NPC ([GFA_GetDamageBehavior](#gfa_getdamagebehavior)). Again, with the aid of function arguments describing the context, you can return a damage behavior. As described above, this damage behavior may prevent killing a target or perform instant (one-shot) kills or knockouts and allow for interesting weapon features (e.g. a "knockout bow" for thieves).
-> Note, that the damage behavior is not compatible with custom damage calculation, like [this](https://forum.worldofplayers.de/forum/threads/1149697?p=19002341). If using different damage calculation, you should have the config function always return `NO_CHANGE`, otherwise strange side-effects may occur.
+On projectile collision with an NPC or the world, a [["config function"|Features-and-Configuration#configuration]] is called ([GFA_GetCollisionWithNpc](#gfa_getcollisionwithnpc) or [GFA_GetCollisionWithWorld](#gfa_getcollisionwithworld)). Based on the arguments passed to the function, you can return one of several possible collision behaviors. In the case of NPCs this will also allow to remove the projectile on impact to prevent damage (e.g. to disable friendly fire).
 
 &nbsp;  
 <table><td>
@@ -15,8 +12,7 @@ Additionally, a second config function is called when a projectile collides with
 &nbsp;&nbsp;&nbsp;&nbsp;[1.2. &nbsp; GFA_TRIGGER_COLL_FIX](#gfa_trigger_coll_fix)  
 [2. &nbsp; Config Functions](#config-functions)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.1. &nbsp; GFA_GetCollisionWithNpc](#gfa_getcollisionwithnpc)  
-&nbsp;&nbsp;&nbsp;&nbsp;[2.2. &nbsp; GFA_GetCollisionWithWorld](#gfa_getcollisionwithworld)  
-&nbsp;&nbsp;&nbsp;&nbsp;[2.3. &nbsp; GFA_GetDamageBehavior](#gfa_getdamagebehavior)</td></table>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2. &nbsp; GFA_GetCollisionWithWorld](#gfa_getcollisionwithworld)</td></table>
 ___
 # Constants
 The constants can be found in the file [config/settings.d](../blob/master/_work/data/Scripts/Content/GFA/config/settings.d).
