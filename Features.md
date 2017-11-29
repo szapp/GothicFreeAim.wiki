@@ -73,6 +73,6 @@ In Gothic 1 critical hits in ranged combat are scaled with the weapon talent, wh
 
 With the ability of free aiming and this feature, it is possible to change the damage output depending on the body part that was hit. Furthermore, this feature allows to define the damage behavior of projectiles. With this it is, for example, possible to design arrows that cause a one-shot knockout or one-shot kill.  
 In its default configuration, this feature gives a damage multiplier for head shots:  
-In Gothic 2, a critical hit only depends on hitting the head, whereas in Gothic 1 critical hits have to be learned first (weapon skill). For skill level 0, there are no critical hits, for skill level 1 only 50% of the positive hits on a weak spot are registered as critical hits, and for skill level 2 all shots on a weak spot are considered critical hits (as in Gothic 2). This is to keep the incentive to learn the ranged weapon skills in Gothic 1.
+In Gothic 2, a critical hit only depends on hitting the head, whereas in Gothic 1 critical hits have to be learned first (weapon skill). For skill level 0, there are no critical hits, for skill level 1 only 50% of the positive head shots are registered as critical hits, and for skill level 2 all head shots are considered critical hits (as in Gothic 2). This is to keep the incentive to learn the ranged weapon skills in Gothic 1.
 
 The body parts for critical hits can be individually [[configured|Critical-Hits#wiki-wrapper]] for all NPCs.
