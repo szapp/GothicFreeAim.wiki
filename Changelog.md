@@ -1,3 +1,9 @@
+### v1.0.0: Dec 2, 2017
+* Rewrite critical hit feature to provide model bone that was hit
+* Move damage behavior into critical hit config
+* Enable refined collision check even if scattering is disabled
+* Fix minor (cosmetic) details
+
 ### v1.0.0-beta.22: Oct 29, 2017
 * Outsource debug visualizations to LeGo Draw3D
 * Adjust GFA initialization to new LeGo Hooks implementation
