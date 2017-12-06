@@ -63,7 +63,7 @@ The details of this feature are [[customizable|Reusable-Projectiles#wiki-wrapper
 
 ## Custom Collisions
 
-In Gothic 1 arrows and bolts always vanish on impact. In Gothic 2 they additionally bounce off of certain surfaces or may get stuck in wooden surfaces. This feature implements this behavior for Gothic 1, alongside collision sounds.
+In Gothic 1 arrows and bolts always vanish on impact. In Gothic 2 they additionally bounce off of certain surfaces or may get stuck in wooden surfaces. This feature implements this behavior for Gothic 1, alongside collision sounds. For Gothic 2, this feature provides an important fix for too long range shots on AI.
 
 The real power of the feature (for both Gothic 1 and Gothic 2), however, lies in its [[customization|Custom-Collisions#wiki-wrapper]]. It is possible to design collision rules by surface material and texture and to alter hit registration on NPCs.
 
