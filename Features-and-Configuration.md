@@ -1,6 +1,6 @@
 Gothic Free Aim is highly configurable. This wiki page gives an outline of all configurable sub-features.
 
-These sub-features can be individually enabled or disabled by [selective initialization](#initialization-by-features) or [extensively configured](#configuration). At the bottom of this page, there is a [list of configuration examples](#configuration-ideas) to give you some ideas what is possible.
+These sub-features can be individually enabled or disabled by [selective initialization](#initialization-by-features) or [extensively configured](#configuration). At the bottom of this page, there is a [list of configuration examples](#configuration-ideas) to give you some ideas of what is possible.
 
 ## Required LeGo Packages
 
@@ -68,7 +68,6 @@ The configuration is grouped by features.
 - [[Custom collisions|Custom-Collisions#wiki-wrapper]]
     - [[Collision with NPCs|Custom-Collisions#gfa_getcollisionwithnpc]]
     - [[Collision with World|Custom-Collisions#gfa_getcollisionwithworld]]
-    - [[Damage behaviors|Custom-Collisions#gfa_getdamagebehavior]]
 - [[Critical hits|Critical-Hits#wiki-wrapper]]
 
 ### Configuration Ideas
