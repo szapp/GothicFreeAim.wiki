@@ -42,7 +42,7 @@ Aside from that feature, GFA is well-balanced and does not require any changes o
 
 If you are only interested in free aiming and want no extra features, the recommended initialization is
 ```D
-GFA_Init(GFA_RANGED | GFA_SPELLS | GFA_CRITICALHITS);
+GFA_Init(GFA_ALL & ~GFA_REUSE_PROJECTILES);
 ```
 
 ## Configuration
