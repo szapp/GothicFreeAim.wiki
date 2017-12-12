@@ -6,11 +6,21 @@ For adjustments to the reticle for spells, see [[reticle adjustments|Free-Aiming
 
 **Contents**  
 
-[1. &nbsp; Config Functions](#config-functions)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1. &nbsp; GFA_ShiftAimVob](#gfa_shiftaimvob)  
-[2. &nbsp; Aim Vob Helper Functions](#aim-vob-helper-functions)  
-&nbsp;&nbsp;&nbsp;&nbsp;[2.1. &nbsp; GFA_AimVobAttachFX](#gfa_aimvobattachfx)  
-&nbsp;&nbsp;&nbsp;&nbsp;[2.2. &nbsp; GFA_AimVobDetachFX](#gfa_aimvobdetachfx)</td></table>
+[1. &nbsp; Requirements for Spells](#requirements-for-spells)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. &nbsp; Free Movement](#free-movement)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2. &nbsp; Free Aiming](#free-aiming)  
+[2. &nbsp; Config Functions](#config-functions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1. &nbsp; GFA_ShiftAimVob](#gfa_shiftaimvob)  
+[3. &nbsp; Aim Vob Helper Functions](#aim-vob-helper-functions)  
+&nbsp;&nbsp;&nbsp;&nbsp;[3.1. &nbsp; GFA_AimVobAttachFX](#gfa_aimvobattachfx)  
+&nbsp;&nbsp;&nbsp;&nbsp;[3.2. &nbsp; GFA_AimVobDetachFX](#gfa_aimvobdetachfx)</td></table>
+___
+# Requirements for Spells #
+TODO
+## Free Movement ##
+TODO
+## Free Aiming ##
+TODO
 ___
 # Config Functions #
 The configuration of this feature is found in the file [config/spells.d](../blob/master/_work/data/Scripts/Content/GFA/config/spells.d).
