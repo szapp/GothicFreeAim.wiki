@@ -27,34 +27,27 @@ Class C_Spell {
 ```
 All Gothic 1 and Gothic 2 spells meet the necessary requirements (or explicitly don't if they shouldn't) of these properties out of the box. The properties of any new spells, you might design or introduce to your mod, should be adjusted to the requirements below.
 
-Here is an overview
-<table width="1000px"><tbody><th></th><th>Requirements</th><th>Spell Type</th><th>Example</th>
+Here is an overview. For requirements of the spell properties see below.
+<table><tbody><th width="350px"></th><th>Spell Type</th><th width="150px">Example</th>
 <tr><td>Free aiming +<br>Movement while while investing/casting</td>
-<td width="480px"><code>targetCollectAlgo == TARGET_COLLECT_FOCUS_FALLBACK_NONE</code><br>
-<code>canTurnDuringInvest == TRUE</code><br>
-<code>canChangeTargetDuringInvest == TRUE</code></td>
-<td>Projectile</td>
+<td>Projectile spells</td>
 <td>Fireball</td></tr>
 <tr><td>Movement while while investing/casting</td>
-<td width="480px"><code>targetCollectAlgo != TARGET_COLLECT_FOCUS</code><br>
-<code>canTurnDuringInvest == TRUE</code><br>
-<code>canChangeTargetDuringInvest</code> does not matter</td>
-<td>Area-of-effect<br>
-Summoning<br>
-Light</td>
+<td>Area-of-effect spells<br>
+Summoning spells<br>
+Light spells</td>
 <td>Firerain<br>
-Golem<br>
+Summon Golem<br>
 Light</td></tr>
 <tr><td>Stationary (vanilla Gothic)</td>
-<td width="480px">Anything else</td>
-<td>Focus<br>
-Healing<br>
-Teleport<br>
-Transformation</td>
+<td>Focus spells<br>
+Healing spells<br>
+Teleport spells<br>
+Transformation spells</td>
 <td>Sleep/Control<br>
 Medium Heal<br>
 Teleport<br>
-Sheep</td></tr>
+Transf. to Sheep</td></tr>
 </tbody></table>
 
 ## Free Movement ##
