@@ -32,7 +32,7 @@ For a spell to support movement while investing/casting, the properties need to 
 - `targetCollectAlgo` must *not* be `TARGET_COLLECT_FOCUS`
 - `canTurnDuringInvest` must be true
 
-If any of the requirements is not set, the spell behaves like in Gothic vanilla. This is, however, sometimes desired like for example for sleep or control (Gothic 1), where the player should remain stationary.
+If any of the requirements is not met, the spell behaves like in Gothic vanilla. This is, however, sometimes desired like for example for sleep or control (Gothic 1), where the player should remain stationary.
 
 ## Free Aiming ##
 For a spell to support movement while investing/cast **and** free aiming, the properties need to need the following requirements:
