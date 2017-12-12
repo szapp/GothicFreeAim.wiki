@@ -28,7 +28,7 @@ Class C_Spell {
 All Gothic 1 and Gothic 2 spells meet the necessary requirements (or explicitly don't if they shouldn't) of these properties out of the box. The properties of any new spells, you might design or introduce to your mod, should be adjusted to the requirements below.
 
 Here is an overview
-<table><tbody><th></th><th>Requirements</th><th>Spell Type</th><th>Example</th>
+<table width="1000px"><tbody><th></th><th>Requirements</th><th>Spell Type</th><th>Example</th>
 <tr><td>Free aiming +<br>Movement while while investing/casting</td>
 <td width="480px"><code>targetCollectAlgo == TARGET_COLLECT_FOCUS_FALLBACK_NONE</code><br>
 <code>canTurnDuringInvest == TRUE</code><br>
