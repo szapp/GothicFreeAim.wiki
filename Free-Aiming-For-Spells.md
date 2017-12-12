@@ -16,11 +16,29 @@ For adjustments to the reticle for spells, see [[reticle adjustments|Free-Aiming
 &nbsp;&nbsp;&nbsp;&nbsp;[3.2. &nbsp; GFA_AimVobDetachFX](#gfa_aimvobdetachfx)</td></table>
 ___
 # Requirements for Spells #
-TODO
+Not all spells support free aiming or movement while investing/casting as explained [[here|Features#spells]]. Three properties of the `C_Spell` instance decide over the mechanic of each spell.
+```D
+Class C_Spell {
+    // ...
+    var int targetCollectAlgo;
+    var int canTurnDuringInvest;
+    var int canChangeTargetDuringInvest;
+};
+```
+All Gothic 1 and Gothic 2 spells meet the necessary requirements (or explicitly don't if they shouldn't) of these properties out of the box. The properties of any new spells, you might design or introduce to your mod, should be adjusted to the requirements below.
+
 ## Free Movement ##
-TODO
+For a spell to support movement while investing/casting, the properties need to meet the following requirements.
+- `targetCollectAlgo` must *not* be `TARGET_COLLECT_FOCUS`
+- `canTurnDuringInvest` must be true
+
+If any of the requirements is not set, the spell behaves like in Gothic vanilla. This is, however, sometimes desired like for example for sleep or control (Gothic 1), where the player should remain stationary.
+
 ## Free Aiming ##
-TODO
+For a spell to support movement while investing/cast **and** free aiming, the properties need to need the following requirements:
+- `targetCollectAlgo` must be `TARGET_COLLECT_FOCUS_FALLBACK_NONE`
+- `canTurnDuringInvest` must be true
+- `canChangeTargetDuringInvest` must be true
 ___
 # Config Functions #
 The configuration of this feature is found in the file [config/spells.d](../blob/master/_work/data/Scripts/Content/GFA/config/spells.d).
