@@ -93,7 +93,7 @@ If you omit this, you are stating this was your own work which is effectively vi
     It will be necessary to remove or rename the file `Data\anims.VDF` for the new animations to be detected. You might
     have to start the game twice for the animations to fully work.  
     > Note: These animation files (mentioned in the 6th and 7th step above) are not shipped with Gothic or the mod
-    development kit in *uncompiled* form. You will need to extract them from `Data\anims.VDF` with the GothicVDFS-tool
+    development kit in *unarchived* form. You will need to extract them from `Data\anims.VDF` with the GothicVDFS-tool
     of the mod development kit.
 
 After parsing the scripts, GFA should be fully implemented. Read on [[here|Features-and-Configuration#wiki-wrapper]] to find out how to adjust GFA to your preferences.
