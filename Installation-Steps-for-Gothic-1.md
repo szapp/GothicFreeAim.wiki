@@ -82,17 +82,16 @@ If you omit this, you are stating this was your own work which is effectively vi
     ```
     Read on [[here|Features-and-Configuration#initialization-by-features]] to find out more about the different
     features.
-6. <a name="inst6"></a>In `_work\data\Anims\Humans.mds` add the lines as indicated in `_work\data\Anims\Humans.mds.additions`.  
+6. <a name="inst6"></a>Make sure you have the following three files.
+    `_work\data\Anims\Humans.mds`.  
+    `_work\data\Anims\MDS_Overlay\Humans_BowT2.mds`  
+    `_work\data\Anims\MDS_Overlay\Humans_CBowT2.mds`  
+    If not, extract them from `Data\anims.VDF` with the GothicVDFS-tool of the mod development kit.
+7. <a name="inst6"></a>In `_work\data\Anims\Humans.mds` add the lines as indicated in
+    `_work\data\Anims\Humans.mds.additions`.  
     Do the same analogous for `_work\data\Anims\MDS_Overlay\Humans_BowT2.mds.additions` and
     `_work\data\Anims\MDS_Overlay\Humans_CBowT2.mds.additions`.
-    If you do not have these files, extract them from `Data\anims.VDF` with the GothicVDFS-tool of the mod development
-    kit.
-7. <a name="inst7"></a>Backup and delete the following files
-    - `_work\data\Anims\_compiled\HUMANS.MDH`
-    - `_work\data\Anims\_compiled\HUMANS_BOWT2.MDH`
-    - `_work\data\Anims\_compiled\HUMANS_CBOWT2.MDH`
-    
-    These files might also be extracted from `Data\anims.VDF` see [previous step](#inst6).  
+
     For Gothic to detect the changes to the animation files, tick `VDFS physical first` in the
     `GothicStarter_mod.exe`. (This won't be necessary once you pack everything into a mod-file in your final mod.)
 
