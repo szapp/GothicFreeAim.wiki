@@ -82,11 +82,12 @@ If you omit this, you are stating this was your own work which is effectively vi
     ```
     Read on [[here|Features-and-Configuration#initialization-by-features]] to find out more about the different
     features.
-6. <a name="inst6"></a>Make sure you have the following three files.
+6. <a name="inst6"></a>Make sure you have the following three files.  
     `_work\data\Anims\Humans.mds`.  
     `_work\data\Anims\MDS_Overlay\Humans_BowT2.mds`  
     `_work\data\Anims\MDS_Overlay\Humans_CBowT2.mds`  
-    If not, extract them from `Data\anims.VDF` with the GothicVDFS-tool of the mod development kit.
+    If not, extract them from `Data\anims.VDF` with the
+    [GothicVDFS-tool](http://www.worldofgothic.com/dl/?go=dlfile&fileid=99) of the mod development kit.
 7. <a name="inst6"></a>In `_work\data\Anims\Humans.mds` add the lines as indicated in
     `_work\data\Anims\Humans.mds.additions`.  
     Do the same analogous for `_work\data\Anims\MDS_Overlay\Humans_BowT2.mds.additions` and
