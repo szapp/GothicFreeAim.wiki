@@ -88,7 +88,8 @@ If you omit this, you are stating this was your own work which is effectively vi
         return COLL_DONOTHING;
     };
     ```
-7. <a name="inst7"></a>In `_work\data\Anims\Humans.mds` add the lines as indicated in `_work\data\Anims\Humans.mds.additions`. Make sure you add the lines before the two closing brackets `"} }"` at the end of the file.  
+7. <a name="inst7"></a>In `_work\data\Anims\Humans.mds` add the lines as indicated in `_work\data\Anims\Humans.mds.additions`. Make sure you add the lines **before** the two closing brackets "`} }`" at the end of the
+    file.  
     Do the same analogous for `_work\data\Anims\MDS_Overlay\Humans_BowT2.mds.additions` and
     `_work\data\Anims\MDS_Overlay\Humans_CBowT2.mds.additions`.
 8. <a name="inst8"></a>Backup and delete the following files
