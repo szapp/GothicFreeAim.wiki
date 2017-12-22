@@ -41,7 +41,7 @@ GFA is made for Gothic 1 and Gothic 2 - NotR.
 
 ### Can I use free aiming with an existing mod?
 
-Unfortunately not. It is up to the mod creator to include GFA into their mod. However, GFA is designed to make it extremely easy to incorporate with extensive [[documentation|home#wiki-content]], balancing and high stability. The last remaining obstacle is for the mod developers to know about GFA. Consider it your job to make them bring GFA to their attention. Thank you!
+Unfortunately not. It is up to the mod creator to include GFA into their mod. However, GFA is designed to make it extremely easy to incorporate with extensive [[documentation|home#wiki-content]], balancing and high stability (thanks to a lot of beta testing). The last remaining obstacle is for the mod developers to know about GFA. Consider it your job to bring GFA to their attention. Thank you!
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### Do balancing issues arise from GFA?
