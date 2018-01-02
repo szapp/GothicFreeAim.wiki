@@ -1,3 +1,7 @@
+### v1.0.1: Jan 2, 2018
+* Improve scattering for ranged combat
+* Decrease impact of accuracy modulators (draw force, steady aim, movement)
+
 ### v1.0.0: Dec 2, 2017
 * Rewrite critical hit feature to provide model bone that was hit
 * Move damage behavior into critical hit config
