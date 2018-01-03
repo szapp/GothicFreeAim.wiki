@@ -14,6 +14,11 @@ To get a feel for GFA and its features, it is available as enhancement to origin
 <div align="center">
 <a href="https://forum.worldofplayers.de/forum/threads/1509592?p=25661342"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_PL_600width.png" alt="Gothic - Wolne Celowanie" width="35%" /></a> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 <a href="https://forum.worldofplayers.de/forum/threads/?p=25197786"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_PL_600width.png" alt="Gothic II - Wolne Celowanie" width="35%" /></a></div>
+
+## Russian&nbsp;![](media/flagRU.png)
+<div align="center">
+<img src="https://upload.worldofplayers.de/files10/placeholder600x186.png" width="35%" /> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+<a href="https://forum.worldofplayers.de/forum/threads/?p=25197786"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_RU_600width.png" alt="Gothic II - Свободное прицеливание" width="35%" /></a></div>
 <br>
 
 The links lead to the release threads in the World of Gothic Forum, where they can be downloaded. All modifications are also available in the [Spine Mod-Manager](https://forum.worldofplayers.de/forum/threads/1499872).
