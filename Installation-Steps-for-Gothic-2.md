@@ -4,7 +4,7 @@ Check the [[installation requirements|Installation-and-Requirements]] first.
 
 By using these scripts, you agree to the terms of the **[MIT License](http://opensource.org/licenses/MIT)**.
 Please respect my efforts and accredit my work in your project accordingly, i.e.
-> This modification utilizes Gothic Free Aim, (C) Copyright 2016-2017  mud-freak (@szapp).  
+> This modification utilizes Gothic Free Aim, (C) Copyright 2016-2018  mud-freak (@szapp).  
 > <http:<span></span>//github.com/szapp/GothicFreeAim>  
 > Released under the MIT License.
 
