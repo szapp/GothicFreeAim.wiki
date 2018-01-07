@@ -1,4 +1,4 @@
-To get a feel for GFA and its features, it is available as enhancement to original Gothic games. These demo modifications incorporate GFA with its standard configuration and are available with German, English, Polish and partially with Russian (Gothic 2 only) localization.  
+To get a feel for GFA and its features, it is available as enhancement to original Gothic games. These demo modifications incorporate GFA with its standard configuration and are available with German, English, Polish and partially with Russian localization.  
 
 ## German&nbsp;![](media/flagDE.png)
 <div align="center">
@@ -17,7 +17,7 @@ To get a feel for GFA and its features, it is available as enhancement to origin
 
 ## Russian&nbsp;![](media/flagRU.png)
 <div align="center">
-<img src="https://upload.worldofplayers.de/files10/placeholder600x186.png" width="35%" /> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+<a href="https://forum.worldofplayers.de/forum/threads/1509592?p=25661342"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G1_trans_RU_600width.png" alt="Gothic - Свободное прицеливание" width="35%" /></a> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 <a href="https://forum.worldofplayers.de/forum/threads/?p=25197786"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_RU_600wid.png" alt="Gothic II - Свободное прицеливание" width="35%" /></a></div>
 <br>
 
