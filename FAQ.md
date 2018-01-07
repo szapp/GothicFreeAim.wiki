@@ -30,7 +30,7 @@ GFA stands for Gothic Free Aim. It is a script package (source code) for Gothic 
 
 ### How can I try this script package?
 
-Anyone can try the free aiming by downloading the demo modifications. These extend the normal games of Gothic 1 and Gothic 2. These modifications are available in ![](media/flagDE.png) German, ![](media/flagEN.png) English, ![](media/flagPL.png) Polish and ![](media/flagRU.png) Russian language.  
+Anyone can try the free aiming by downloading the demo modifications. These extend the normal games of Gothic 1 and Gothic 2. These modifications are available in ![](media/flagDE.png)&nbsp;German, ![](media/flagEN.png)&nbsp;English, ![](media/flagPL.png)&nbsp;Polish and ![](media/flagRU.png)&nbsp;Russian language.  
 You can easily download and try out GFA in the modifications by following the [[links|Demo-Mods#wiki-wrapper]] provided.
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
