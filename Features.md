@@ -21,7 +21,7 @@ By default, free aiming can be disabled in the game menu at any time. When disab
 
 ### Ranged Combat
 
-Free aiming in ranged combat works for both Gothic-1-controls and Gothic-2-controls. With the former, the action key is pressed and held to aim and the forward key is used to shoot (as is default). With the later (only available in Gothic 2), the parade key is pressed and held to aim and the action key is used to shoot, usually this comes down to the right and left mouse buttons. Based on these key bindings, it is not possible to move forwards while aiming when using the Gothic 1 controls.  
+Free aiming in ranged combat works for both Gothic-1-controls and Gothic-2-controls. With the former, the action key is pressed and held to aim and the forward key is used to shoot (as is default). With the latter (only available in Gothic 2), the parade key is pressed and held to aim and the action key is used to shoot, usually this comes down to the right and left mouse buttons. Based on these key bindings, it is not possible to move forwards while aiming when using the Gothic 1 controls.  
 The active control scheme (Gothic 1 controls/Gothic 2 controls) for ranged free aiming can be set by the player independent from the global control scheme via [[settings|Free-Aiming#ini-settings]] in the `Gothic.ini`-file.  
 
 Free aiming for ranged weapons includes the most sub-features. Here is an unsorted list.
