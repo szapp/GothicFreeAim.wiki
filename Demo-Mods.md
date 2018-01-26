@@ -1,4 +1,4 @@
-To get a feel for GFA and its features, it is available as enhancement to original Gothic games. These demo modifications incorporate GFA with its standard configuration and are available with German, English, Polish and partially with Russian localization.  
+To get a feel for GFA and its features, it is available as enhancement to original Gothic games. These demo modifications incorporate GFA with its standard configuration and are available with German, English, Polish and Russian localization.  
 
 ## German&nbsp;![](media/flagDE.png)
 <div align="center">
