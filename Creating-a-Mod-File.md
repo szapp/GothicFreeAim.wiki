@@ -30,7 +30,7 @@ _____________
 Here are two complete templates `vm` batch file for use with the [GothicVDFS-tool](http://www.worldofgothic.com/dl/?go=dlfile&fileid=99) for Gothic 1 and Gothic 2.
 
 
-## Gothic 1
+### Gothic 1
 
 ```INI
 [BEGINVDF]
