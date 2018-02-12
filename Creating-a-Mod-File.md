@@ -55,9 +55,9 @@ Comment=[NAME OF YOUR MOD]%%NThis modification utilizes Gothic Free Aim, Copyrig
 [FILES]
 _work\data\Scripts\_compiled\*.DAT -r
 _work\data\Textures\_compiled\RETICLE*-C.TEX -r
-_work\data\Anims\_compiled\HUMANS.MSB
-_work\data\Anims\_compiled\HUMANS_BOWT2.MSB
-_work\data\Anims\_compiled\HUMANS_CBOWT2.MSB
+_work\data\Anims\_compiled\HUMANS.MSB -r
+_work\data\Anims\_compiled\HUMANS_BOWT2.MSB -r
+_work\data\Anims\_compiled\HUMANS_CBOWT2.MSB -r
 _work\data\Anims\_compiled\HUMANS*_AIM_MOVE*.MAN -r
 _work\data\Anims\_compiled\HUMANS*_AIM_HURT.MAN -r
 [EXCLUDE]
