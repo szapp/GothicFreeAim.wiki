@@ -34,7 +34,7 @@ Here are two complete templates `vm` batch file for use with the [GothicVDFS-too
 
 ```INI
 [BEGINVDF]
-Comment=[NAME OF YOUR MOD]%%NGothic Free Aim, Copyright (C) 2016-2018  mud-freak (@szapp)%%N<http://github.com/szapp/GothicFreeAim>
+Comment=[NAME OF YOUR MOD]%%NThis modification utilizes Gothic Free Aim, Copyright (C) 2016-2018  mud-freak (@szapp)%%N<http://github.com/szapp/GothicFreeAim>%%NReleased under the MIT License.
 [FILES]
 _work\DATA\Scripts\_compiled\*.DAT -r
 _work\DATA\Textures\_compiled\RETICLE*-C.TEX -r
