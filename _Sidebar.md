@@ -12,6 +12,7 @@
  &nbsp; &nbsp; [[Re-usable Projectiles|Reusable-Projectiles#wiki-wrapper]]  
  &nbsp; &nbsp; [[Custom Collisions|Custom-Collisions#wiki-wrapper]]  
  &nbsp; &nbsp; [[Critical Hits|Critical-Hits#wiki-wrapper]]  
+[[Creating a Mod File|Creating-a-Mod-File#wiki-wrapper]]  
 [[Project Architecture|Project-Architecture#wiki-wrapper]]  
 [[Debugging & Console Commands|Debugging-and-Console-Commands#wiki-wrapper]]  
 [Download](../releases)  
