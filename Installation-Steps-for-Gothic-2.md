@@ -4,7 +4,7 @@ Check the [[installation requirements|Installation-and-Requirements]] first.
 
 By using these scripts, you agree to the terms of the **[MIT License](http://opensource.org/licenses/MIT)**.
 Please respect my efforts and accredit my work in your project accordingly, i.e.
-> This modification utilizes Gothic Free Aim, (C) Copyright 2016-2018  mud-freak (@szapp).  
+> This modification utilizes Gothic Free Aim, Copyright (C) 2016-2018  mud-freak (@szapp).  
 > <http:<span></span>//github.com/szapp/GothicFreeAim>  
 > Released under the MIT License.
 
@@ -71,7 +71,7 @@ If you omit this, you are stating this was your own work which is effectively vi
 
     - In the same file you might have to adjust the menu labels. By default they are in German.
 
-5. <a name="inst5"></a>In `_work\data\Scripts\Content\Story\Startup.d` find the function `INIT_Global()`. Inside, either somewhere *[[after|Features-and-Configuration#required-lego-packages]]* Ikarus and LeGo or *instead* of them, initialize Gothic Free Aim with
+5. <a name="inst5"></a>In `_work\data\Scripts\Content\Story\Startup.d` find the function `INIT_Global()`. Inside, either somewhere *after* Ikarus and LeGo or *instead* of them, initialize Gothic Free Aim with
     ```D
     GFA_Init(GFA_ALL);
     ```
@@ -80,7 +80,9 @@ If you omit this, you are stating this was your own work which is effectively vi
     GFA_Init(GFA_ALL & ~GFA_REUSE_PROJECTILES);
     ```
     Read on [[here|Features-and-Configuration#initialization-by-features]] to find out more about the different
-    features.
+    features.  
+    If you initialize LeGo *before* GFA, make sure to do so with the necessary LeGo packages for GFA (`LeGo_All` is
+    not enough!): [[Required Lego Packages|Features-and-Configuration#required-lego-packages]].
 6. <a name="inst6"></a>If you are using the feature `GFA_SPELLS`, it is recommended to add the following lines at the beginning of the function `C_CanNpcCollideWithSpell()` in the file `_work\data\Scripts\Content\AI\Magic\C_CanNpcCollideWithSpell.d` to restrict the range of spells.
     ```D
     // Do not damage beyond maximum fighting range (AI does not react)
