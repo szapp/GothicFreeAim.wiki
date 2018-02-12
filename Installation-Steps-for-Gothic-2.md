@@ -81,6 +81,7 @@ If you omit this, you are stating this was your own work which is effectively vi
     ```
     Read on [[here|Features-and-Configuration#initialization-by-features]] to find out more about the different
     features.  
+    &nbsp;  
     If you initialize LeGo *before* GFA, make sure to do so with the necessary LeGo packages for GFA (`LeGo_All` is
     not enough!): [[Required Lego Packages|Features-and-Configuration#required-lego-packages]].
 6. <a name="inst6"></a>If you are using the feature `GFA_SPELLS`, it is recommended to add the following lines at the beginning of the function `C_CanNpcCollideWithSpell()` in the file `_work\data\Scripts\Content\AI\Magic\C_CanNpcCollideWithSpell.d` to restrict the range of spells.
