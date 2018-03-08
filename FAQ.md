@@ -107,7 +107,9 @@ There is a section in on the [[installation requirements wiki page|Installation-
 
 ### Will GFA ever be available as a stand-alone patch that can be used with any mod?
 
-No. GFA is scripted and thus will always require being part of a compiled `Gothic.dat`. A stand-alone patch would require programming GFA from scratch.
+~No. GFA is scripted and thus will always require being part of a compiled `Gothic.dat`. A stand-alone patch would require programming GFA from scratch.~  
+  
+**UPDATE:** **Yes!** See ["Can I use free aiming with an existing mod?"](#can-i-use-free-aiming-with-an-existing-mod) for the good news.
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### I have a great idea for a feature! Could you implement it, please?
