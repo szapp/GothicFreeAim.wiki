@@ -43,7 +43,7 @@ GFA is made for Gothic 1 and Gothic 2 - NotR.
 
 ~Unfortunately not. It is up to the mod creators to include GFA in their mod. However, GFA is designed to be extremely easy to incorporate with extensive [[documentation|home#wiki-content]], balancing and high stability (thanks to a lot of beta testing). The last remaining obstacle is for the mod developers to know about GFA. Consider it your job to bring GFA to their attention. Thank you!~  
   
-**UPDATE:** **Yes, you can!** As of March 2018, I have managed to release GFA as a "stand-alone" patch, that should work with any Gothic 2 mod. You can find the download [here](https://forum.worldofplayers.de/forum/threads/?p=25754968). (The website is in German, but you should find the download link "Ninja_GFA.vdf" easily.) This patch was made possible with [Ninja](http://tiny.cc/GothicNinja).
+**UPDATE:** **Yes, you can!** As of March 2018, I have managed to release GFA as a "stand-alone" patch, that should work with any Gothic 2 mod. You can find the download [[here|Free-Aiming-Ninja-Patch#wiki-wrapper]].
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
 
 ### Do balancing issues arise from GFA?
