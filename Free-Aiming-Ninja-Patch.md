@@ -18,6 +18,8 @@ Simply copy the file ``Ninja_GFA.vdf`` into the directory ``[Gothic]\Data\``. To
 - Gothic 1: [Ninja_GFA.vdf](https://github.com/szapp/GothicFreeAim/files/1807726/G1_Ninja_GFA.zip)  
 - Gothic 2: [Ninja_GFA.vdf](https://github.com/szapp/GothicFreeAim/files/1807725/G2_Ninja_GFA.zip)
 
+The patches are also available in the [Spine Mod-Manager](https://forum.worldofplayers.de/forum/threads/1499872).
+
 ## Remarks
 
 A longer startup time may occur on first usage.  
