@@ -23,10 +23,8 @@ Simply copy the file ``Ninja_GFA.vdf`` into the directory ``[Gothic]\Data\``. To
 A longer startup time may occur on first usage.  
 Please do not direct any support questions towards the creators of the underlying mod! The usage of Ninja patches lies outside of their support.
 
-## &nbsp;
-
 &nbsp;
 
-Made possible with  
+Made possible by  
 [![Ninja](https://upload.worldofplayers.de/files11/NinjaLogo_0.png)  
 http://tiny.cc/GothicNinja](http://tiny.cc/GothicNinja)
