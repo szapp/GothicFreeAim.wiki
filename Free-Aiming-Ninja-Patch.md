@@ -1,5 +1,3 @@
-![Ninja](https://upload.worldofplayers.de/files11/NinjaLogo_0.png)
-
 With the help of the [Ninja patch system](http://tiny.cc/GothicNinja), free aiming is now also available as stand-alone patch ready to be used along-side virtually any Gothic 1 or Gothic 2 modification. There will, of course, be some mods that are incompatible with it, but so far only one case has been reported.
 
 The patches for both Gothic 1 and Gothic 2 mods come with all GFA features enabled (even with an option to disable free aiming in the game menu), with the exception of re-usable projectiles. In order to not mess with the balance of the underlying mod, this feature is disabled in the patches.
@@ -22,5 +20,13 @@ Simply copy the file ``Ninja_GFA.vdf`` into the directory ``[Gothic]\Data\``. To
 
 ## Remarks
 
-A longer startup time may occur on first usage.
+A longer startup time may occur on first usage.  
 Please do not direct any support questions towards the creators of the underlying mod! The usage of Ninja patches lies outside of their support.
+
+## &nbsp;
+
+&nbsp;
+
+Made possible with  
+[![Ninja](https://upload.worldofplayers.de/files11/NinjaLogo_0.png)  
+http://tiny.cc/GothicNinja](http://tiny.cc/GothicNinja)
