@@ -22,7 +22,6 @@ The patches are also available in the [Spine Mod-Manager](https://forum.worldofp
 
 ## Remarks
 
-A longer startup time may occur on first usage.  
 Please do not direct any support questions towards the creators of the underlying mod! The usage of Ninja patches lies outside of their support.
 
 &nbsp;
