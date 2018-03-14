@@ -26,6 +26,7 @@ that enables free aiming for ranged weapons and spells.**
 [[Project Architecture|Project-Architecture#wiki-wrapper]]  
 [[Debugging & Console Commands|Debugging-and-Console-Commands#wiki-wrapper]]  
 [Download](../releases)  
+[[Free Aiming Ninja Patch|Free-Aiming-Ninja-Patch#wiki-wrapper]]  
 [[Changelog|Changelog#wiki-wrapper]]  
 [[FAQ|FAQ#wiki-wrapper]]  
 [[Acknowledgements|Acknowledgements#wiki-wrapper]]  
