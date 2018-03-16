@@ -13,7 +13,7 @@ The patch comes with an option to disable free aiming from the game menu and wit
 
 Simply copy the file ``Ninja_GFA.vdf`` into the directory ``[Gothic]\Data\``. To uninstall, remove the file again.
 
-## Download
+## Download&nbsp;![](media/flagDE.png)&nbsp;![](media/flagEN.png)&nbsp;![](media/flagPL.png)&nbsp;![](media/flagRU.png)
 
 - Gothic 1: [Ninja_GFA.vdf](https://github.com/szapp/GothicFreeAim/files/1811682/G1_Ninja_v1.1_GFA.zip)  
 - Gothic 2: [Ninja_GFA.vdf](https://github.com/szapp/GothicFreeAim/files/1811683/G2_Ninja_v1.1_GFA.zip)
