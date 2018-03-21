@@ -24,6 +24,11 @@ The patches are also available in the [Spine Mod-Manager](https://forum.worldofp
 
 Please do not direct any support questions towards the creators of the underlying mod! The usage of Ninja patches lies outside of their support.
 
+The introduced, additional accuracy modulators (draw force for bows, steady aim and weapon recoil for crossbows) may be disabled by setting the following variables in the game save to 1 (with the [GVE](https://forum.worldofplayers.de/forum/threads/576370) or with the Spine Savegame Editor).
+
+- `GFA_Disable_Recoil`
+- `GFA_Disable_DrawForc`
+
 &nbsp;
 
 Made possible by  
