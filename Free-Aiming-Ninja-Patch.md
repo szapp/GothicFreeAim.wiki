@@ -27,7 +27,7 @@ Please do not direct any support questions towards the creators of the underlyin
 The introduced, additional accuracy modulators (draw force for bows, steady aim and weapon recoil for crossbows) may be disabled by setting the following variables in the game save to 1 (with the [GVE](https://forum.worldofplayers.de/forum/threads/576370) or with the Spine Savegame Editor).
 
 - `GFA_Disable_Recoil`
-- `GFA_Disable_DrawForc`
+- `GFA_Disable_DrawForce`
 
 &nbsp;
 
