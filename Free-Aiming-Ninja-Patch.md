@@ -15,8 +15,8 @@ Simply copy the file ``Ninja_GFA.vdf`` into the directory ``[Gothic]\Data\``. To
 
 ## Download&nbsp;![](media/flagDE.png)&nbsp;![](media/flagEN.png)&nbsp;![](media/flagPL.png)&nbsp;![](media/flagRU.png)
 
-- Gothic 1: [Ninja_GFA.vdf](https://github.com/szapp/GothicFreeAim/files/1811682/G1_Ninja_v1.1_GFA.zip)  
-- Gothic 2: [Ninja_GFA.vdf](https://github.com/szapp/GothicFreeAim/files/1811683/G2_Ninja_v1.1_GFA.zip)
+- Gothic 1: [Ninja_GFA.vdf](https://github.com/szapp/GothicFreeAim/files/1832876/G1_Ninja_v1.1_GFA.zip)  
+- Gothic 2: [Ninja_GFA.vdf](https://github.com/szapp/GothicFreeAim/files/1832877/G2_Ninja_v1.1_GFA.zip)
 
 The patches are also available in the [Spine Mod-Manager](https://forum.worldofplayers.de/forum/threads/1499872).
 
