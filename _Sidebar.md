@@ -17,7 +17,7 @@
 [[Debugging & Console Commands|Debugging-and-Console-Commands#wiki-wrapper]]  
 [Download](../releases)  
 [[Free Aiming Ninja Patch|Free-Aiming-Ninja-Patch#wiki-wrapper]]  
-[[Settings for Players|Settings-for-Players]]  
+[[Settings for Players|Settings-for-Players#wiki-wrapper]]  
 [[Changelog|Changelog#wiki-wrapper]]  
 [[FAQ|FAQ#wiki-wrapper]]  
 [[Acknowledgements|Acknowledgements#wiki-wrapper]]  
