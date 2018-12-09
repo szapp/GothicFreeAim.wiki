@@ -1,7 +1,7 @@
 ### v1.1.0: Dec 9, 2018
 * Add INI setting for reticle size in pixels to better account for high resolutions, see [[wiki|Free-Aiming#ini-settings]]
-* Add INI setting for displaying the focus when not aiming, see [[wiki|Free-Aiming#ini-settings]]
-* Fix focus collection on loading when a was weapon drawn
+* Add INI setting for also displaying the focus when *not* aiming, see [[wiki|Free-Aiming#ini-settings]]
+* Fix focus collection on loading when a weapon was drawn
 * Fix crossbow aiming animation (master stance) with low FPS (no longer interrupted)
 * Implement timed fade-out of projectiles in Gothic 1 as found in Gothic 2
 * Simplify initialization by setting debug visualization (Draw3D) to optional
