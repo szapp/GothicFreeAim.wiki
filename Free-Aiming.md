@@ -6,7 +6,7 @@ The Feature **Free Aiming** (`GFA_RANGED` and/or `GFA_SPELLS`) offers some funda
 
 [1. &nbsp; Fundamental Settings](#fundamental-settings)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1. &nbsp; GFA_STRAFING](#gfa_strafing)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.2. &nbsp; GFA_NO_AIM_NO_FOCUS](#gfa_no_aim_no_focus)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2. &nbsp; ~~GFA_NO_AIM_NO_FOCUS~~](#gfa_no_aim_no_focus)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.3. &nbsp; GFA_ROTATION_SCALE](#gfa_rotation_scale)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.4. &nbsp; GFA_CAMERA_X_SHIFT](#gfa_camera_x_shift)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.5. &nbsp; GFA_DEBUG_CONSOLE](#gfa_debug_console)  
@@ -26,7 +26,7 @@ The constants can be found in the file [config/settings.d](../blob/master/_work/
 ## GFA_STRAFING ##
 Enable/Disable the movement while aiming. This affects both ranged and spell combat, but is only applied to either if free aiming for them is initialized (`GFA_RANGED` and/or `GFA_SPELLS`).
 ## GFA_NO_AIM_NO_FOCUS ##
-Remove focus when not aiming. The focus (focus name and focus bar) will only be visible in combat when aiming. This prevents using ranged weapons or spells as enemy detector when running around with them drawn. This setting affects both ranged and spell combat, but is only applied to either if free aiming for them is initialized (`GFA_RANGED` and/or `GFA_SPELLS`).
+This constant is no longer a configuration setting. Since v1.1.0 it has been outsourced into the [INI settings](#ini-settings) for more freedom for the end user.
 ## GFA_ROTATION_SCALE ##
 Turn rate while aiming. This constant has by default a carefully chosen value and it is not recommended to change this constant. **This has nothing to do with mouse sensitivity.** Do not change if you don't know what you are doing. Affects Gothic 1 controls only.
 ## GFA_CAMERA_X_SHIFT ##
@@ -41,7 +41,16 @@ Some settings have been outsourced into the `Gothic.ini`-file to be made adjusta
 ```INI
 [GFA]
 freeAimingEnabled=1            ; Equivalent to the menu setting (on/off)
-focusUpdateIntervalMS=0        ; Increase to up to 500 for higher performance (not recommended)
+focusUpdateIntervalMS=0        ; Changes the frequency of focus collection
+                               ; Increase when performance is low (not recommended)
+showFocusWhenNotAiming=0       ; Show focus name and focus bar when not aiming
+                               ; When zero, this prevents using ranged weapons or
+                               ; spells as "enemy detector" when running around
+                               ; with them drawn. This setting affects both ranged
+                               ; and spell combat, with the exception of spells in
+                               ; Gothic 2 combat (player is continuously aiming).
+reticleSizePx=64               ; Reticle size in pixels (at its largest)
+                               ; Useful to increase with ultra high resolution
 overwriteControlSchemeRanged=0 ; Override ranged combat controls *)
 overwriteControlSchemeSpells=0 ; Override spell combat controls  *)
 
