@@ -4,10 +4,10 @@
 * Fix focus collection on loading when a was weapon drawn
 * Fix crossbow aiming animation (master stance) with low FPS (no longer interrupted)
 * Implement timed fade-out of projectiles in Gothic 1 as found in Gothic 2
-* Simplify initialization by setting debug visualization (Draw3D) to optional and no longer require it by default
+* Simplify initialization by setting debug visualization (Draw3D) to optional
 * Remove all dependencies on PermMem (View, FrameFunctions) and Interface (Print_S)
 * Remove all entries in SCRPTSAVE.SAV
-* Determine reticle textures by spell ID by default, removing the need for separate files for Gothic 1 and Gothic 2
+* Determine reticle textures by spell ID by default, removing the need for separate G1/G2 files
 * Fix override of memory protection when initialization spells only
 
 ### v1.0.1: Jan 2, 2018
