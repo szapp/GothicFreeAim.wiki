@@ -1,4 +1,4 @@
-<table><td><b>The most recent version of GFA will soon be available as patch.</b></td></table>
+<div align="center"><table width="100%"><td><b>The most recent version of GFA will soon be available as patch.</b></td></table></div>
 
 With the help of the [Ninja patch system](http://tiny.cc/GothicNinja), free aiming is now also available as stand-alone patch ready to be used along-side virtually any Gothic 1 or Gothic 2 modification.
 
