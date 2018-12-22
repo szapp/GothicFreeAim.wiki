@@ -5,7 +5,7 @@
 | [Version 1.08k_mod](https://www.worldofgothic.de/dl/download_6.htm)                                  | [Reportversion 2.6.0.0](https://www.worldofgothic.de/dl/download_278.htm)                                                                      |
 | [Systempack 1.7](https://forum.worldofplayers.de/forum/threads/1340357) or higher (**recommended**) | [Systempack 1.7](https://forum.worldofplayers.de/forum/threads/1340357) or higher (optional) |
 | [G1 Mod Development Kit (MDK)](https://www.worldofgothic.de/dl/download_28.htm)                       | [G2 Mod Development Kit (MDK)](https://www.worldofgothic.de/dl/download_94.htm) + [patch 2.6a](https://www.worldofgothic.de/dl/download_99.htm) |
-| [Ikarus 1.2](https://forum.worldofplayers.de/forum/threads/1299679)                                   | [Ikarus 1.2](https://forum.worldofplayers.de/forum/threads/1299679)                                                                           |
+| [Ikarus 1.2](https://forum.worldofplayers.de/forum/threads/1299679) or higher                         | [Ikarus 1.2](https://forum.worldofplayers.de/forum/threads/1299679) or higher                                                                           |
 | [LeGo 2.5.0](https://lego.worldofplayers.de) or higher                                                | [LeGo 2.5.0](https://lego.worldofplayers.de) or higher                                                                                        |
 
 
