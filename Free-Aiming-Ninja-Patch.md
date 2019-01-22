@@ -20,7 +20,7 @@ Simply copy the file ``Ninja_GFA.vdf`` into the directory ``[Gothic]\Data\``. To
 - Gothic 1: [Ninja_GFA.vdf](http://tiny.cc/G1_Ninja_GFA)  
 - Gothic 2: [Ninja_GFA.vdf](http://tiny.cc/G2_Ninja_GFA)
 
-The patches are also available in the [Spine Mod-Manager](https://forum.worldofplayers.de/forum/threads/1499872).
+The patches are also available in the [Spine Mod-Manager](https://clockwork-origins.com/tools#Spine).
 
 ## Remarks
 
