@@ -40,6 +40,8 @@ This function is called every time an NPC is hit (positive hit!) by a projectile
 **Note:** If [`GFA_TRUE_HITCHANCE`](Free-Aiming-For-Ranged-Combat#gfa_true_hitchance) is true, this function is called for ALL hits (all hits are positive hits).  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;If [`GFA_TRUE_HITCHANCE`](Free-Aiming-For-Ranged-Combat#gfa_true_hitchance) is false, this function is called for POSITIVE hits only.
 
+The global variable `GFA_ProjectilePtr` will contain the pointer to the projectile (`oCItem`) in question for the duration of the function. Outside of the function this variable will always be reset to zero.
+
 Ideas: 'ineffective' ranged weapons, armor materials immune to arrows, disable friendly-fire, maximum range, ...  
 Examples are given inside the function, but commented out to serve as inspiration of what is possible.
 ```C++
@@ -65,6 +67,8 @@ used to define the collision behavior for different materials or surface texture
 **Note:** Unlike most other config functions, this function is also called for NPC shooters!
 
 **CAUTION:** Unfortunately, all vobs in Gothic 1 belong to the `UNDEF` material group. With descriptive texture names, however, the material can be retrieved, e.g. `(STR_IndexOf(textures, "WOOD") != 1)`. At the end of this function, there is an elaborate check for all wooden textures in Gothic 1 to compensate for the lack of material groups.
+
+The global variable `GFA_ProjectilePtr` will contain the pointer to the projectile (`oCItem`) in question for the duration of the function. Outside of the function this variable will always be reset to zero.
 
 Ideas: projectiles get stuck in wood, always bounce off of metal, sometimes break when hitting stone, ...  
 Examples are given inside the function, but commented out to serve as inspiration of what is possible.
