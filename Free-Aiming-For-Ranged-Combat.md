@@ -42,7 +42,7 @@ ___
 # Config Functions #
 The configuration of this feature is found in the file [config/ranged.d](../blob/master/_work/data/Scripts/Content/GFA/config/ranged.d).
 
-The global variable `GFA_ProjectilePtr` that provides the current projectile, is set to zero for the functions below, because the projectile has not left the shooter. It's properties (like position or instance) are thus trivial to infer. The config function [GFA_GetInitialBaseDamage](#gfa_getinitialbasedamage) is the only shooting related function where the projectile pointer is provided. The other config functions mentioned above can be called from this function. This offers - for example - to attach an effect to the projectile depending on the draw force.
+The global variable `GFA_ProjectilePtr` that provides the current projectile, is set to zero for the functions below, because the projectile has not left the shooter. It's properties (like position or instance) are thus trivial to infer. The config function [GFA_GetInitialBaseDamage](#gfa_getinitialbasedamage) is the only shooting related function where the projectile pointer is provided. The other config functions mentioned below can be called from this function. This offers - for example - to attach an effect to the projectile depending on the draw force.
 
 ## GFA_GetDrawForce ##
 This function is called at the point of shooting a bow or a crossbow. The return value scales the gravity of the projectile in percent, where 0 is fast gravity drop-off and 100 is the straightest shot possible. Regardless of the percentage, however, all shots are impacted by gravity at the latest after [`GFA_TRAJECTORY_ARC_MAX`](#gfa_trajectory_arc_max) milliseconds.
