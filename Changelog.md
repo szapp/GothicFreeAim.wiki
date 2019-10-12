@@ -1,3 +1,20 @@
+### v1.2.0: Oct 12, 2019
+* Disable ranged combat modulators in default config: Default-config is now well-balanced
+
+  When installing the GFA scripts without modifying the configuration, the playing experience concerning accuracy should now come very close to the default-auto-aiming of the original game. Accuracy modulators, like variable draw force, weapon recoil, and decreased accuracy while moving are now disabled by default. Out of the box, ranged combat now really only adds free aiming and free movement with deterministic projectile gravity arc (plus other features like critical hits, re-usable projectiles and custom collision behaviors if initialized).
+
+* Temporarily provide projectile pointer to config using global variable `GFA_ProjectilePtr`
+
+  Most of the configuration functions now have access to the projectile that was/is being shot. This may be useful to retrieve its current location, attach a visual effect or simply check the projectile instance in case of a multi-munition feature. A pointer to the projectile is made available temporarily (for the duration of the config functions) in the global variable `GFA_ProjectilePtr`. At other times this variable is set to zero. The description of config functions for which this pointer is made available are updated in the wiki.
+* Add more safety checks to aiming at NPCs (head aim ray)
+* Fix spell reticle for firestorm in config
+
+  Previously, firestorm showed a wrong reticle.
+
+* Enable trigger collision fix for NPCs also
+
+  The undesired collision with triggers is now also fixed for NPC shooters. Previously this was the case for the player only.
+
 ### v1.1.0: Dec 9, 2018
 * Add INI setting for reticle size in pixels to better account for high resolutions, see [[wiki|Free-Aiming#ini-settings]]
 * Add INI setting for also displaying the focus when *not* aiming, see [[wiki|Free-Aiming#ini-settings]]
