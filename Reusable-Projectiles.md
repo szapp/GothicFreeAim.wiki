@@ -9,6 +9,8 @@ ____
 
 This function is called whenever a projectile (arrows and bolts) hits an NPC or stops in the world. There it can be decided whether to keep the projectile (in the world or in the inventory of the NPC), replace the it with a different instance (e.g. broken projectile that needs to be repaired) or to remove it.
 
+The global variable `GFA_ProjectilePtr` will contain the pointer to the projectile (`oCItem`) in question for the duration of the function. Outside of the function this variable will always be reset to zero.
+
 Ideas: exchange projectile for a 'used' or 'broken' one, require the possession of retrieval talent or tool, ...  
 There are a lot of examples given inside the function, they are all commented out and serve as inspiration of what is possible.
 ```C
