@@ -52,6 +52,8 @@ meant to design critical hits based on a specific bone of the model, but it can 
 to specify a "damage behavior". The damage behavior defines how much damage is eventually applied to the victim. This
 allows, e.g. to prevent a victim from dying, and instead knock it out with one shot (see examples in function).
 
+The global variable `GFA_ProjectilePtr` will contain the pointer to the projectile (`oCItem`) in question for the duration of the function. Outside of the function this variable will always be reset to zero.
+
 **Note:** This function is specific to active free aiming. For critical hits without free aiming see [GFA_GetCriticalHitAutoAim](#gfa_getcriticalhitautoaim) below.
 
 Ideas: incorporate weapon-specific stats, head shot talent, special knockout munition, dependency on target, ...  
@@ -71,6 +73,8 @@ func void GFA_GetCriticalHit(C_Npc target, string bone, C_Item weapon, int talen
 &nbsp;  
 ## GFA_GetCriticalHitAutoAim ##
 This function is analogous to [GFA_GetCriticalHit](#gfa_getcriticalhit) above, but is called when free aiming for ranged weapons is not active.
+
+The global variable `GFA_ProjectilePtr` will contain the pointer to the projectile (`oCItem`) in question for the duration of the function. Outside of the function this variable will always be reset to zero.
 
 **Note:** This function would not be necessary for Gothic 1, as it already has critical hits for auto aiming by default. Nevertheless, the original critical hit calculation of Gothic 1 is disabled and replaced by this function. This way, the critical hit chance can be manipulated if desired. The lines of code below for Gothic 1 are the same as default behavior of Gothic 1.
 
