@@ -46,4 +46,4 @@ Free aiming is available in two configurations that are accessible from the game
 </td>
 </tr></table>
 
-Additional settings can be made in the `Gothic.ini` as described [[here|Settings-for-Players##wiki-wrapper]].
+Additional settings can be made in the `Gothic.ini` as described [[here|Settings-for-Players#wiki-wrapper]].
