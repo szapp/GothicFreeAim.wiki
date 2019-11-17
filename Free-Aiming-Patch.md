@@ -1,12 +1,12 @@
 Free aiming is now also available as stand-alone patch ready to be used along-side virtually any Gothic 1 or Gothic 2 modification.
 
-The patch comes with an option to disable free aiming from the game menu and with all [[GFA features|Features#wiki-wrapper]] enabled, with the exception of re-usable projectiles, in order to not mess with the balance of the underlying mod.
+The patch comes with an option to disable free aiming from the game menu. All [[features|Features#wiki-wrapper]] are enabled except for re-usable projectiles, in order to not mess with the balance of the underlying mod.
 
 ## Requirements
 
-<table><tr><th>Gothic</th><th>Gothic II: NotR</th></tr>
-<tr><td><a href="https://www.worldofgothic.de/dl/download_6.htm">Version 1.08k_mod</a></td><td><a href="https://www.worldofgothic.de/dl/download_278.htm">Report version 2.6.0.0</a></td></tr>
-<tr><td colspan="2" align="center"><a href="https://tiny.cc/GothicNinja">Ninja 2</a> (or higher)</td></tr>
+<table><thead><tr><th>Gothic</th><th>Gothic II: NotR</th></tr></thead>
+<tbody><tr><td><a href="https://www.worldofgothic.de/dl/download_6.htm">Version 1.08k_mod</a></td><td><a href="https://www.worldofgothic.de/dl/download_278.htm">Report version 2.6.0.0</a></td></tr></tbody>
+<tbody><tr><td colspan="2" align="center"><a href="https://tiny.cc/GothicNinja">Ninja 2</a> (or higher)</td></tr></tbody>
 </table>
 
 ## Installation
@@ -24,11 +24,11 @@ The patch is also available in the [Spine Mod-Manager](https://clockwork-origins
 
 Free aiming is available in two configurations that are accessible from the game menu.<br>
 
-<table><tr>
+<table><tbody><tr>
 <td><code>OFF</code></td><td>Use Gothic's traditional auto aiming</td>
-</tr><tr>
+</tr></tbody><tbody><tr>
 <td><code>BALANCED</code></td><td>Free aiming in balanced configuration</td>
-</tr><tr>
+</tr></tbody><tbody><tr>
 <td><code>REALISTIC</code></td><td>More difficult with additional modulators on accuracy:<ul><li>If the bow is not drawn to its full extend (see reticle animation),
     <ul>
     <li>the shooting distance decreases (faster gravity drop)
@@ -44,6 +44,6 @@ Free aiming is available in two configurations that are accessible from the game
 <li>Moving while shooting reduces the accuracy by 20%
 </ul>
 </td>
-</tr></table>
+</tr></tbody></table>
 
 Additional settings can be made in the `Gothic.ini` as described [[here|Settings-for-Players#wiki-wrapper]].
