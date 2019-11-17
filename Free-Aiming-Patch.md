@@ -15,7 +15,7 @@ Simply copy the file ``FreeAiming.vdf`` into the directory ``[Gothic]\Data\``. T
 
 ## Download&nbsp;![](media/flagDE.png)&nbsp;![](media/flagEN.png)&nbsp;![](media/flagPL.png)&nbsp;![](media/flagRU.png)
 
-[FreeAiming.vdf](http://tiny.cc/FreeAimingPatch) (Gothic 1 and 2)  
+[FreeAiming.vdf](https://github.com/szapp/GothicFreeAim/releases/download/v1.2.0/FreeAimingPatch.zip) (Gothic 1 and 2)  
 
 The patch is also available in the [Spine Mod-Manager](https://clockwork-origins.com/tools#Spine).
 
