@@ -21,7 +21,7 @@ To get a feel for GFA and its features, it is available as enhancement to origin
 <a href="https://forum.worldofplayers.de/forum/threads/?p=25197786"><img src="https://upload.worldofplayers.de/files10/GFA_TITLE_LARGE_G2_trans_RU_600wid.png" alt="Gothic II - Свободное прицеливание" width="35%" /></a></div>
 <br>
 
-The links lead to the release threads in the World of Gothic Forum, where they can be downloaded. All modifications are also available in the [Spine Mod-Manager](https://clockwork-origins.com/tools#Spine).
+The links lead to the release threads in the World of Gothic Forum, where they can be downloaded. All modifications are also available in the [Spine Mod-Manager](https://clockwork-origins.com/spine/).
 ____
 
 It is worth mentioning, that the feature to collect and re-use shot projectiles introduces a balancing issue ([[details|Reduce-Projectiles#wiki-wrapper]]). This issue has been completely fixed in the demo mods. The script, that fixes this issue in the demo mods can be found [[here|Reduce-Projectiles#wiki-wrapper]] and may be used freely.  
