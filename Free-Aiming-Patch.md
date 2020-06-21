@@ -17,7 +17,7 @@ Simply copy the file ``FreeAiming.vdf`` into the directory ``[Gothic]\Data\``. T
 
 [FreeAiming.vdf](https://github.com/szapp/GothicFreeAim/releases/download/v1.2.0/FreeAimingPatch.zip) (Gothic 1 and 2)  
 
-The patch is also available in the [Spine Mod-Manager](https://clockwork-origins.com/tools#Spine).
+The patch is also available in the [Spine Mod-Manager](https://clockwork-origins.com/spine/).
 
 ## Settings
 
