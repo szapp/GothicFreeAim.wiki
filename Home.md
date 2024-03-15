@@ -30,6 +30,6 @@ that enables free aiming for ranged weapons and spells.**
 [[Settings for Players|Settings-for-Players#wiki-wrapper]]  
 [[Changelog|Changelog#wiki-wrapper]]  
 [[FAQ|FAQ#wiki-wrapper]]  
-[Support this project](https://ko-fi.com/szapp) &nbsp;<img src="[media/kofi1.png](https://github.com/szapp/GothicFreeAim/assets/20203034/49fbc81a-69b2-4ee2-bfcb-eae746546894)" alt="" height="15pt" />  
+[Support this project](https://ko-fi.com/szapp) &nbsp;<img src="https://github.com/szapp/GothicFreeAim/assets/20203034/49fbc81a-69b2-4ee2-bfcb-eae746546894" alt="" height="15pt" />  
 [[Acknowledgements|Acknowledgements#wiki-wrapper]]  
 [[Contact & Discussion|Contact-and-Discussion#wiki-wrapper]]</td></table></div>
