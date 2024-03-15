@@ -30,5 +30,6 @@ that enables free aiming for ranged weapons and spells.**
 [[Settings for Players|Settings-for-Players#wiki-wrapper]]  
 [[Changelog|Changelog#wiki-wrapper]]  
 [[FAQ|FAQ#wiki-wrapper]]  
+[[Support this project|Support-this-project#wiki-wrapper]]  
 [[Acknowledgements|Acknowledgements#wiki-wrapper]]  
 [[Contact & Discussion|Contact-and-Discussion#wiki-wrapper]]</td></table></div>
