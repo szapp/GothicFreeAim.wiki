@@ -20,6 +20,6 @@
 [[Settings for Players|Settings-for-Players#wiki-wrapper]]  
 [[Changelog|Changelog#wiki-wrapper]]  
 [[FAQ|FAQ#wiki-wrapper]]  
-[[Support this project|Support-this-project#wiki-wrapper]] <img src="https://github.com/szapp/GothicFreeAim/assets/20203034/49fbc81a-69b2-4ee2-bfcb-eae746546894" alt="" height="12pt" />  
+[[Support this project|Support-this-project#wiki-wrapper]] &nbsp;<img src="https://github.com/szapp/GothicFreeAim/assets/20203034/49fbc81a-69b2-4ee2-bfcb-eae746546894" alt="" height="12pt" />  
 [[Acknowledgements|Acknowledgements#wiki-wrapper]]  
 [[Contact & Discussion|Contact-and-Discussion#wiki-wrapper]]
