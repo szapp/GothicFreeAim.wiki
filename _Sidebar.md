@@ -20,6 +20,6 @@
 [[Settings for Players|Settings-for-Players#wiki-wrapper]]  
 [[Changelog|Changelog#wiki-wrapper]]  
 [[FAQ|FAQ#wiki-wrapper]]  
-[[Support this project|Support-this-project#wiki-wrapper]] <img src="https://storage.ko-fi.com/cdn/brandasset/logo_white_stroke.png?" alt="" height="15" />  
+[[Support this project|Support-this-project#wiki-wrapper]] <img src="https://github.com/szapp/GothicFreeAim/assets/20203034/49fbc81a-69b2-4ee2-bfcb-eae746546894" alt="" height="15" />  
 [[Acknowledgements|Acknowledgements#wiki-wrapper]]  
 [[Contact & Discussion|Contact-and-Discussion#wiki-wrapper]]
