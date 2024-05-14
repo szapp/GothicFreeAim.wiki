@@ -2,12 +2,12 @@
  * This file contains functions to reduce the number of items from NPC inventories, containers and from the world.
  * This script was kindly provided by Gothic Free Aim, free for use outside of its license.
  *
- * Gothic Free Aim - Free aiming for the video games Gothic 1 and Gothic 2 by Piranha Bytes
- * Copyright (C) 2016-2017  mud-freak (@szapp)
- * <http://github.com/szapp/GothicFreeAim>
+ * Gothic Free Aim
+ * Copyright (C) 2016-2024  Sören Zapp (aka. mud-freak, szapp)
+ * https://github.com/szapp/GothicFreeAim
  *
  * For elaborate documentation of this script, see
- * <http://github.com/szapp/GothicFreeAim/wiki/Reduce-Projectiles>
+ * https://github.com/szapp/GothicFreeAim/wiki/Reduce-Projectiles
  */
 
 
