@@ -1,42 +1,78 @@
 # Hit registration probability
 
 To represent a learnable character skill for ranged combat with bow and crossbow, Gothic implements a probability at which shots register based on the character skill.
-
-## Auto aiming
-
 The automatic aiming of Gothic calculates whether a shot hits or misses based on two criteria:
 
+- Character skill (dexterity in Gothic 1 amd hit chance talent in Gothic 2)
 - Distance to target
-- Character skill: dexterity (Gothic 1) or hit chance talent (Gothic 2)
 
-That makes sense here, because the percentage of registered hits should depend on the character skill.
-But it also takes into account that targets further away are harder to hit.
+Both are important, because the percentage of registered hits should depend on the character skill, but should also take into account that targets further away are harder to hit.
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="media/autoaim_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="media/autoaim.png">
-  <img alt="Autoaim" src="media/autoaim.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://gfa.szapp.de/wiki/media/autoaim_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://gfa.szapp.de/wiki/media/autoaim.png">
+  <img alt="Auto aiming" src="https://gfa.szapp.de/wiki/media/autoaim.png">
 </picture>
 </div>
 
-The figure above shows the percentage of shots that register a hit (vertical axis) depending on the distance to target (horizontal axis) for different character skill (colored curves).
-The left axes show the implementation for Gothic 1 based for different dexterity values, the right axes show the implementation for Gothic 2 based on hit chance talent, both at their default settings.
-For a specific distance, the probability of a hitting the target is indicated by the height where the curves intersect the distance on the vertical axis.
+The figure above shows the percentage of shots that register a hit (vertical axis) depending on the distance to target (horizontal axis) for different character skill values (colored curves).
+The left axes show the implementation for Gothic 1 based for different dexterity values, the right axes show Gothic 2 based on hit chance talent, both at their default settings.
+For a specific distance, the probability of a hitting the target is indicated on the vertical axis where the curves intersect the distance value.
 
 > **Example (Gothic 1, left graph)**  
-> At a distance of 20 meters the curve for a dexterity of 10, the percentage on the vertical axis shows 10%.
+> At a distance of 20 meters the 10-dexterity curve indicates a hit probability of 10% on the vertical axis.
 
-Based on the graphs, we can see that there are already difference between Gothic 1 and Gothic 2:
+Based on the graphs, we can spot difference between Gothic 1 and Gothic 2:
 
-In Gothic 1, the dexterity is equal to the hit percentage at *20 meters*:
-The chance of hitting a targets 20 meters away is the same as the current dexterity.
-In Gothic 2, however, the hit chance talent is equal to the hit percentage at a distance of *15 meters*.
-For closer targets the chance increases and targets further away become increasingly harder to hit.
-Furthermore, the hit percentage is linearly falling with increased distance in Gothic 1.
-For Gothic 2, the implementation is non-linear and serves to decrease the hit percentages towards the maximum distances for all hit chance talents.
+In Gothic 1, the character skill is equal to the hit percentage at *20 meters*, whereas in Gothic 2 that distance is *15 meters*.
+The hit percentage is linearly falling with increased distance in Gothic 1.
+For Gothic 2, however, the implementation is nonlinear and the hit probability approaches zero toward the maximum distance for all character skill values.
 
-## Free aiming
+> [!TIP]
+> If the default hit probability of Gothic's auto aiming is preferred for free aiming, refer to the configuration around [[GFA_TRUE_HITCHANCE|Free-Aiming-For-Ranged-Combat#gfa_true_hitchance]].
+
+# Free aiming
+
+> [!TIP]
+> A discussion of whether free aiming should even implement a hit probability is attached at the bottom of this article.
+
+<img align="left" alt="Scattering cone" src="https://gfa.szapp.de/wiki/media/cone.png">
+
+Imperfect shots will deviate from the aiming target with varying angles (colored areas; colors carry no meaning) forming a scattering cone (colored lines) around the perfect flight trajectory (gray line) expanding from the shooter (left).
+The implementation of hit probability is based on the circle area of the scattering cone (light gray circle).
+<br /><br />
+The radius of the cone is proportional to the character skill, such that uniform random sampling from the area of the circle results in the desired ratio of hits and misses.
+The illustration below shows a human model as target from the perspective of the shooter.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://gfa.szapp.de/wiki/media/schematic_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://gfa.szapp.de/wiki/media/schematic.png">
+  <img align="right" alt="Autoaim" src="https://gfa.szapp.de/wiki/media/autoaim.png">
+</picture>
+
+
+<br />
+
+<div align="justify">
+Centered around the aiming position (not indicated) are to circles.
+The inner circle (red) defines the space that is considered a positive hit (inside) or miss (outside).
+The outer circle (purple) is scaled in such a way that the ratio between the areas of the circles matches the character skill.
+
+For example, in the illustration, the player character has a 40% hit chance.
+The area of the smaller circle makes up 40% of the area of the larger circle.
+Points sampled uniformly from inside the outer circle at random will result in 40% of the points inside the inner circle (red area) and 60% of them will lie in the annulus between the two circle outlines (purple area).
+</div>
+
+
+
+
+
+
+
+
+
+# Discussion
 
 The first big question is *whether* hit percentages should be implemented in free aiming.
 
@@ -140,6 +176,7 @@ That requires the calculation of the hit probability to be split into two regime
 
 The implementation is based on the area of the base of the cone (see illustration above).
 The radius of the cone is proportional with the character skill, such that uniform random sampling from the area of the circle results in the desired ratio of hits and misses.
+The illustration shows a human model representing a target from the perspective of the shooter.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/schematic_dark.png">
@@ -147,14 +184,13 @@ The radius of the cone is proportional with the character skill, such that unifo
   <img align="left" alt="Autoaim" src="media/autoaim.png">
 </picture>
 
-Centered around the aiming position are to circles.
-The inner circle (red) defines what is considered a positive hit (inside) and miss (outside).
-The outer circle is scaled such that the ratio between the areas of the circles matches the character skill.
+Centered around the aiming position (not indicated) are to circles.
+The inner circle (red) defines the space that is considered a positive hit (inside) or miss (outside).
+The outer circle (purple) is scaled in such a way that the ratio between the areas of the circles matches the character skill.
+For example, in the illustration, the player character has a 40% hit chance.
+The area of the smaller circle makes up 40% of the area of the larger circle.
 
-> For example, in the illustration the character has a 40% hit chance.
-> The area of the smaller circle makes up 40% of the area of the larger circle.
-
-When now sampling points inside the outer circle uniformly at random, 40% of the points will lie inside the inner circle, 60% of the points will lie in the space between the two circle edges.
+Points sampled uniformly from inside the outer circle at random will result in 40% of the points inside the inner circle (red area) and 60% of them will lie in the space between the two circle edges (purple area).
 
 <div align="center">
 <picture>
