@@ -147,16 +147,14 @@ The radius of the cone is proportional with the character skill, such that unifo
   <img align="left" alt="Autoaim" src="media/autoaim.png">
 </picture>
 
-Everything falling within a circle of 50 cm radius (red) is considered a positive hit and everything outside is a miss.
-A second circle spans a radius such that the ratio between areas of the circles matches the 
+Centered around the aiming position are to circles.
+The inner circle (red) defines what is considered a positive hit (inside) and miss (outside).
+The outer circle is scaled such that the ratio between the areas of the circles matches the character skill.
 
+> For example, in the illustration the character has a 40% hit chance.
+> The area of the smaller circle makes up 40% of the area of the larger circle.
 
-A shot hitting within an inner circle (red) with a radius of 50 cm 
-
-
-
-
-
+When now sampling points inside the outer circle uniformly at random, 40% of the points will lie inside the inner circle, 60% of the points will lie in the space between the two circle edges.
 
 <div align="center">
 <picture>
