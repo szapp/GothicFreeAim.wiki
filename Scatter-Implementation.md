@@ -39,11 +39,12 @@ For Gothic 2, however, the implementation is nonlinear and the hit probability a
 
 <img align="left" alt="Scattering cone" src="https://gfa.szapp.de/wiki/media/cone.png">
 
+To implement hit probability, the precision of shots as manipulated based on character skill.
 Imperfect shots will deviate from the aiming target with varying angles (colored areas; colors carry no meaning) forming a scattering cone (colored lines) around the perfect flight trajectory (gray line) expanding from the shooter (left).
 The implementation of hit probability is based on the circle area of the scattering cone (light gray circle).
 <br /><br />
 The radius of the cone is proportional to the character skill, such that uniform random sampling from the area of the circle results in the desired ratio of hits and misses.
-The illustration below shows a human model as target from the perspective of the shooter.
+The illustration below shows a human model as target super imposed with the cone circle from the perspective of the shooter.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://gfa.szapp.de/wiki/media/schematic_dark.png">
@@ -55,22 +56,32 @@ The illustration below shows a human model as target from the perspective of the
 <br />
 
 <div align="justify">
-Centered around the aiming position (not indicated) are to circles.
-The inner circle (red) defines the space that is considered a positive hit (inside) or miss (outside).
+Centered around the aiming position (not indicated) are two circles.
+The inner circle (red) defines the area that is considered a positive hit (inside) or miss (outside).
 The outer circle (purple) is scaled in such a way that the ratio between the areas of the circles matches the character skill.
 
-For example, in the illustration, the player character has a 40% hit chance.
-The area of the smaller circle makes up 40% of the area of the larger circle.
+Consider the player character has a 40% hit chance.
+The area of the smaller circle then makes up 40% of the area of the larger circle.
 Points sampled uniformly from inside the outer circle at random will result in 40% of the points inside the inner circle (red area) and 60% of them will lie in the annulus between the two circle outlines (purple area).
 </div>
 
+That sampling procedure follows the Monte-Carlo method and will here verify (in simulation) that the circle radii are chosen correctly.
 
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/study_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="media/study.png">
+  <img alt="Autoaim" src="media/study.png">
+</picture>
+</div>
 
-
-
-
-
-
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/scatter_grid_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="media/scatter_grid.png">
+  <img alt="Autoaim" src="media/autoaim.png">
+</picture>
+</div>
 
 # Discussion
 
@@ -191,31 +202,3 @@ For example, in the illustration, the player character has a 40% hit chance.
 The area of the smaller circle makes up 40% of the area of the larger circle.
 
 Points sampled uniformly from inside the outer circle at random will result in 40% of the points inside the inner circle (red area) and 60% of them will lie in the space between the two circle edges (purple area).
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="media/study_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="media/study.png">
-  <img alt="Autoaim" src="media/study.png">
-</picture>
-</div>
-
-
-
-
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="media/scatter_grid_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="media/scatter_grid.png">
-  <img alt="Autoaim" src="media/autoaim.png">
-</picture>
-</div>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="media/schematic_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="media/schematic.png">
-  <img alt="Autoaim" src="media/autoaim.png">
-</picture>
-</div>
