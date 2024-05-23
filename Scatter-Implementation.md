@@ -10,9 +10,9 @@ Both are important, because the percentage of registered hits should depend on t
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gfa.szapp.de/wiki/media/autoaim_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://gfa.szapp.de/wiki/media/autoaim.png">
-  <img alt="Auto aiming" src="https://gfa.szapp.de/wiki/media/autoaim.png">
+  <source media="(prefers-color-scheme: dark)" srcset="media/autoaim_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="media/autoaim.png">
+  <img alt="Auto aiming" src="media/autoaim.png">
 </picture>
 </div>
 
@@ -37,7 +37,7 @@ For Gothic 2, however, the implementation is nonlinear and the hit probability a
 > [!TIP]
 > A discussion of whether free aiming should even implement a hit probability is attached at the bottom of this article.
 
-<img align="left" alt="Scattering cone" src="https://gfa.szapp.de/wiki/media/cone.png">
+<img align="left" alt="Scattering cone" src="media/cone.png">
 
 To implement hit probability, the precision of shots is manipulated based on character skill.
 Imperfect shots will deviate from the aiming target with varying angles (colored areas; colors carry no meaning) forming a scattering cone (colored lines) around the perfect flight trajectory (gray line) expanding from the shooter (left).
@@ -47,9 +47,9 @@ The radius of the cone is proportional to the character skill, such that uniform
 The illustration below shows a human model as target superimposed with the cone circle from the perspective of the shooter.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gfa.szapp.de/wiki/media/schematic_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://gfa.szapp.de/wiki/media/schematic.png">
-  <img align="right" alt="Schematic" src="https://gfa.szapp.de/wiki/media/autoaim.png">
+  <source media="(prefers-color-scheme: dark)" srcset="media/schematic_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="media/schematic.png">
+  <img align="right" alt="Schematic" src="media/autoaim.png">
 </picture>
 
 
@@ -96,7 +96,7 @@ For reference the numerical hit probability (non-simulated) of Gothic 2 is shown
    This design choice is explained further below.
 
 As indicated in the bottom right panel, the sample radius is artificially compressed.
-While the points are in fact sampled from the full area of the sample circle, any point to far outside is clamped to a maximum deviation.
+While the points are in fact sampled from the full area of the sample circle, any point too far outside is clamped to a maximum deviation.
 This results in many points forming an outline around the sample area.
 This design choice does not affect the hit probability and is done to avoid projectiles to stray too far for a better visual experience.
 
@@ -123,7 +123,7 @@ Nevertheless, the hit probabilities are slightly elevated.
 As briefly explained above, this is a variation based on the use of the human model.
 
 Most models in the game have a quite small surface area when facing (and running towards) the player.
-On average across all Gothic 2 NPC and monster models that surface area amounts to a circle of 47.3 cm.
+On average across all Gothic 2 NPC and monster models that surface area amounts to a circle with a radius of 47.3 cm.
 This size matches the implementation closely (50 cm radius for hits considered) and ensures that the hit probability is - on average - in line with the auto aiming.
 
 <div align="center">
@@ -214,7 +214,7 @@ The hit probability always left players unsatisfied and certainly did not fully 
 # Spread area
 
 The new implementation (version >= 1.4) tackles the problem anew.
-Please view the figures below to convince yourself of the implementation.
+Please view the figures above to convince yourself of the implementation.
 
 First, it is important to acknowledge the unnatural hit probability of Gothic's auto aiming.
 It is impossible to both have physically realistic spread and also mimic Gothic's hit probability.
