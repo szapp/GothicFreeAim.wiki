@@ -39,51 +39,107 @@ For Gothic 2, however, the implementation is nonlinear and the hit probability a
 
 <img align="left" alt="Scattering cone" src="https://gfa.szapp.de/wiki/media/cone.png">
 
-To implement hit probability, the precision of shots as manipulated based on character skill.
+To implement hit probability, the precision of shots is manipulated based on character skill.
 Imperfect shots will deviate from the aiming target with varying angles (colored areas; colors carry no meaning) forming a scattering cone (colored lines) around the perfect flight trajectory (gray line) expanding from the shooter (left).
 The implementation of hit probability is based on the circle area of the scattering cone (light gray circle).
 <br /><br />
 The radius of the cone is proportional to the character skill, such that uniform random sampling from the area of the circle results in the desired ratio of hits and misses.
-The illustration below shows a human model as target super imposed with the cone circle from the perspective of the shooter.
+The illustration below shows a human model as target superimposed with the cone circle from the perspective of the shooter.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://gfa.szapp.de/wiki/media/schematic_dark.png">
   <source media="(prefers-color-scheme: light)" srcset="https://gfa.szapp.de/wiki/media/schematic.png">
-  <img align="right" alt="Autoaim" src="https://gfa.szapp.de/wiki/media/autoaim.png">
+  <img align="right" alt="Schematic" src="https://gfa.szapp.de/wiki/media/autoaim.png">
 </picture>
 
 
 <br />
 
 <div align="justify">
-Centered around the aiming position (not indicated) are two circles.
+Centered around the aiming position (not visualized) are two concentric circles.
 The inner circle (red) defines the area that is considered a positive hit (inside) or miss (outside).
 The outer circle (purple) is scaled in such a way that the ratio between the areas of the circles matches the character skill.
 
-Consider the player character has a 40% hit chance.
+Consider the player character has a 40% skill.
 The area of the smaller circle then makes up 40% of the area of the larger circle.
-Points sampled uniformly from inside the outer circle at random will result in 40% of the points inside the inner circle (red area) and 60% of them will lie in the annulus between the two circle outlines (purple area).
+Points sampled uniformly from inside the outer circle at random will result in 40% of the points inside the inner circle (red area) and 60% of them will lie in the annulus, the space between the two circle outlines (purple area).
 </div>
 
 That sampling procedure follows the Monte-Carlo method and will here verify (in simulation) that the circle radii are chosen correctly.
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="media/study_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="media/study.png">
-  <img alt="Autoaim" src="media/study.png">
-</picture>
-</div>
+# Monte Carlo simulation
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/scatter_grid_dark.png">
   <source media="(prefers-color-scheme: light)" srcset="media/scatter_grid.png">
-  <img alt="Autoaim" src="media/autoaim.png">
+  <img alt="MonteCarlo" src="media/autoaim.png">
 </picture>
 </div>
 
+Each panel in the figure above shows the location of 2500 sampled points within the sample radius (circle outline not shown).
+The data points are superimposed onto a human model and the sample radius is scaled proportionally to the distance and character skill in each panel.
+Points that intersect with the human model are colored in red.
+Their percentage is indicated under each illustration as *Simulated hits*.
+The percentage of points that instead fall inside the hit radius (compare smaller circle in the figure above), are denoted as *Monte-Carlo* percentage.
+For reference the numerical hit probability (non-simulated) of Gothic 2 is shown as *G2 autoaim*.
+
+1. Focus first on the middle column.
+   At 15 meters distance, simulated hits, Monte Carlo sampling and Gothic's auto aim closely match the character skill.
+
+2. At closer distances (left column), simulated hits sometimes falls short of the respective auto aim probabilities.
+   This is due to the choice of the human model in this case, as the Monte Carlo sampling in fact reaches the correct percentages.
+   Slight inaccuracies are to be expected and not all targets in-game are humanoid!
+
+3. At further distances, unlike the auto aim percentage, both Monte Carlo and simulated hits remain at character skill.
+   Indeed, the sampling radius stays fixed beyond a distance of 15 meters.
+   This design choice is explained further below.
+
+As indicated in the bottom right panel, the sample radius is artificially compressed.
+While the points are in fact sampled from the full area of the sample circle, any point to far outside is clamped to a maximum deviation.
+This results in many points forming an outline around the sample area.
+This design choice does not affect the hit probability and is done to avoid projectiles to stray too far for a better visual experience.
+
+The schematic figure before hinted at two regions in the human model that pose additional hit zones.
+In the Monte Carlo simulation figure here, it is evident that these additional areas create artifacts and increase the hit probability.
+But the effects are limited and in favor of free aiming at distances.
+
+# In-game experience
+
+While simulations offer a good metric, they do not reflect the experience in the game.
+The radii of both sampling and hit circles (see above) were carefully adjusted in a controlled environment.
+In a semi-automated process the player character shot at a stationary humanoid target using six different character skill values, at ten different fixed shooting distances with 1000 shots each.
+
+The goal was to mimic the hit probability of the auto aim of Gothic 2 at close distances.
+Unlike auto aiming, however, the hit probability should remain at the character skill at distances beyond 15 meters.
+As larger distances become naturally harder to navigate in free aiming, an artificial decrease in hit probability is avoided.
+
+The figure below is setup the same way as the figure at the top of this article:
+Curves for different character skills show the hit probability (vertical axis) at different distances (horizontal axis).
+The left axes show the actual hit on the target and the right axes show the hits based Monte Carlo - both in-game.
+The Monte Carlo sampling serves as a verification of the implementation as it faithfully matches the underlying numerical simulations (underneath in color).
+The shots on target align well too.
+Nevertheless, the hit probabilities are slightly elevated.
+As briefly explained above, this is a variation based on the use of the human model.
+
+Most models in the game have a quite small surface area when facing (and running towards) the player.
+On average across all Gothic 2 NPC and monster models that surface area amounts to a circle of 47.3 cm.
+This size matches the implementation closely (50 cm radius for hits considered) and ensures that the hit probability is - on average - in line with the auto aiming.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/study_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="media/study.png">
+  <img alt="Freeaim" src="media/study.png">
+</picture>
+</div>
+
+This concludes the documentation of the hit probability implementation in free aiming. Below, there is further discussion.
+
 # Discussion
+
+This section explains the design choices made.
+Let's start from the beginning.
 
 The first big question is *whether* hit percentages should be implemented in free aiming.
 
@@ -182,23 +238,3 @@ Based on these points, the hit probability for free aiming should
 2. Stay constant beyond 15 meters with character skill = hit probability
 
 That requires the calculation of the hit probability to be split into two regimes (distance < 15 meters and distance >= 15 meters), with the first regime being non-linear and both involving the aiming distance.
-
-# Implementation
-
-The implementation is based on the area of the base of the cone (see illustration above).
-The radius of the cone is proportional with the character skill, such that uniform random sampling from the area of the circle results in the desired ratio of hits and misses.
-The illustration shows a human model representing a target from the perspective of the shooter.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="media/schematic_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="media/schematic.png">
-  <img align="left" alt="Autoaim" src="media/autoaim.png">
-</picture>
-
-Centered around the aiming position (not indicated) are to circles.
-The inner circle (red) defines the space that is considered a positive hit (inside) or miss (outside).
-The outer circle (purple) is scaled in such a way that the ratio between the areas of the circles matches the character skill.
-For example, in the illustration, the player character has a 40% hit chance.
-The area of the smaller circle makes up 40% of the area of the larger circle.
-
-Points sampled uniformly from inside the outer circle at random will result in 40% of the points inside the inner circle (red area) and 60% of them will lie in the space between the two circle edges (purple area).
