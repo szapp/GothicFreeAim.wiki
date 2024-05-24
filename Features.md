@@ -60,7 +60,7 @@ In both Gothic 1 and Gothic 2, arrows and bolts vanish upon hitting a surface by
 
 The details of this feature are [[customizable|Reusable-Projectiles#wiki-wrapper]], e.g. conditions under which a projectile is collectable or it may be replaced by a "used" or broken projectile.
 
-> ![Note]
+> [!Note]
 > This feature requires re-balancing the amount of projectiles present in the world. By default, there would be too many, as a large number can be re-used. More information and a script that re-balances this easily is provided [[here|Reduce-Projectiles#wiki-wrapper]].
 
 ## Custom Collisions
