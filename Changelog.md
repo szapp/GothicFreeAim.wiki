@@ -1,3 +1,19 @@
+### v1.4.0: TBA
+* Complete overhaul of hit probability implementation, see [[implementation|Hit-Probability#wiki-wrapper]]
+
+  The hit probability with free aiming should now finally be less frustrating and matches the character skill level. At larger distances the hit probability no longer decreases but stays constant to make free aiming at larger distances viable.
+
+* Increase the projectile gravity slightly from 0.1 to 0.15
+* Add Monte Carlo statistics to shooting statistics, see [[console commands|https://github.com/szapp/GothicFreeAim/wiki/Debugging-and-Console-Commands#wiki-wrapper]]
+* Rename and prefix reticle texture files with `"GFA_"` for compatibility
+* Prefix reticle texture name constants in [config/reticleTextures.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticleTextures.d) and some internal constants with `"GFA_"`
+* Move the file tree of the System scripts into a subdirectory `GFA` for consistency
+* Explicitly define and outsource possibly non-existent prototypes of the System script instances into [System/GFA/prototypes](../blob/master/_work/data/Scripts/System/GFA/prototypes)
+* Update the menu instance integration and change the constants, e.g. `MENU_ID_GFA` to `GFA_MENU_ID`
+* Wrap calls to (possibly non-existent) functions in safety checks and helper functions, including a Daedalus hook into `C_CanNpcCollideWithSpell` to make the integration easier
+* Add instructions to [README](../blob/master/README.md) for integrating the GitHub repository as submodule
+* Update the license information to use the author's full name
+
 ### v1.2.0: Oct 12, 2019
 * Disable ranged combat modulators in default config: Default-config is now well-balanced
 

@@ -1,5 +1,3 @@
-# Hit registration probability
-
 To represent a learnable character skill for ranged combat with bow and crossbow, Gothic implements a probability at which shots register based on the character skill.
 The automatic aiming of Gothic calculates whether a shot hits or misses based on two criteria:
 

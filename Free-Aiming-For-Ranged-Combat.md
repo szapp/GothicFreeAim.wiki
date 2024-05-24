@@ -30,6 +30,7 @@ The constants can be found in the file [config/settings.d](../blob/master/_work/
 
 ## GFA_TRUE_HITCHANCE ##
 Enable hit chance by accuracy and physical scattering of shots (true), or disable to use Gothic's default hit chance calculated by hitchance and distance (Gothic 2) or dexterity and distance (Gothic 1).
+For more details about the hit probability in free aiming, read about the [[implementation|Hit-Probability#wiki-wrapper]].
 ## GFA_UPDATE_RET_SHOOT ##
 Also update the reticle while the shooting/reloading animation plays. If set to false, the reticle will remain the same in between shots.
 ## GFA_TRAJECTORY_ARC_MAX ##
@@ -65,6 +66,7 @@ returns  | Draw force in percent (0 = no drop, 100 = maximum drop in gravity).
 &nbsp;
 ## GFA_GetAccuracy ##
 This function is called at the point of shooting a bow or a crossbow. The return value scales the accuracy of the projectile in percent, where 0 is maximum scattering and 100 is precisely on target.
+For more details about the hit probability in free aiming, read about the [[implementation|Hit-Probability#wiki-wrapper]].
 
 **Note:** This function is only used, if [`GFA_TRUE_HITCHANCE`](#gfa_true_hitchance) is set to true. Otherwise, Gothic's default hit chance calculation (based on skill and distance from target) is used and the accuracy defined here does not take effect!
 

@@ -39,6 +39,7 @@ Free aiming for ranged weapons includes the most sub-features. Here is an unsort
   Instead of the default Gothic hit chance, by which only a fraction of shots are registered on the target, the
   hit chance is implemented by scattering the shots. This accuracy is scaled with the weapon hit chance in Gothic 2
   and with dexterity in Gothic 1, where a value 100 corresponds to 100% accuracy, which is 0% scattering of shots.
+  For more details, read about the [[implementation|Hit-Probability#wiki-wrapper]].
 
 These sub-features are highly [[customizable|Free-Aiming-For-Ranged-Combat#wiki-wrapper]]. The above details show the example configuration that is set by default.
 

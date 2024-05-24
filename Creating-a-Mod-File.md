@@ -8,7 +8,7 @@ Here is a list of files to include in the final `mod` file, when packing your mo
     - `_work\data\Scripts\_compiled\SFX.dat`
     - `_work\data\Scripts\_compiled\VisualFX.dat`
 - The compiled reticle textures. Make sure all necessary textures are present! Only the ones that have previously been used in the game will be compiled and are present: Just launch the game see/check each referenced reticle in the game once.
-    - `_work\data\Textures\_compiled\RETICLE*-C.TEX`
+    - `_work\data\Textures\_compiled\GFA_RETICLE*-C.TEX`
 - The compiled animations. Make sure all necessary animations are present! The overlays (master bow and crossbow stance) have to be applied at least once before the game will compile them.
 
   **Gothic 1 *and* Gothic 2**
@@ -37,7 +37,7 @@ Here are two complete templates `vm` batch file for use with the [GothicVDFS-too
 Comment=[NAME OF YOUR MOD]
 [FILES]
 _work\DATA\Scripts\_compiled\*.DAT -r
-_work\DATA\Textures\_compiled\RETICLE*-C.TEX -r
+_work\DATA\Textures\_compiled\GFA_RETICLE*-C.TEX -r
 _work\DATA\Anims\_compiled\HUMANS*_AIM_MOVE*.MAN -r
 _work\DATA\Anims\_compiled\HUMANS*_AIM_HURT.MAN -r
 _work\DATA\Anims\HUMANS.MDS -r
@@ -54,7 +54,7 @@ _work\DATA\Anims\MDS_OVERLAY\HUMANS_BOWT2.MDS -r
 Comment=[NAME OF YOUR MOD]
 [FILES]
 _work\data\Scripts\_compiled\*.DAT -r
-_work\data\Textures\_compiled\RETICLE*-C.TEX -r
+_work\data\Textures\_compiled\GFA_RETICLE*-C.TEX -r
 _work\data\Anims\_compiled\HUMANS.MSB -r
 _work\data\Anims\_compiled\HUMANS_BOWT2.MSB -r
 _work\data\Anims\_compiled\HUMANS_CBOWT2.MSB -r

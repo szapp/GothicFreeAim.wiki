@@ -17,27 +17,27 @@ Please respect my efforts and accredit my work in your project accordingly by vi
     - In `_work\data\Scripts\Content\Gothic.src`, somewhere **after** Ikarus, LeGo and `AI\AI_INTERN\FOCUS.D`, add
       ```
       GFA\GFA_G2.src
-      ````
+      ```
     - In `_work\data\Scripts\System\Camera.src`, at the end, add
       ```
-      Camera\CamInstGFA.d
+      GFA\Camera.src
       ```
     - In `_work\data\Scripts\System\ParticleFX.src`, at the end, add
-       ```
-       PFX\PfxInstGFA_G2.d
-       ```
+      ```
+      GFA\PFX_G2.src
+      ```
     - In `_work\data\Scripts\System\SFX.src`, at the end, add
-       ```
-       SFX\SfxInstGFA.d
-       ```
+      ```
+      GFA\SFX.src
+      ```
     - In `_work\data\Scripts\System\VisualFX.src`, at the end, add
-       ```
-       VisualFX\VisualFxInstGFA.d
-       ```
+      ```
+      GFA\VisualFX.src
+      ```
     - In `_work\data\Scripts\System\Menu.src`, between `_intern\menu.d` and `menu\menu_main.d`, add
-       ```
-       Menu\Menu_Opt_Game_GFA.d
-       ```
+      ```
+      GFA\Menu.src
+      ```
 4. <a name="inst4"></a>Add a new menu entry to the options game menu. With this users can enable and disable free aiming from the options menu. Keep in mind, that there are still players preferring keyboard controls over mouse. Free aiming will always be possible to disable in the `Gothic.ini` file.
 
     - In `_work\data\Scripts\System\Menu\Menu_Opt_Game.d` find `items[XX] = "MENUITEM_GAME_BACK";` in the instance
@@ -60,13 +60,19 @@ Please respect my efforts and accredit my work in your project accordingly by vi
       posy = MENU_BACK_Y+300;
       ```
 
-    - In `_work\data\Scripts\System\Menu\Menu_Opt_Game_GFA.d` set the constant `MENU_ID_GFA` to the next
+    - In `_work\data\Scripts\System\GFA\instances\Menu_Opt_GFA.d` set the constant `GFA_MENU_ID` to the next
       available slot in the menu, typically `(XX-1)/2` which is 7 by default. For example:
       ```D
-      const int  MENU_ID_GFA      = 7; // Next available Y-spot in the menu
+      const int  GFA_MENU_ID        = 7; // Next available Y-spot in game menu = entry number
       ```
 
     - In the same file you might have to adjust the menu labels. By default they are in German.
+      ```D
+      // Menu text labels
+      const string GFA_MENU_LABEL   = "Freies Zielen";            // "Free aiming"
+      const string GFA_MENU_CHOICES = "aus|an";                   // "off|on"
+      const string GFA_MENU_DESCR   = "Erfordert Maus Steuerung"; // "Requires mouse controls"
+      ```
 
 5. <a name="inst5"></a>In `_work\data\Scripts\Content\Story\Startup.d` find the function `INIT_Global()`. Inside, either somewhere *after* Ikarus and LeGo or *instead* of them, initialize Gothic Free Aim with
     ```D
@@ -81,18 +87,11 @@ Please respect my efforts and accredit my work in your project accordingly by vi
     &nbsp;  
     If you initialize LeGo *before* GFA, make sure to do so with the necessary LeGo packages for GFA (`LeGo_All` is
     not enough!): [[Required Lego Packages|Features-and-Configuration#required-lego-packages]].
-6. <a name="inst6"></a>If you are using the feature `GFA_SPELLS`, it is recommended to add the following lines at the beginning of the function `C_CanNpcCollideWithSpell()` in the file `_work\data\Scripts\Content\AI\Magic\C_CanNpcCollideWithSpell.d` to restrict the range of spells (the AI does not react to damage beyond a certain distance).
-    ```D
-    // Do not damage beyond maximum fighting range (AI does not react)
-    if (Npc_GetDistToNpc(self, other) > FIGHT_DIST_CANCEL) {
-        return COLL_DONOTHING;
-    };
-    ```
-7. <a name="inst7"></a>In `_work\data\Anims\Humans.mds` add the lines as indicated in `_work\data\Anims\Humans.mds.additions`. Make sure you add the lines **before** the two closing brackets "`} }`" at the end of the
+6. <a name="inst6"></a>In `_work\data\Anims\Humans.mds` add the lines as indicated in `_work\data\Anims\Humans.mds.additions`. Make sure you add the lines **before** the two closing brackets "`} }`" at the end of the
     file.  
     Do the same analogous for `_work\data\Anims\MDS_Overlay\Humans_BowT2.mds.additions` and
     `_work\data\Anims\MDS_Overlay\Humans_CBowT2.mds.additions`.
-8. <a name="inst8"></a>Backup and delete the following files
+7. <a name="inst7"></a>Backup and delete the following files
     - `_work\data\Anims\_compiled\HUMANS.MSB`
     - `_work\data\Anims\_compiled\HUMANS_BOWT2.MSB`
     - `_work\data\Anims\_compiled\HUMANS_CBOWT2.MSB`

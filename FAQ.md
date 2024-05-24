@@ -48,7 +48,7 @@ GFA is made for Gothic 1 and Gothic 2 - NotR.
 
 ### Do balancing issues arise from GFA?
 
-It is difficult to answer this question with a clear "no". GFA with all its features has been carefully tested by a group of dedicated testers that contributed a lot to adjusting any aspect of it to match the Gothic games' defaults. Eventually, the hit chance by scattering was brought very close to what is found in Gothic. Difference is noticeable at larger distances (more difficult with free aiming), however this well compensated by the ability to walk backwards while aiming.
+It is difficult to answer this question with a clear "no". GFA with all its features has been carefully tested by a group of dedicated testers that contributed a lot to adjusting any aspect of it to match the Gothic games' defaults. Eventually, the hit chance by scattering was brought very close to what is found in Gothic. For more details, read about the [[implementation|Hit-Probability#wiki-wrapper]]. Free aiming offers an advantage by the ability to walk backwards while aiming.
 
 The re-usable projectile feature (`GFA_REUSE_PROJECTILES`) is the remaining sub-feature that really has impact on balance. Since projectiles can be collected and re-used, the number of arrows and bolts in the world has to be adjusted. Read on [[here for more details and recommendations|Features-and-Configuration#recommended-initialization]].
 <div align="right"><a href="#wiki-wrapper">Back to top</a></div>
