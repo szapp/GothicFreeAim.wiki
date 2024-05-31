@@ -1,8 +1,6 @@
 ### v1.4.0: TBA
-* Complete overhaul of hit probability implementation, see [[implementation|Hit-Probability#wiki-wrapper]]
-
-  The hit probability with free aiming should now finally be less frustrating and matches the character skill level. At larger distances the hit probability no longer decreases but stays constant to make free aiming at larger distances viable.
-
+* Complete overhaul of hit probability implementation, see [[implementation|Hit-Probability#wiki-wrapper]]  
+  The hit probability with free aiming should now finally be less frustrating and now matches the character skill level across distances. At larger distances the hit probability no longer decreases but stays constant to reflect the decay of accuracy with distance in a natural way. This make free aiming at larger distances viable and comparable to auto aiming.
 * Increase the projectile gravity slightly from 0.1 to 0.15
 * Add Monte Carlo statistics to shooting statistics, see [[console commands|https://github.com/szapp/GothicFreeAim/wiki/Debugging-and-Console-Commands#wiki-wrapper]]
 * Rename and prefix reticle texture files with `"GFA_"` for compatibility
