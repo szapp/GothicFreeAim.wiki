@@ -108,7 +108,9 @@ While simulations offer a good metric, they do not reflect the experience in the
 The radii of both sampling and hit circles (see above) were carefully adjusted in a controlled environment.
 In a semi-automated process the player character shot at a stationary humanoid target using six different character skill values, at ten different fixed shooting distances with 1000 shots each.
 
-<img align="center" alt="empirical tests" src="media/empirical.png" />
+<div align="center">
+   <img alt="empirical tests" src="media/empirical.png" />
+</div>
 
 The goal was to mimic the hit probability of the auto aim of Gothic 2 at close distances.
 Unlike auto aiming, however, the hit probability should remain at the character skill at distances beyond 15 meters.
