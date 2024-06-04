@@ -1,9 +1,13 @@
 ### v1.4.0: TBA
 * Complete overhaul of hit probability implementation, see [[implementation|Hit-Probability#wiki-wrapper]]  
   The hit probability with free aiming should now finally be less frustrating and now matches the character skill level across distances. At larger distances the hit probability no longer decreases but stays constant to reflect the decay of accuracy with distance in a natural way. This make free aiming at larger distances viable and comparable to auto aiming.
-* Increase the projectile gravity slightly from 0.1 to 0.15
 * Add Monte Carlo statistics to shooting statistics, see [[console commands|https://github.com/szapp/GothicFreeAim/wiki/Debugging-and-Console-Commands#wiki-wrapper]]
-* Rename and prefix reticle texture files with `"GFA_"` for compatibility
+* Change the *default* configuration to match the FreeAiming patch (files in `Content/GFA/config`). The configuration is still fully customizable.  
+  - `collisions.d`: By default disable friendly-fire for the player and the Gothic 1 free mine Gorn fix  
+  - `ranged.d`: By default disable variable draw force (always 100%) and make accuracy, recoil, and base damage depend on menu settings
+  - `criticalHit.d`: By default adjust variable names and use constants instead of inline strings  
+  - `settings.d`: By default increase the projectile gravity slightly from 0.1 to 0.15  
+  - `reticle.d` and `reticleTextures.d`: Rename and prefix reticle texture files with `"GFA_"` for compatibility
 * Prefix reticle texture name constants in [config/reticleTextures.d](../blob/master/_work/data/Scripts/Content/GFA/config/reticleTextures.d) and some internal constants with `"GFA_"`
 * Move the file tree of the System scripts into a subdirectory `GFA` for consistency
 * Explicitly define and outsource possibly non-existent prototypes of the System script instances into [System/GFA/prototypes](../blob/master/_work/data/Scripts/System/GFA/prototypes)
