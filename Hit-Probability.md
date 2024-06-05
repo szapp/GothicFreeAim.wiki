@@ -47,7 +47,7 @@ The illustration below shows a human model as target superimposed with the cone 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/schematic_dark.png">
   <source media="(prefers-color-scheme: light)" srcset="media/schematic.png">
-  <img align="right" alt="Schematic" src="media/autoaim.png">
+  <img align="right" alt="Schematic" src="media/schematic.png">
 </picture>
 
 
@@ -71,7 +71,7 @@ That sampling procedure follows the Monte-Carlo method and will here verify (in 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/scatter_grid_dark.png">
   <source media="(prefers-color-scheme: light)" srcset="media/scatter_grid.png">
-  <img alt="MonteCarlo" src="media/autoaim.png">
+  <img alt="MonteCarlo" src="media/scatter_grid.png">
 </picture>
 </div>
 
