@@ -240,3 +240,15 @@ Based on these points, the hit probability for free aiming should
 2. Stay constant beyond 15 meters with character skill = hit probability
 
 That requires the calculation of the hit probability to be split into two regimes (distance < 15 meters and distance >= 15 meters), with the first regime being non-linear and both involving the aiming distance.
+
+# Join the discussion
+
+<a href="../discussions/204">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/scatter_link_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="media/scatter_link.png">
+  <img alt="Hit Probability discussion" src="media/scatter_link.png">
+</picture>
+
+</a>
