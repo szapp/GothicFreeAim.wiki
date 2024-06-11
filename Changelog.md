@@ -1,4 +1,4 @@
-### v1.4.0: TBA
+### v1.4.0: Jun 11, 2024
 * Complete overhaul of hit probability implementation, see [[implementation|Hit-Probability#wiki-wrapper]]  
   The hit probability with free aiming should now finally be less frustrating and now matches the character skill level across distances. At larger distances the hit probability no longer decreases but stays constant to reflect the decay of accuracy with distance in a natural way. This make free aiming at larger distances viable and comparable to auto aiming.
 * Port to support Gothic Sequel 1.12f and Gothic 2 (Classic) 1.30fix
