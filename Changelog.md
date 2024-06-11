@@ -1,6 +1,7 @@
 ### v1.4.0: TBA
 * Complete overhaul of hit probability implementation, see [[implementation|Hit-Probability#wiki-wrapper]]  
   The hit probability with free aiming should now finally be less frustrating and now matches the character skill level across distances. At larger distances the hit probability no longer decreases but stays constant to reflect the decay of accuracy with distance in a natural way. This make free aiming at larger distances viable and comparable to auto aiming.
+* Port to support Gothic Sequel 1.12f and Gothic 2 (Classic) 1.30fix
 * Add Monte Carlo statistics to shooting statistics, see [[console commands|https://github.com/szapp/GothicFreeAim/wiki/Debugging-and-Console-Commands#wiki-wrapper]]
 * Change the *default* configuration to match the FreeAiming patch (files in `Content/GFA/config`). The configuration is still fully customizable.  
   - `collisions.d`: By default disable friendly-fire for the player and the Gothic 1 free mine Gorn fix  
