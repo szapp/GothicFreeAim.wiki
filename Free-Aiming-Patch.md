@@ -4,10 +4,9 @@ The patch comes with an option to disable free aiming from the game menu. All [[
 
 ## Requirements
 
-<table><thead><tr><th>Gothic</th><th>Gothic II: NotR</th></tr></thead>
-<tbody><tr><td><a href="https://www.worldofgothic.de/dl/download_34.htm">Version 1.08k_mod</a></td><td><a href="https://www.worldofgothic.de/dl/download_278.htm">Report version 2.6.0.0</a></td></tr></tbody>
-<tbody><tr><td colspan="2" align="center"><a href="https://github.com/szapp/Ninja/wiki">Ninja 2</a> (or higher)</td></tr></tbody>
-</table>
+<table><thead><tr><th>Gothic</th><th>Gothic Sequel</th><th>Gothic II (Classic)</th><th>Gothic II: NotR</th></tr></thead>
+<tbody><tr><td><a href="https://www.worldofgothic.de/dl/download_34.htm">Version 1.08k_mod</a></td><td>Version 1.12f</td><td><a href="https://www.worldofgothic.de/dl/download_278.htm">Report version 1.30.0.0</a></td><td><a href="https://www.worldofgothic.de/dl/download_278.htm">Report version 2.6.0.0</a></td></tr></tbody>
+<tbody><tr><td colspan="4" align="center"><a href="https://github.com/szapp/Ninja/wiki">Ninja 2.9.15</a> or higher</td></tr></tbody></table>
 
 ## Installation
 
@@ -15,8 +14,7 @@ Simply copy the file ``FreeAiming.vdf`` into the directory ``[Gothic]\Data\``. T
 
 ## Download&nbsp;![](media/flagDE.png)&nbsp;![](media/flagEN.png)&nbsp;![](media/flagPL.png)&nbsp;![](media/flagRU.png)
 
-[FreeAiming.vdf](https://github.com/szapp/GothicFreeAim/releases/download/v1.2.0/FreeAimingPatch.zip) (Gothic 1 and 2)  
-
+- [GitHub](https://github.com/szapp/FreeAiming/releases)
 - [World of Gothic](https://www.worldofgothic.de/dl/download_613.htm) | [Forum thread](https://forum.worldofplayers.de/forum/threads/1515287)
 - [Spine Mod-Manager](https://clockwork-origins.com/spine/)
 - [Steam Workshop Gothic 1](https://steamcommunity.com/sharedfiles/filedetails/?id=2786959658)
