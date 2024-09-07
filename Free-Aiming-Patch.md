@@ -47,3 +47,5 @@ Free aiming is available in two configurations that are accessible from the game
 </tr></tbody></table>
 
 Additional settings can be made in the `Gothic.ini` as described [[here|Settings-for-Players#wiki-wrapper]].
+
+[![Support this project](https://upload.worldofplayers.de/files12/ko_fi_lineheight.png)](https://ko-fi.com/szapp)
