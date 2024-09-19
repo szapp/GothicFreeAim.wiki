@@ -4,7 +4,7 @@ The automatic aiming of Gothic calculates whether a shot hits or misses based on
 - Character skill (dexterity in Gothic 1 amd hit chance talent in Gothic 2)
 - Distance to target
 
-<a name="graph_original" />
+<a name="graph-autoaim" />
 Both are important, because the percentage of registered hits should depend on the character skill, but should also take into account that targets further away are harder to hit.
 
 <div align="center">
@@ -117,7 +117,7 @@ The goal was to mimic the hit probability of the auto aim of Gothic 2 at close d
 Unlike auto aiming, however, the hit probability should remain at the character skill at distances beyond 15 meters.
 As larger distances become naturally harder to navigate in free aiming, an artificial decrease in hit probability is avoided.
 
-<a name="graph_freeaim" />
+<a name="graph-freeaim" />
 The figure below is setup the same way as the figure at the top of this article:
 Curves for different character skills show the hit probability (vertical axis) at different distances (horizontal axis).
 The left axes show the actual hit on the target and the right axes show the hits based Monte Carlo - both in-game.
